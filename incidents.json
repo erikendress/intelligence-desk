@@ -1,7 +1,27 @@
 {
-  "generated": "2026-11-28T18:56:53.819973Z",
-  "count": 1168,
+  "generated": "2026-11-29T00:37:00.165998Z",
+  "count": 1170,
   "incidents": [
+    {
+      "id": 1970,
+      "country": "United States",
+      "date": "2026-11-28",
+      "school": "Vermont Marketplace",
+      "city": "Brattleboro",
+      "state": "Vermont",
+      "sector": "Retail",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Under investigation",
+      "cluster": "Vermont Marketplace bomb threat 2026-11-28",
+      "notes": "bomb threat at Vermont Marketplace",
+      "lat": 42.8508,
+      "lng": -72.5573,
+      "src": "WPTZ",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTVBpRkotMDZoWjV3VGJ2VVhyWlhldDJPUTZ0cGhsSWFJaHFfZlRKWkU3N2tneFViR3dqTjR1bWZ0RDFMdnZZZEJSVHY1dDhVZW9pNVVrOGxKWFNESU9OVGNDeXlNU1RBdmxYSDFWVUdyTlNwX2dEeWpteHBuRDhucVI4YnQyU3MtNjk3MFhyTGxFaWh6?oc=5",
+      "sources": 1,
+      "county": "Windham County"
+    },
     {
       "id": 1967,
       "country": "United States",
@@ -21,6 +41,26 @@
       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPLW5qcWxuZnFUOGpFVGtBQ1h6SkVISWJ0Mm1Ba1Fuc0Z2MGF1UlA1TDBKZHNfNHR3X2ticDdYUVc3UF8tU1lBamNoY3kyREN2dVYxNDVqTkFWMXZ2OFF0alhMcTVmaG9qc0pndXZLNUhrUG5MZkVINUtSUEQtSkF1SUNUT0drV3lhNEdJaldNbnI5OFNqcEFTMm1Felh2SzlrS2RObkJCOEkzQUEzM0VORGVqbEx3TFNpVXBubDZoZ0dURnBMVVdaQW9FTno0bm1rV3J2X1diRDFzZXFRUmFsSG5TdDh5OGpJS0Y3TElKUHFDUHE3X1E?oc=5",
       "sources": 3,
       "county": "Snohomish County"
+    },
+    {
+      "id": 1971,
+      "country": "Canada",
+      "date": "2026-11-27",
+      "school": "Pikangikum school",
+      "city": "Pikangikum",
+      "state": "Ontario",
+      "sector": "K-12",
+      "type": "Credible Threat",
+      "response": "Evacuation",
+      "outcome": "Under investigation",
+      "cluster": "Pikangikum school threat 2026-11-27",
+      "notes": "Pikangikum school evacuated following reports of threats",
+      "lat": 51.8079,
+      "lng": -93.9925,
+      "src": "Northwest Ontario News",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVl9PcU1FSWN2UmtmTlgtS19jS0EyUWpKLV9salNOQ0JoNzhIYXQyRWlQVUR0emZJRmlPQWxzUkphVUl6QWZYczVhN255VWZOdzVzR1NIdGF0X21rc3BON0VLYXpKZE1VbUZELVFFNnk0QWNyRTJGVVpoM1VkMlA5bzF4S3lQRnZORldtcTNnbWJOdkdZYTMtWDk3eXBkZ0VuY1hXR2NrNXVGUnpqSHQzSDhHSQ?oc=5",
+      "sources": 1,
+      "county": "Kenora District"
     },
     {
       "id": 1969,
@@ -79,7 +119,7 @@
       "lng": -122.2305,
       "src": "KGW",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPd2pTWV84SktuZnZMUlhmMEVpbXYwdVhVTDhwYzJicVh6OGQzbzhuT1YyamlrbEZGcG9nSVN1NGNhT3pQWExaT0tXbHJ4cFE5MnpDR1VCRFdIcUpWaHBlam5jbWFGTk1TRE1UMW5sOWIwNzdfNVRlQU9GZnlrZ3Ruc01jZWlDMDZJWTg1eVZjM25vakpqNHpTYmZXcllhZFJUS095U3NHU05iODFfUTl6ZW9kNkU5R3JKaWplOGtRZWZVSTFfbHNjbkMzVlZ1WVNxWTMtNFloYkZsbGgxRmJj?oc=5",
-      "sources": 4,
+      "sources": 5,
       "county": "Clackamas County",
       "signals": {
         "repeat": {
@@ -160,7 +200,7 @@
       "lng": -85.4808,
       "src": "WSFA",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZm95aENXNzl0aEZER0d2cVN5aWkwOHNKdHo1Z3AwMmc1X0tneFlEUWYxTkd3Zml1STc5NnBrSUtmRTA0cEZScFpJc1N1ZW4waWxVX24wNVFibUtkd1U2R1F3aTRaeGlMWTdOSGRpRUJKWUFpaFdWZW1OV01kMmpPckI3ZnQ0dlZCSmVvbmxkbnVURXZZ?oc=5",
-      "sources": 2,
+      "sources": 3,
       "county": "Lee County"
     },
     {
@@ -424,7 +464,7 @@
       "lng": -88.0607,
       "src": "WBAY",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSUo1eGpOeEFmZ0Y1c0ZaYXNKLWRxaHlzdU44OU0wa3NYbTN3ajQyX24tVGdDc3FEWnAtaGdFeTZoQTFWeFg2MzV3QXE0ZWphWjBZd041UFNVc29hNjZxanZqMTU4b040ZVFGWkxwVVpva0ptYmQ1OE5ZMS1BSTBnVVBCamZqWjVfQW1UT1ZCYkNSVmZkQUViVnQ5blVLWGxqWllKcGx3?oc=5",
-      "sources": 3,
+      "sources": 4,
       "county": "Brown County",
       "signals": {
         "stacked": true
@@ -23801,7 +23841,7 @@
   ],
   "signals": {
     "version": "1",
-    "computed": "2026-11-28",
+    "computed": "2026-11-29",
     "definitions": {
       "repeat": "another hoax threat in the same county within the prior 7 days (~2x base rate; usually a local serial offender)",
       "wave": "same-day hoax threats in 3+ counties of one state (remote-caller sweep)",
@@ -23809,17 +23849,6 @@
     },
     "waves": [],
     "repeat_counties": [
-      {
-        "county": "Peoria County",
-        "region": "Illinois",
-        "country": "United States",
-        "events": 3,
-        "dates": [
-          "2026-11-14",
-          "2026-11-16",
-          "2026-11-18"
-        ]
-      },
       {
         "county": "Los Angeles County",
         "region": "California",
@@ -23839,6 +23868,16 @@
         "dates": [
           "2026-11-16",
           "2026-11-17"
+        ]
+      },
+      {
+        "county": "Peoria County",
+        "region": "Illinois",
+        "country": "United States",
+        "events": 2,
+        "dates": [
+          "2026-11-16",
+          "2026-11-18"
         ]
       },
       {
@@ -23978,31 +24017,30 @@
     ],
     "headline": {
       "country": "United States",
-      "from": "2026-11-14",
-      "to": "2026-11-27",
+      "from": "2026-11-15",
+      "to": "2026-11-28",
       "days": 14,
       "hoax": {
-        "total": 91,
-        "bomb": 62,
-        "swatting": 29,
-        "schools": 55,
+        "total": 90,
+        "bomb": 60,
+        "swatting": 30,
+        "schools": 54,
         "by_sector": {
-          "K-12": 51,
-          "Retail": 8,
-          "Workplace": 7,
+          "K-12": 50,
+          "Retail": 10,
           "Transit": 6,
           "Venue": 6,
+          "Workplace": 5,
           "Higher Ed": 4,
           "Healthcare": 3,
           "Government": 3,
           "Other": 3
         },
-        "states": 29,
-        "confirmed_hoax": 31,
+        "states": 31,
+        "confirmed_hoax": 32,
         "arrests": 3,
-        "under_investigation": 52,
+        "under_investigation": 50,
         "per_day": {
-          "2026-11-14": 3,
           "2026-11-15": 1,
           "2026-11-16": 12,
           "2026-11-17": 7,
@@ -24015,10 +24053,10 @@
           "2026-11-24": 7,
           "2026-11-25": 11,
           "2026-11-26": 0,
-          "2026-11-27": 5
+          "2026-11-27": 5,
+          "2026-11-28": 2
         },
         "per_day_schools": {
-          "2026-11-14": 1,
           "2026-11-15": 0,
           "2026-11-16": 8,
           "2026-11-17": 6,
@@ -24031,7 +24069,8 @@
           "2026-11-24": 5,
           "2026-11-25": 5,
           "2026-11-26": 0,
-          "2026-11-27": 1
+          "2026-11-27": 1,
+          "2026-11-28": 0
         }
       },
       "suspicious_mail": {
@@ -24041,14 +24080,14 @@
     }
   },
   "last_run": {
-    "ingested": 150,
-    "skipped_seen": 120,
+    "ingested": 143,
+    "skipped_seen": 119,
     "recognized": 5,
-    "new": 1,
+    "new": 2,
     "updated": 0,
-    "rejected": 24,
+    "rejected": 18,
     "errors": 0,
-    "attempted": 30,
+    "attempted": 24,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -24064,7 +24103,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 52
+        "items": 50
       },
       {
         "edition": "GB:en",
@@ -24078,7 +24117,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 53
+        "items": 51
       },
       {
         "edition": "CA:en",
@@ -24092,10 +24131,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 25
+        "items": 50
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-11-28T18:56:53.804260Z"
+    "ran_at": "2026-11-29T00:37:00.142823Z"
   }
 }
