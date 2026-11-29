@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T08:45:09.132677Z",
+  "generated": "2026-11-29T17:49:15.083247Z",
   "count": 1172,
   "incidents": [
     {
@@ -19,7 +19,7 @@
       "lng": -78.8781,
       "src": "WSTM",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVUdjSnpDUGJRTGxtcENqbDJnOXFLOXIzcGxRTER1ZS1hWlV5VEN3TnFLRUhON1kyUDB0djBpNEJnazhKUzItbVVvR1Qxei1KNXZPUWtQYVVGczVOOG1mS19kc3ltZDdlRlNmYi1RWDNCZl9mTk5yYlhySjNIWjdzM1FLS1hscll0NkpKTzFlOEJhY0RfaWVZbXdCYi1zT2tUV0FCdGd3U0EtMmRrbUVtOENjcw?oc=5",
-      "sources": 9,
+      "sources": 12,
       "county": "Erie County",
       "signals": {
         "repeat": {
@@ -146,7 +146,7 @@
       "lng": -122.3437,
       "src": "KOMO",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUTJNTUFsTTlxcGx0bER0TVNrZUxoeU9tZ1lfVHA2UVVmREd5a3JJalFiem5HTUF4aHRwd1d2REhWYmI3N19EMUhvMUUwZ1FwTEhfZ0xpVDJadzdtbi1FaTBqTkprdGhwTDlmNVhuNXpYRlJtbVdTai12dEEtU1J0YUlfSjdoUnhxQWN4NW4yY2lsY19OVkRXYTRlSnBDV0pLQ2FWOGFPSEZlTTdIQVpwSnRYSGFGUUZTTTVZ?oc=5",
-      "sources": 5,
+      "sources": 6,
       "county": "King County"
     },
     {
@@ -166,7 +166,7 @@
       "lng": -122.2305,
       "src": "KGW",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPd2pTWV84SktuZnZMUlhmMEVpbXYwdVhVTDhwYzJicVh6OGQzbzhuT1YyamlrbEZGcG9nSVN1NGNhT3pQWExaT0tXbHJ4cFE5MnpDR1VCRFdIcUpWaHBlam5jbWFGTk1TRE1UMW5sOWIwNzdfNVRlQU9GZnlrZ3Ruc01jZWlDMDZJWTg1eVZjM25vakpqNHpTYmZXcllhZFJUS095U3NHU05iODFfUTl6ZW9kNkU5R3JKaWplOGtRZWZVSTFfbHNjbkMzVlZ1WVNxWTMtNFloYkZsbGgxRmJj?oc=5",
-      "sources": 5,
+      "sources": 6,
       "county": "Clackamas County",
       "signals": {
         "repeat": {
@@ -24127,14 +24127,14 @@
     }
   },
   "last_run": {
-    "ingested": 113,
-    "skipped_seen": 89,
-    "recognized": 10,
-    "new": 2,
+    "ingested": 133,
+    "skipped_seen": 105,
+    "recognized": 5,
+    "new": 0,
     "updated": 0,
-    "rejected": 13,
+    "rejected": 23,
     "errors": 0,
-    "attempted": 24,
+    "attempted": 28,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -24150,7 +24150,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 25
+        "items": 42
       },
       {
         "edition": "GB:en",
@@ -24164,7 +24164,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 25
+        "items": 43
       },
       {
         "edition": "CA:en",
@@ -24178,10 +24178,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 41
+        "items": 42
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-11-29T08:45:09.115415Z"
+    "ran_at": "2026-11-29T17:49:15.068657Z"
   }
 }
