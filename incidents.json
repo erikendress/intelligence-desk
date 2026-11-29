@@ -1,7 +1,34 @@
 {
-  "generated": "2026-11-29T00:37:00.165998Z",
-  "count": 1170,
+  "generated": "2026-11-29T08:45:09.132677Z",
+  "count": 1172,
   "incidents": [
+    {
+      "id": 1972,
+      "country": "United States",
+      "date": "2026-11-29",
+      "school": "Buffalo Niagara International Airport",
+      "city": "Buffalo",
+      "state": "New York",
+      "sector": "Transit",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Confirmed hoax",
+      "cluster": "Buffalo Niagara International Airport bomb threat 2026-11-29",
+      "notes": "Authorities find bomb threat at Buffalo Niagara International Airport unfounded",
+      "lat": 42.8864,
+      "lng": -78.8781,
+      "src": "WSTM",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVUdjSnpDUGJRTGxtcENqbDJnOXFLOXIzcGxRTER1ZS1hWlV5VEN3TnFLRUhON1kyUDB0djBpNEJnazhKUzItbVVvR1Qxei1KNXZPUWtQYVVGczVOOG1mS19kc3ltZDdlRlNmYi1RWDNCZl9mTk5yYlhySjNIWjdzM1FLS1hscll0NkpKTzFlOEJhY0RfaWVZbXdCYi1zT2tUV0FCdGd3U0EtMmRrbUVtOENjcw?oc=5",
+      "sources": 9,
+      "county": "Erie County",
+      "signals": {
+        "repeat": {
+          "prior": 1,
+          "first": "2026-11-23",
+          "window_days": 7
+        }
+      }
+    },
     {
       "id": 1970,
       "country": "United States",
@@ -41,6 +68,26 @@
       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPLW5qcWxuZnFUOGpFVGtBQ1h6SkVISWJ0Mm1Ba1Fuc0Z2MGF1UlA1TDBKZHNfNHR3X2ticDdYUVc3UF8tU1lBamNoY3kyREN2dVYxNDVqTkFWMXZ2OFF0alhMcTVmaG9qc0pndXZLNUhrUG5MZkVINUtSUEQtSkF1SUNUT0drV3lhNEdJaldNbnI5OFNqcEFTMm1Felh2SzlrS2RObkJCOEkzQUEzM0VORGVqbEx3TFNpVXBubDZoZ0dURnBMVVdaQW9FTno0bm1rV3J2X1diRDFzZXFRUmFsSG5TdDh5OGpJS0Y3TElKUHFDUHE3X1E?oc=5",
       "sources": 3,
       "county": "Snohomish County"
+    },
+    {
+      "id": 1973,
+      "country": "United States",
+      "date": "2026-11-27",
+      "school": "Oregon mall",
+      "city": null,
+      "state": "Oregon",
+      "sector": "Retail",
+      "type": "Swatting / Active-Shooter Hoax",
+      "response": "Evacuation",
+      "outcome": "Confirmed hoax",
+      "cluster": "Oregon mall Black Friday active shooter hoax 2026-11-27",
+      "notes": "Attempt at viral video sets off active shooter panic at a crowded Oregon mall on Black Friday",
+      "lat": 43.9793,
+      "lng": -120.7373,
+      "src": "OregonLive.com",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRTB2M1NwMnF2dHp0ZkRXM1FNTFJlNGd6UDBHWG4yRFRvZ3k4TXpnZnp4ZFZTYWF0VndxYmhpM2FDbXVtczdqRVFHRnY1YjlTWFhXT1B0OHU2ZGc1NUdEZ2kzZzJRNTE4bW03Umc4d2xuSHpKS1hTYm9SWG91VFA2UF9fWjZXRTJBOWRfRUpzY19taHZSRE5Zc2pSZkJNZlA5TDNia0ZuMzUtaEFNYXFjVlppSlVRdlFBOV9ROVREVFlKT3hPaGpoUGFla3Y4SFdNVkJlc0FR0gHqAUFVX3lxTFBZSzZ3eWExZ3VHd1h5cnVpV1NIazdpTGhOTWYybm80dGhiX3hFWTFFNFdUemFuVHM2MGctR3VCR1lHeXZFaV96elVWMzR5eG1XOTA2M3o0cy1iMmdmREwyaEJETFZVUC1xTko4eDJVdWtabDNZc1luaXN3OVQxSHZmb1M1YUUzM3JOZnJfMnRPZWF2MjYwN0JFSEpiNlFDcnhPVFF6dzZVUFR6S2lDcWd6SnB0QXp6NE9pVHNKbUtEMVBHUGtwWTBldHpzZXIyUHB2UFp1OVpQem9wZkMydVNoX3ZwNzNSRzM1Zw?oc=5",
+      "sources": 1,
+      "county": null
     },
     {
       "id": 1971,
@@ -24021,13 +24068,13 @@
       "to": "2026-11-28",
       "days": 14,
       "hoax": {
-        "total": 90,
+        "total": 91,
         "bomb": 60,
-        "swatting": 30,
+        "swatting": 31,
         "schools": 54,
         "by_sector": {
           "K-12": 50,
-          "Retail": 10,
+          "Retail": 11,
           "Transit": 6,
           "Venue": 6,
           "Workplace": 5,
@@ -24037,7 +24084,7 @@
           "Other": 3
         },
         "states": 31,
-        "confirmed_hoax": 32,
+        "confirmed_hoax": 33,
         "arrests": 3,
         "under_investigation": 50,
         "per_day": {
@@ -24053,7 +24100,7 @@
           "2026-11-24": 7,
           "2026-11-25": 11,
           "2026-11-26": 0,
-          "2026-11-27": 5,
+          "2026-11-27": 6,
           "2026-11-28": 2
         },
         "per_day_schools": {
@@ -24080,12 +24127,12 @@
     }
   },
   "last_run": {
-    "ingested": 143,
-    "skipped_seen": 119,
-    "recognized": 5,
+    "ingested": 113,
+    "skipped_seen": 89,
+    "recognized": 10,
     "new": 2,
     "updated": 0,
-    "rejected": 18,
+    "rejected": 13,
     "errors": 0,
     "attempted": 24,
     "backfill": false,
@@ -24103,7 +24150,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 50
+        "items": 25
       },
       {
         "edition": "GB:en",
@@ -24117,7 +24164,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 51
+        "items": 25
       },
       {
         "edition": "CA:en",
@@ -24131,10 +24178,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 50
+        "items": 41
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-11-29T00:37:00.142823Z"
+    "ran_at": "2026-11-29T08:45:09.115415Z"
   }
 }
