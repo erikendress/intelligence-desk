@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-29T17:49:15.083247Z",
-  "count": 1172,
+  "generated": "2026-11-30T00:11:22.094006Z",
+  "count": 1173,
   "incidents": [
     {
       "id": 1972,
@@ -19,7 +19,7 @@
       "lng": -78.8781,
       "src": "WSTM",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVUdjSnpDUGJRTGxtcENqbDJnOXFLOXIzcGxRTER1ZS1hWlV5VEN3TnFLRUhON1kyUDB0djBpNEJnazhKUzItbVVvR1Qxei1KNXZPUWtQYVVGczVOOG1mS19kc3ltZDdlRlNmYi1RWDNCZl9mTk5yYlhySjNIWjdzM1FLS1hscll0NkpKTzFlOEJhY0RfaWVZbXdCYi1zT2tUV0FCdGd3U0EtMmRrbUVtOENjcw?oc=5",
-      "sources": 12,
+      "sources": 13,
       "county": "Erie County",
       "signals": {
         "repeat": {
@@ -28,6 +28,26 @@
           "window_days": 7
         }
       }
+    },
+    {
+      "id": 1974,
+      "country": "United States",
+      "date": "2026-11-28",
+      "school": "Schools in Wheatland",
+      "city": "Wheatland",
+      "state": "Montana",
+      "sector": "K-12",
+      "type": "Bomb Threat",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Wheatland schools bomb threats Nov 2026",
+      "notes": "Wheatland schools targeted with bomb threat second day in a row",
+      "lat": null,
+      "lng": null,
+      "src": "FOX40",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMV9TSkZLVUhLeUlTZDhyRlgxWlFZUnRhcXZGQ3lYR3dyQWVZNG5POWx2NkJ0VHZldG5IUnZnOGNmQ0pCRWFZRHIxc2J6b2U3UUd4TGxtQjgzNHVWWC04dGdHX3N1MEZRWU5JZzMwNU5PcS1fYXdTdllVaXJyWDNZX25Hd2p5cWRBNURGak9tVWhjektPaWZQUkxOQlI3QQ?oc=5",
+      "sources": 1,
+      "county": null
     },
     {
       "id": 1970,
@@ -8974,14 +8994,7 @@
       "src": "Utica Observer Dispatch",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSlQ4clV6QThMQVJabWdrYkFoUzNnQ3NDeXladWtVYWVDYnBzaGJ2TkRjbGhMTEk1bk1VUEM0YnZVb1VkZmFKTHBIVVhNb2VYZFhJRjJNelI1dXpYamJwUUJFZnh1Qzl2TWJRakxMbWRSYlFGMHZ0SThsRHJnVm80cnNpRTk3aEh5U0s0NDZOUllaSEFPM0xwLTZ5UUFXY3psaVhUSGpmb2JOdGRueTRaaFd1aC1RYVQ0SXFVVVdmQ0p2N2lY?oc=5",
       "sources": 1,
-      "county": "Oneida County",
-      "signals": {
-        "repeat": {
-          "prior": 1,
-          "first": "2026-10-15",
-          "window_days": 7
-        }
-      }
+      "county": "Oneida County"
     },
     {
       "id": 1542,
@@ -9081,14 +9094,7 @@
       "src": "Utica Observer Dispatch",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQ29JY0VnMlV0TWphbHNEeWVHak1zalZwMkVqaktMUlhtY2dpQmpnSlEwUUFFUGFWZmx1bmZlNzRRcHN3bWJ3SlM3STJWVHNHUWhWQ1BDNm5ueGtSdThlUmVxUkxTNF9kU2VzRUppNlFJLVZ5REJWaDQwUWNGTEo3aDNXQk5kUU42azd4TFFERkVLRmhnc05ocFJEWGFsYXdpeFV0aWpHMktPU0RiOWpTZ1RZMkpwZW5zc0V0N21hRlVFcUZUWTktdE8yd2JKN00?oc=5",
       "sources": 2,
-      "county": "Oneida County",
-      "signals": {
-        "repeat": {
-          "prior": 1,
-          "first": "2026-10-15",
-          "window_days": 7
-        }
-      }
+      "county": "Oneida County"
     },
     {
       "id": 1537,
@@ -9108,14 +9114,7 @@
       "src": "Utica Observer Dispatch",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQ29JY0VnMlV0TWphbHNEeWVHak1zalZwMkVqaktMUlhtY2dpQmpnSlEwUUFFUGFWZmx1bmZlNzRRcHN3bWJ3SlM3STJWVHNHUWhWQ1BDNm5ueGtSdThlUmVxUkxTNF9kU2VzRUppNlFJLVZ5REJWaDQwUWNGTEo3aDNXQk5kUU42azd4TFFERkVLRmhnc05ocFJEWGFsYXdpeFV0aWpHMktPU0RiOWpTZ1RZMkpwZW5zc0V0N21hRlVFcUZUWTktdE8yd2JKN00?oc=5",
       "sources": 2,
-      "county": "Oneida County",
-      "signals": {
-        "repeat": {
-          "prior": 1,
-          "first": "2026-10-15",
-          "window_days": 7
-        }
-      }
+      "county": "Oneida County"
     },
     {
       "id": 1536,
@@ -9642,14 +9641,7 @@
       "src": "WBKO",
       "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPUlppOUljSjVpZjBFMHJzVHdWVXA0T3E1Z1BkYmlNTjBIS0FZaHlHanM2MkY1WVZFTWVITGtCN2s5cDJvWjRyMWx5Z2FlTHR0S3loTk1yZkV6TFctRURZVW8tMjRMUzV4VjNVV0hIaU1aRjctUERSQ0tvVkVVRGQ1c2FWUWJMQzdVdFhfNVhQcHhpbDVURkZNZGFGcm1BWUJRRWowMVBXZ2dteDZydUpkMkloNU16X0VzUEpiMi1Xdm9TUjdsd1R5Q3lHTFFxOU5zZ3RnUTlSenF3bXN6cFpUaDhXNUs4cHhyRks0aE1ocWFZalg0b0lUM2J0RGl3aDVPV3c?oc=5",
       "sources": 1,
-      "county": "Butler County",
-      "signals": {
-        "repeat": {
-          "prior": 1,
-          "first": "2026-10-15",
-          "window_days": 7
-        }
-      }
+      "county": "Butler County"
     },
     {
       "id": 1508,
@@ -23888,7 +23880,7 @@
   ],
   "signals": {
     "version": "1",
-    "computed": "2026-11-29",
+    "computed": "2026-11-30",
     "definitions": {
       "repeat": "another hoax threat in the same county within the prior 7 days (~2x base rate; usually a local serial offender)",
       "wave": "same-day hoax threats in 3+ counties of one state (remote-caller sweep)",
@@ -24064,16 +24056,16 @@
     ],
     "headline": {
       "country": "United States",
-      "from": "2026-11-15",
-      "to": "2026-11-28",
+      "from": "2026-11-16",
+      "to": "2026-11-29",
       "days": 14,
       "hoax": {
-        "total": 91,
-        "bomb": 60,
+        "total": 92,
+        "bomb": 61,
         "swatting": 31,
-        "schools": 54,
+        "schools": 55,
         "by_sector": {
-          "K-12": 50,
+          "K-12": 51,
           "Retail": 11,
           "Transit": 6,
           "Venue": 6,
@@ -24083,12 +24075,11 @@
           "Government": 3,
           "Other": 3
         },
-        "states": 31,
-        "confirmed_hoax": 33,
+        "states": 32,
+        "confirmed_hoax": 34,
         "arrests": 3,
         "under_investigation": 50,
         "per_day": {
-          "2026-11-15": 1,
           "2026-11-16": 12,
           "2026-11-17": 7,
           "2026-11-18": 9,
@@ -24101,10 +24092,10 @@
           "2026-11-25": 11,
           "2026-11-26": 0,
           "2026-11-27": 6,
-          "2026-11-28": 2
+          "2026-11-28": 3,
+          "2026-11-29": 1
         },
         "per_day_schools": {
-          "2026-11-15": 0,
           "2026-11-16": 8,
           "2026-11-17": 6,
           "2026-11-18": 6,
@@ -24117,7 +24108,8 @@
           "2026-11-25": 5,
           "2026-11-26": 0,
           "2026-11-27": 1,
-          "2026-11-28": 0
+          "2026-11-28": 1,
+          "2026-11-29": 0
         }
       },
       "suspicious_mail": {
@@ -24127,14 +24119,14 @@
     }
   },
   "last_run": {
-    "ingested": 133,
-    "skipped_seen": 105,
-    "recognized": 5,
-    "new": 0,
+    "ingested": 127,
+    "skipped_seen": 106,
+    "recognized": 2,
+    "new": 1,
     "updated": 0,
-    "rejected": 23,
+    "rejected": 19,
     "errors": 0,
-    "attempted": 28,
+    "attempted": 21,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -24150,7 +24142,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 42
+        "items": 45
       },
       {
         "edition": "GB:en",
@@ -24164,7 +24156,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 43
+        "items": 27
       },
       {
         "edition": "CA:en",
@@ -24178,10 +24170,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 42
+        "items": 45
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-11-29T17:49:15.068657Z"
+    "ran_at": "2026-11-30T00:11:22.074091Z"
   }
 }
