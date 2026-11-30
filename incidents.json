@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T00:11:22.094006Z",
+  "generated": "2026-11-30T08:17:26.718154Z",
   "count": 1173,
   "incidents": [
     {
@@ -19,7 +19,7 @@
       "lng": -78.8781,
       "src": "WSTM",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVUdjSnpDUGJRTGxtcENqbDJnOXFLOXIzcGxRTER1ZS1hWlV5VEN3TnFLRUhON1kyUDB0djBpNEJnazhKUzItbVVvR1Qxei1KNXZPUWtQYVVGczVOOG1mS19kc3ltZDdlRlNmYi1RWDNCZl9mTk5yYlhySjNIWjdzM1FLS1hscll0NkpKTzFlOEJhY0RfaWVZbXdCYi1zT2tUV0FCdGd3U0EtMmRrbUVtOENjcw?oc=5",
-      "sources": 13,
+      "sources": 20,
       "county": "Erie County",
       "signals": {
         "repeat": {
@@ -106,7 +106,7 @@
       "lng": -120.7373,
       "src": "OregonLive.com",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRTB2M1NwMnF2dHp0ZkRXM1FNTFJlNGd6UDBHWG4yRFRvZ3k4TXpnZnp4ZFZTYWF0VndxYmhpM2FDbXVtczdqRVFHRnY1YjlTWFhXT1B0OHU2ZGc1NUdEZ2kzZzJRNTE4bW03Umc4d2xuSHpKS1hTYm9SWG91VFA2UF9fWjZXRTJBOWRfRUpzY19taHZSRE5Zc2pSZkJNZlA5TDNia0ZuMzUtaEFNYXFjVlppSlVRdlFBOV9ROVREVFlKT3hPaGpoUGFla3Y4SFdNVkJlc0FR0gHqAUFVX3lxTFBZSzZ3eWExZ3VHd1h5cnVpV1NIazdpTGhOTWYybm80dGhiX3hFWTFFNFdUemFuVHM2MGctR3VCR1lHeXZFaV96elVWMzR5eG1XOTA2M3o0cy1iMmdmREwyaEJETFZVUC1xTko4eDJVdWtabDNZc1luaXN3OVQxSHZmb1M1YUUzM3JOZnJfMnRPZWF2MjYwN0JFSEpiNlFDcnhPVFF6dzZVUFR6S2lDcWd6SnB0QXp6NE9pVHNKbUtEMVBHUGtwWTBldHpzZXIyUHB2UFp1OVpQem9wZkMydVNoX3ZwNzNSRzM1Zw?oc=5",
-      "sources": 1,
+      "sources": 2,
       "county": null
     },
     {
@@ -186,7 +186,7 @@
       "lng": -122.2305,
       "src": "KGW",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPd2pTWV84SktuZnZMUlhmMEVpbXYwdVhVTDhwYzJicVh6OGQzbzhuT1YyamlrbEZGcG9nSVN1NGNhT3pQWExaT0tXbHJ4cFE5MnpDR1VCRFdIcUpWaHBlam5jbWFGTk1TRE1UMW5sOWIwNzdfNVRlQU9GZnlrZ3Ruc01jZWlDMDZJWTg1eVZjM25vakpqNHpTYmZXcllhZFJUS095U3NHU05iODFfUTl6ZW9kNkU5R3JKaWplOGtRZWZVSTFfbHNjbkMzVlZ1WVNxWTMtNFloYkZsbGgxRmJj?oc=5",
-      "sources": 6,
+      "sources": 7,
       "county": "Clackamas County",
       "signals": {
         "repeat": {
@@ -24119,14 +24119,14 @@
     }
   },
   "last_run": {
-    "ingested": 127,
-    "skipped_seen": 106,
-    "recognized": 2,
-    "new": 1,
+    "ingested": 128,
+    "skipped_seen": 105,
+    "recognized": 9,
+    "new": 0,
     "updated": 0,
-    "rejected": 19,
+    "rejected": 13,
     "errors": 0,
-    "attempted": 21,
+    "attempted": 23,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -24142,7 +24142,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 45
+        "items": 47
       },
       {
         "edition": "GB:en",
@@ -24156,7 +24156,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 27
+        "items": 48
       },
       {
         "edition": "CA:en",
@@ -24170,10 +24170,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 45
+        "items": 29
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-11-30T00:11:22.074091Z"
+    "ran_at": "2026-11-30T08:17:26.703588Z"
   }
 }
