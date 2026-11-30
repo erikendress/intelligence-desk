@@ -1,7 +1,154 @@
 {
-  "generated": "2026-11-30T08:17:26.718154Z",
-  "count": 1173,
+  "generated": "2026-11-30T21:30:20.433311Z",
+  "count": 1180,
   "incidents": [
+    {
+      "id": 1981,
+      "country": "United Kingdom",
+      "date": "2026-11-30",
+      "school": "Scarborough Railway Station",
+      "city": "Scarborough",
+      "state": "England",
+      "sector": "Transit",
+      "type": "Under investigation",
+      "response": "Lockout/Secure",
+      "outcome": "Under investigation",
+      "cluster": "Scarborough Railway Station cordon 2026-11-30",
+      "notes": "police cordon put in place",
+      "lat": 54.282,
+      "lng": -0.4012,
+      "src": "The Scarborough News",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObEYzSHdzV1VoSXBRV0FiOGFCZmpmUzBUQUJfaEFwbENtOHZCZWFGY2VCZDJwQUVaWjZsQTNCQlhWdGstSl9qWUNCbzUtVGVtUWhUeTA5VVpZWnA4a2J2cmx2NTI4ZFNRZ2dsY01RTzlqazAxOERRZkRpdHNYaWdUYWVWNVBxR2EtclJDRXVwVWtyRFZJbEJjb242WGdqcnVRSWRXLUFpeFBDRTJxaFY5bnYxUzUtZFdOdXRQYnR5RUdobXpVTWlrV29BTGxzMWZoQ2xIOXJ4OWM?oc=5",
+      "sources": 2,
+      "county": "North Yorkshire"
+    },
+    {
+      "id": 1980,
+      "country": "United States",
+      "date": "2026-11-30",
+      "school": "Seattle-Tacoma International Airport",
+      "city": "Seattle",
+      "state": "Washington",
+      "sector": "Transit",
+      "type": "Suspicious Package / Mail",
+      "response": "Lockout/Secure",
+      "outcome": "Resolved \u2013 no cause found",
+      "cluster": "SEA-2026-11-30-suspicious-item",
+      "notes": "SEA airport closes departures drive, checkpoint, skybridges: police investigate suspicious item",
+      "lat": 47.6038,
+      "lng": -122.3301,
+      "src": "MyNorthwest.com",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Zc25SdnE1SUlaeFdjMUdiZVNtYU5Ga3p6VFVhSk1NVGt5a2dUNG9aVVRqRkZ3VzVpRkZNRG4ycmZFVTBuQ2lpS3JYdVNMbDc2UE1kM2RMbDk3OVVDOVVQbFVEcG5SMDRkNlRxdnNyMWUyYlFPaE1aRWZtUQ?oc=5",
+      "sources": 16,
+      "county": "King County"
+    },
+    {
+      "id": 1979,
+      "country": "United States",
+      "date": "2026-11-30",
+      "school": "Allegheny General Hospital",
+      "city": null,
+      "state": "Pennsylvania",
+      "sector": "Healthcare",
+      "type": "Bomb Threat",
+      "response": "Lockdown",
+      "outcome": "Under investigation",
+      "cluster": "Allegheny General Hospital bomb threat 2026-11-30",
+      "notes": "Allegheny General Hospital lifts lockdown after bomb threat",
+      "lat": 40.4597,
+      "lng": -79.976,
+      "src": "Beaver County Radio",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMHRSRG9iYTdJbl9NaG1zSzR1d2JLRXl1eFo5UElTdmU3MndBNGtPNllRTjI1Tlc1OW00UEZJVFlZaEgzczJyWFloVTNuX3BBS2w3NFpsLW12YXNLaVB6cWVXV1hKOEJ6bWNXdWMwS1FsbnlsZDhuM0Y4dlhqNkMwZ2VZeDB0LVlkMkVkNzBYYUdabmJvWGRydkVibw?oc=5",
+      "sources": 1,
+      "county": "Allegheny County",
+      "signals": {
+        "repeat": {
+          "prior": 2,
+          "first": "2026-11-25",
+          "window_days": 7
+        }
+      }
+    },
+    {
+      "id": 1978,
+      "country": "United States",
+      "date": "2026-11-30",
+      "school": "Marblehead High School",
+      "city": "Marblehead",
+      "state": "Massachusetts",
+      "sector": "K-12",
+      "type": "Credible Threat",
+      "response": "Shelter-in-place",
+      "outcome": "Under investigation",
+      "cluster": "Marblehead High School explosion 2026-11-30",
+      "notes": "Explosion Sends Marblehead High School Into Shelter-In-Place",
+      "lat": 42.5001,
+      "lng": -70.8578,
+      "src": "Patch",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWHNPanlZWk1kZ2ZIMVRETGNJNGxOaTNhN2dHd0dhdVd3WEktekNIZ0x0Yzh1N3dwY1k2QThUSUFWWms0ZG5xSlRJc3dvTmFaSEEwcDNGZ25qWnM2Tm9Yb3VleV9iSmdPeEJ4M0tZZDhjaTVWakE0RHlRdDdsdjBWdFlSZWVBS241Z3MxRm54NUwxU3VvdXVTb2NtMUdmUTdPWXNfT9IBwAFBVV95cUxQclVNeWxEU2RBeDVDeEFoUGJ3eHRBV1FRczBDUGJWSjJDMGNWV2RHR2M5QlBtWEsyT1FYbzVybUgzS2xNWjFscHprTWV3N0U1dkwta3pVRE1PRmFsMVBVOTlOc3puQjVrQk1HeGRSMWFJS1RvRmtwTVI5ZU5qSnRSdXk5S1d6MjYxV3VKVkNWT2hwbFdhWkhqMHVWQzdMQ2Z1TWxiUlcxT2RZTTNZclZOSTkwUi1Idnk1YVliVEhMQzA?oc=5",
+      "sources": 1,
+      "county": "Essex County"
+    },
+    {
+      "id": 1976,
+      "country": "United States",
+      "date": "2026-11-30",
+      "school": "Mandan Middle School",
+      "city": "Mandan",
+      "state": "North Dakota",
+      "sector": "K-12",
+      "type": "Under investigation",
+      "response": "Shelter-in-place",
+      "outcome": "Under investigation",
+      "cluster": "Mandan Middle School shelter-in-place 2026-11-30",
+      "notes": "Mandan Middle School shelter-in-place lifted",
+      "lat": 46.8264,
+      "lng": -100.8897,
+      "src": "KFYR-TV",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPM3c5QXlhdXA5R3FRM2FRSVQ5bEtLZEYxanlLUy1ZcFJiQldsNnVHeXJ6eXdSR3hoNVRuZ1hfckhMSXhoRXdGSWJaQk1XUFJkYjFKSGdIQlpYdFUzRnNmRTNhSkRLMFU1cXV3MWM4dVZyNndFU2ZvYTRuWkF5b0hhUTJtNnrSAZgBQVVfeXFMTjU3eVVGZDYtRXhURHA3ZTV3bm5UMEwwRVdCTVl3amthMEZxTWxzN1dvZ3FsbEtLTWs2OGxERVA5bExMOWRjWXg5R2RyRklLTUhxTVNWZEZzMzdFTW9RU2VkemEzQl9Rc3ZwY3RBLUhpT2wyRWhBNG9sdi1lVTR6RGQ4THYzYTBvZ0JwUkpaRURPblk0UEhuTG8?oc=5",
+      "sources": 1,
+      "county": "Morton County"
+    },
+    {
+      "id": 1975,
+      "country": "United States",
+      "date": "2026-11-30",
+      "school": "Amazon Fulfillment Center",
+      "city": null,
+      "state": "Ohio",
+      "sector": "Workplace",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Under investigation",
+      "cluster": "Amazon Montgomery County OH bomb threat 2026-11-30",
+      "notes": "Bomb threat evacuates Amazon fulfillment center in Montgomery County",
+      "lat": 39.6837,
+      "lng": -84.2855,
+      "src": "Dayton Daily News",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNaEhJeVpUb2YxU0gxN0xTc000UnpCUWttUllXSnlCcVZMeU55dThCVGhRcVBPZlVzOWxIdnVodHFmOGptRTlGZ3VxTFpsZnJBOXVYTnJLTTR2UUd4TjJ2MUhnTWdyVVY0amVzTXRjVWFwYzlIX3pUQ0VjOUMtMHZheWtaZHk5dVY0dW1xQldJTV9US3JUVVZyaW92TlJQSkRLeGpMN182cnJCV3V1WU9HcXZkbUdOQWQydXJaMUczQU9KWFFTSFJCcEt2LXZpUDFNMGEwb1RJazVQaEZ5dXNuR3ltR2c3Y1c5cDByXw?oc=5",
+      "sources": 2,
+      "county": "Montgomery County"
+    },
+    {
+      "id": 1977,
+      "country": "United States",
+      "date": "2026-11-29",
+      "school": "Quinnipiac University",
+      "city": "Hamden",
+      "state": "Connecticut",
+      "sector": "Higher Ed",
+      "type": "Swatting / Active-Shooter Hoax",
+      "response": "Lockdown",
+      "outcome": "Confirmed hoax",
+      "cluster": "Quinnipiac University swatting 2026-11-29",
+      "notes": "Quinnipiac University students return for final week of semester after 'swatting' incident",
+      "lat": 41.3836,
+      "lng": -72.902,
+      "src": "WTNH.com",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMS1Pb2YtcHR4N3lBT2k2MmMxZW4wSXNrVkVKMzUxNk1Mb21KUm9IUXZKMnFmZlI1cFZJZmYzeG92bmVURmxGblB2ejVSZjdiY0JrYXRVTXktTlZOZHZ3Y2NDZkJ5UU54bHFSVy1tVWlwajIxMzIwbHU1YjBIZGtoN2RxR1NJdzBoUVYzTlhiQkFaT0JoRk1GMFNNYWpXb3FYVDNKSkFJYkdLWUlfamF4ZzJwWFN0OUFfUExibWdLYk54SzZWUnRnUGxPckdrb211ZklZ0gHYAUFVX3lxTE5RdkdRMVp3cUlwZUZGdjZ5VE1mdUkwUEg1anRQUk8tTXYtaEFWNzRQUXA0UkEyU2ZGRFljVlVGOWpneDExbVhKS2RrVW9XUGVKZFk4YXI1VzctakJtMFlnVThoNGZZWjE0V0tXVDA4NmVOSlZBT3FJLUdhME5ucDBOT05NSGxGd1ZLelBzNi1hNVBZMDF4a295WWZwOVpRbEx6aHFCTFRzekx0M1p4YTdwY0NqUVEyVEVlcGRCalhlWFdUWWVBcU11cW1MenNZOHVuU2xvek5weA?oc=5",
+      "sources": 2,
+      "county": "South Central Connecticut Planning Region"
+    },
     {
       "id": 1972,
       "country": "United States",
@@ -19,7 +166,7 @@
       "lng": -78.8781,
       "src": "WSTM",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVUdjSnpDUGJRTGxtcENqbDJnOXFLOXIzcGxRTER1ZS1hWlV5VEN3TnFLRUhON1kyUDB0djBpNEJnazhKUzItbVVvR1Qxei1KNXZPUWtQYVVGczVOOG1mS19kc3ltZDdlRlNmYi1RWDNCZl9mTk5yYlhySjNIWjdzM1FLS1hscll0NkpKTzFlOEJhY0RfaWVZbXdCYi1zT2tUV0FCdGd3U0EtMmRrbUVtOENjcw?oc=5",
-      "sources": 20,
+      "sources": 22,
       "county": "Erie County",
       "signals": {
         "repeat": {
@@ -23900,6 +24047,28 @@
         ]
       },
       {
+        "county": "South Central Connecticut Planning Region",
+        "region": "Connecticut",
+        "country": "United States",
+        "events": 3,
+        "dates": [
+          "2026-11-19",
+          "2026-11-21",
+          "2026-11-29"
+        ]
+      },
+      {
+        "county": "Allegheny County",
+        "region": "Pennsylvania",
+        "country": "United States",
+        "events": 3,
+        "dates": [
+          "2026-11-25",
+          "2026-11-27",
+          "2026-11-30"
+        ]
+      },
+      {
         "county": "Contra Costa County",
         "region": "California",
         "country": "United States",
@@ -23936,16 +24105,6 @@
         "events": 2,
         "dates": [
           "2026-11-16",
-          "2026-11-21"
-        ]
-      },
-      {
-        "county": "South Central Connecticut Planning Region",
-        "region": "Connecticut",
-        "country": "United States",
-        "events": 2,
-        "dates": [
-          "2026-11-19",
           "2026-11-21"
         ]
       },
@@ -23997,16 +24156,6 @@
         "dates": [
           "2026-11-18",
           "2026-11-24"
-        ]
-      },
-      {
-        "county": "Northampton County",
-        "region": "Pennsylvania",
-        "country": "United States",
-        "events": 2,
-        "dates": [
-          "2026-11-20",
-          "2026-11-25"
         ]
       }
     ],
@@ -24060,23 +24209,23 @@
       "to": "2026-11-29",
       "days": 14,
       "hoax": {
-        "total": 92,
+        "total": 93,
         "bomb": 61,
-        "swatting": 31,
-        "schools": 55,
+        "swatting": 32,
+        "schools": 56,
         "by_sector": {
           "K-12": 51,
           "Retail": 11,
           "Transit": 6,
           "Venue": 6,
           "Workplace": 5,
-          "Higher Ed": 4,
+          "Higher Ed": 5,
           "Healthcare": 3,
           "Government": 3,
           "Other": 3
         },
         "states": 32,
-        "confirmed_hoax": 34,
+        "confirmed_hoax": 35,
         "arrests": 3,
         "under_investigation": 50,
         "per_day": {
@@ -24093,7 +24242,7 @@
           "2026-11-26": 0,
           "2026-11-27": 6,
           "2026-11-28": 3,
-          "2026-11-29": 1
+          "2026-11-29": 2
         },
         "per_day_schools": {
           "2026-11-16": 8,
@@ -24109,7 +24258,7 @@
           "2026-11-26": 0,
           "2026-11-27": 1,
           "2026-11-28": 1,
-          "2026-11-29": 0
+          "2026-11-29": 1
         }
       },
       "suspicious_mail": {
@@ -24119,14 +24268,14 @@
     }
   },
   "last_run": {
-    "ingested": 128,
-    "skipped_seen": 105,
-    "recognized": 9,
-    "new": 0,
-    "updated": 0,
-    "rejected": 13,
+    "ingested": 123,
+    "skipped_seen": 70,
+    "recognized": 27,
+    "new": 7,
+    "updated": 2,
+    "rejected": 25,
     "errors": 0,
-    "attempted": 23,
+    "attempted": 53,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -24142,7 +24291,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 47
+        "items": 45
       },
       {
         "edition": "GB:en",
@@ -24156,7 +24305,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 48
+        "items": 51
       },
       {
         "edition": "CA:en",
@@ -24170,10 +24319,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 29
+        "items": 44
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-11-30T08:17:26.703588Z"
+    "ran_at": "2026-11-30T21:30:20.406809Z"
   }
 }
