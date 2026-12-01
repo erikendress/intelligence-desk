@@ -1,7 +1,67 @@
 {
-  "generated": "2026-11-30T21:30:20.433311Z",
-  "count": 1180,
+  "generated": "2026-12-01T10:55:24.740139Z",
+  "count": 1184,
   "incidents": [
+    {
+      "id": 1985,
+      "country": "Canada",
+      "date": "2026-12-01",
+      "school": "Scotiabank Arena",
+      "city": "Toronto",
+      "state": "Ontario",
+      "sector": "Venue",
+      "type": "Suspicious Package / Mail",
+      "response": "Evacuation",
+      "outcome": "Resolved \u2013 no cause found",
+      "cluster": "Scotiabank Arena suspicious package Dec 2026",
+      "notes": "suspicious package reported outside Scotiabank Arena",
+      "lat": 43.6535,
+      "lng": -79.3839,
+      "src": "CTV News",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcEJ3WWU0LXctMUpzRFQxTHhWWk4zc2VhTktRRElvZGZwUlV0SnJ2MFBRT0FkOG5OWldpMy10UU9OUzJlU0l4ZlA5TVJmVkV2STliWi12alVybmp5andibll5RkZkQUUzLVJZdHhUb3lIeThPdFRnRVdKdTZEQUpsU1J4VGNNQmxqcnAxbFNyVHZXdkdZaWxTeUJ0RzFIZXNQUENfejA2Ym8wNUpfSTJydEs5ekdETU92VTJuM05lcDZteV9uRkVMRkpLZHRoTTJ6dmc?oc=5",
+      "sources": 3,
+      "county": null
+    },
+    {
+      "id": 1982,
+      "country": "United States",
+      "date": "2026-12-01",
+      "school": "Schools in Mariposa",
+      "city": "Mariposa",
+      "state": "California",
+      "sector": "K-12",
+      "type": "Swatting / Active-Shooter Hoax",
+      "response": "Lockdown",
+      "outcome": "Under investigation",
+      "cluster": "Mariposa-swatting-2026-12-01",
+      "notes": "Mariposa schools go on lockdown after swatting call, officials say",
+      "lat": 37.4822,
+      "lng": -119.964,
+      "src": "YourCentralValley.com",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMDFGaXczc3lqVU1QSjZnLWhwNEtYdzl2NllSMTU4NmN4VkRTQVRaWlFKVnpZSi1UdGNLQ3hnODhKYUhtbm9DeDY5bk1WdEFyTnRpSUdNZHM4V0ZNVk9meURlbUszbnZacFlWQnVfbXhYYk9jLVVEckNwTk9PeU85S1FxWFBobm1JbzZr0gGQAUFVX3lxTFBxTzdoLU5xZHFqTHVvX1lhcHB0em80ek1jVzFBdUhOUml0bVh4THp2NUNqempXcGNuOFFfemhSQzQ1M09aVVl6M3lPU01mTEZTc1A5VktXdUxET2s1YWc2X3l6QW9iYXVmOGxRMHBZa1QyaDA0Q0YzOFF4a2t6WndYR0ZsRk5MTlhpVFgxejU3Tw?oc=5",
+      "sources": 1,
+      "county": "Mariposa County"
+    },
+    {
+      "id": 1983,
+      "country": "United States",
+      "date": "2026-11-30",
+      "school": "Idaho State Capitol",
+      "city": "Boise",
+      "state": "Idaho",
+      "sector": "Government",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Under investigation",
+      "cluster": "Idaho State Capitol bomb threat 2026-11-30",
+      "notes": "Idaho State Capitol deemed safe after bomb threat investigation closes downtown streets",
+      "lat": 43.6166,
+      "lng": -116.2009,
+      "src": "KGW",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWWpaeFlaQUNPM1p0NDRWRzhGd1NobW1OUHgtandFY1VHaVVGbFV3Z0Y3TmZ4UmVGYVBtLTd6aEdSd0tVeHlCVjEzaGlyTVZXTmFNVWtKTGF3d01uaHVneDJXVU5LZEhPeVJ4UEZMWV8yei1EWVhBVWNEc3Z5RzJhVGJmRWdWaDU2eGRKSy0wYzVELU1BVV9Ya0lkcVBwMEZNcS1qQVhwaThfaHlseWxJSTRQbnNPOEE4UHJZY19ZZFQwU0pPcWRqVDVn?oc=5",
+      "sources": 2,
+      "county": "Ada County"
+    },
     {
       "id": 1981,
       "country": "United Kingdom",
@@ -39,7 +99,7 @@
       "lng": -122.3301,
       "src": "MyNorthwest.com",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Zc25SdnE1SUlaeFdjMUdiZVNtYU5Ga3p6VFVhSk1NVGt5a2dUNG9aVVRqRkZ3VzVpRkZNRG4ycmZFVTBuQ2lpS3JYdVNMbDc2UE1kM2RMbDk3OVVDOVVQbFVEcG5SMDRkNlRxdnNyMWUyYlFPaE1aRWZtUQ?oc=5",
-      "sources": 16,
+      "sources": 32,
       "county": "King County"
     },
     {
@@ -79,14 +139,14 @@
       "sector": "K-12",
       "type": "Credible Threat",
       "response": "Shelter-in-place",
-      "outcome": "Under investigation",
+      "outcome": "Arrest made",
       "cluster": "Marblehead High School explosion 2026-11-30",
       "notes": "Explosion Sends Marblehead High School Into Shelter-In-Place",
       "lat": 42.5001,
       "lng": -70.8578,
       "src": "Patch",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWHNPanlZWk1kZ2ZIMVRETGNJNGxOaTNhN2dHd0dhdVd3WEktekNIZ0x0Yzh1N3dwY1k2QThUSUFWWms0ZG5xSlRJc3dvTmFaSEEwcDNGZ25qWnM2Tm9Yb3VleV9iSmdPeEJ4M0tZZDhjaTVWakE0RHlRdDdsdjBWdFlSZWVBS241Z3MxRm54NUwxU3VvdXVTb2NtMUdmUTdPWXNfT9IBwAFBVV95cUxQclVNeWxEU2RBeDVDeEFoUGJ3eHRBV1FRczBDUGJWSjJDMGNWV2RHR2M5QlBtWEsyT1FYbzVybUgzS2xNWjFscHprTWV3N0U1dkwta3pVRE1PRmFsMVBVOTlOc3puQjVrQk1HeGRSMWFJS1RvRmtwTVI5ZU5qSnRSdXk5S1d6MjYxV3VKVkNWT2hwbFdhWkhqMHVWQzdMQ2Z1TWxiUlcxT2RZTTNZclZOSTkwUi1Idnk1YVliVEhMQzA?oc=5",
-      "sources": 1,
+      "sources": 2,
       "county": "Essex County"
     },
     {
@@ -147,7 +207,14 @@
       "src": "WTNH.com",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMS1Pb2YtcHR4N3lBT2k2MmMxZW4wSXNrVkVKMzUxNk1Mb21KUm9IUXZKMnFmZlI1cFZJZmYzeG92bmVURmxGblB2ejVSZjdiY0JrYXRVTXktTlZOZHZ3Y2NDZkJ5UU54bHFSVy1tVWlwajIxMzIwbHU1YjBIZGtoN2RxR1NJdzBoUVYzTlhiQkFaT0JoRk1GMFNNYWpXb3FYVDNKSkFJYkdLWUlfamF4ZzJwWFN0OUFfUExibWdLYk54SzZWUnRnUGxPckdrb211ZklZ0gHYAUFVX3lxTE5RdkdRMVp3cUlwZUZGdjZ5VE1mdUkwUEg1anRQUk8tTXYtaEFWNzRQUXA0UkEyU2ZGRFljVlVGOWpneDExbVhKS2RrVW9XUGVKZFk4YXI1VzctakJtMFlnVThoNGZZWjE0V0tXVDA4NmVOSlZBT3FJLUdhME5ucDBOT05NSGxGd1ZLelBzNi1hNVBZMDF4a295WWZwOVpRbEx6aHFCTFRzekx0M1p4YTdwY0NqUVEyVEVlcGRCalhlWFdUWWVBcU11cW1MenNZOHVuU2xvek5weA?oc=5",
       "sources": 2,
-      "county": "South Central Connecticut Planning Region"
+      "county": "South Central Connecticut Planning Region",
+      "signals": {
+        "repeat": {
+          "prior": 1,
+          "first": "2026-11-27",
+          "window_days": 7
+        }
+      }
     },
     {
       "id": 1972,
@@ -237,6 +304,33 @@
       "county": "Snohomish County"
     },
     {
+      "id": 1984,
+      "country": "United States",
+      "date": "2026-11-27",
+      "school": "Quinnipiac University",
+      "city": "Hamden",
+      "state": "Connecticut",
+      "sector": "Higher Ed",
+      "type": "Swatting / Active-Shooter Hoax",
+      "response": "Lockdown",
+      "outcome": "Confirmed hoax",
+      "cluster": "Quinnipiac University gunman hoax Nov 2026",
+      "notes": "campus gunman hoax",
+      "lat": 41.3836,
+      "lng": -72.902,
+      "src": "Norwalk Hour",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOd0FYaTB6TlJocTB5VE5QSy1ZMGZ6QmxVSUVBTjBmNE9nY2I0Xy00SEo3UG9jR1Q0Z01JMEZHaWlWNEtzWkh4aU4yYWhadVBlSGNoa2lVYlFvcXhjMUhZS1lSNERlbS1RVjU0U0NrUElNSUh6d08wdFVqcDVzdmpFTWRTN21nVEJhV0Ztd2RWc19GYnFkdG5xZ0xuREo?oc=5",
+      "sources": 1,
+      "county": "South Central Connecticut Planning Region",
+      "signals": {
+        "repeat": {
+          "prior": 1,
+          "first": "2026-11-21",
+          "window_days": 7
+        }
+      }
+    },
+    {
       "id": 1973,
       "country": "United States",
       "date": "2026-11-27",
@@ -253,7 +347,7 @@
       "lng": -120.7373,
       "src": "OregonLive.com",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRTB2M1NwMnF2dHp0ZkRXM1FNTFJlNGd6UDBHWG4yRFRvZ3k4TXpnZnp4ZFZTYWF0VndxYmhpM2FDbXVtczdqRVFHRnY1YjlTWFhXT1B0OHU2ZGc1NUdEZ2kzZzJRNTE4bW03Umc4d2xuSHpKS1hTYm9SWG91VFA2UF9fWjZXRTJBOWRfRUpzY19taHZSRE5Zc2pSZkJNZlA5TDNia0ZuMzUtaEFNYXFjVlppSlVRdlFBOV9ROVREVFlKT3hPaGpoUGFla3Y4SFdNVkJlc0FR0gHqAUFVX3lxTFBZSzZ3eWExZ3VHd1h5cnVpV1NIazdpTGhOTWYybm80dGhiX3hFWTFFNFdUemFuVHM2MGctR3VCR1lHeXZFaV96elVWMzR5eG1XOTA2M3o0cy1iMmdmREwyaEJETFZVUC1xTko4eDJVdWtabDNZc1luaXN3OVQxSHZmb1M1YUUzM3JOZnJfMnRPZWF2MjYwN0JFSEpiNlFDcnhPVFF6dzZVUFR6S2lDcWd6SnB0QXp6NE9pVHNKbUtEMVBHUGtwWTBldHpzZXIyUHB2UFp1OVpQem9wZkMydVNoX3ZwNzNSRzM1Zw?oc=5",
-      "sources": 2,
+      "sources": 3,
       "county": null
     },
     {
@@ -10208,14 +10302,7 @@
       "src": "YourCentralValley.com",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOb254UGRVUk1PczRDeUpxelRlbE1VSkYwNU1jdWhZbTliaG5EM2lrNjEtQ0tCa21wYVh3dXowRDVQY05nQk1PamwtNkN5Q19JMnNxaVBvb3F5b3ZGRTJxbjRwOFY2QUdVa0paUHduS09sNVZUVThmTjNCd0E3a3dsUU1RV2EtNGlx0gGOAUFVX3lxTE5Qb3ZmcWZLNTJyWUo2eWtXWUJuamNJZUR5QzRSVkZibDJKV3ZWUjFuVlNuM2JwOGNHZlVkZWlqTkFVMGVNcFBNeW80aTZqdVpfbTJXWmRDT2NSLU45UEo2ZklCMk9Ec05yM2VTLU9RUXlvQk41dGlhRjFuR1ZFQzNJNE1JTXE1d2poM2NDdGc?oc=5",
       "sources": 1,
-      "county": "Merced County",
-      "signals": {
-        "repeat": {
-          "prior": 1,
-          "first": "2026-10-16",
-          "window_days": 7
-        }
-      }
+      "county": "Merced County"
     },
     {
       "id": 1488,
@@ -10235,14 +10322,7 @@
       "src": "YourCentralValley.com",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOb254UGRVUk1PczRDeUpxelRlbE1VSkYwNU1jdWhZbTliaG5EM2lrNjEtQ0tCa21wYVh3dXowRDVQY05nQk1PamwtNkN5Q19JMnNxaVBvb3F5b3ZGRTJxbjRwOFY2QUdVa0paUHduS09sNVZUVThmTjNCd0E3a3dsUU1RV2EtNGlx0gGOAUFVX3lxTE5Qb3ZmcWZLNTJyWUo2eWtXWUJuamNJZUR5QzRSVkZibDJKV3ZWUjFuVlNuM2JwOGNHZlVkZWlqTkFVMGVNcFBNeW80aTZqdVpfbTJXWmRDT2NSLU45UEo2ZklCMk9Ec05yM2VTLU9RUXlvQk41dGlhRjFuR1ZFQzNJNE1JTXE1d2poM2NDdGc?oc=5",
       "sources": 1,
-      "county": "Merced County",
-      "signals": {
-        "repeat": {
-          "prior": 1,
-          "first": "2026-10-16",
-          "window_days": 7
-        }
-      }
+      "county": "Merced County"
     },
     {
       "id": 1486,
@@ -24027,7 +24107,7 @@
   ],
   "signals": {
     "version": "1",
-    "computed": "2026-11-30",
+    "computed": "2026-12-01",
     "definitions": {
       "repeat": "another hoax threat in the same county within the prior 7 days (~2x base rate; usually a local serial offender)",
       "wave": "same-day hoax threats in 3+ counties of one state (remote-caller sweep)",
@@ -24036,24 +24116,14 @@
     "waves": [],
     "repeat_counties": [
       {
-        "county": "Los Angeles County",
-        "region": "California",
-        "country": "United States",
-        "events": 3,
-        "dates": [
-          "2026-11-16",
-          "2026-11-20",
-          "2026-11-25"
-        ]
-      },
-      {
         "county": "South Central Connecticut Planning Region",
         "region": "Connecticut",
         "country": "United States",
-        "events": 3,
+        "events": 4,
         "dates": [
           "2026-11-19",
           "2026-11-21",
+          "2026-11-27",
           "2026-11-29"
         ]
       },
@@ -24069,26 +24139,6 @@
         ]
       },
       {
-        "county": "Contra Costa County",
-        "region": "California",
-        "country": "United States",
-        "events": 2,
-        "dates": [
-          "2026-11-16",
-          "2026-11-17"
-        ]
-      },
-      {
-        "county": "Peoria County",
-        "region": "Illinois",
-        "country": "United States",
-        "events": 2,
-        "dates": [
-          "2026-11-16",
-          "2026-11-18"
-        ]
-      },
-      {
         "county": "Jefferson County",
         "region": "Alabama",
         "country": "United States",
@@ -24096,16 +24146,6 @@
         "dates": [
           "2026-11-18",
           "2026-11-19"
-        ]
-      },
-      {
-        "county": "Boone County",
-        "region": "Missouri",
-        "country": "United States",
-        "events": 2,
-        "dates": [
-          "2026-11-16",
-          "2026-11-21"
         ]
       },
       {
@@ -24157,6 +24197,46 @@
           "2026-11-18",
           "2026-11-24"
         ]
+      },
+      {
+        "county": "Los Angeles County",
+        "region": "California",
+        "country": "United States",
+        "events": 2,
+        "dates": [
+          "2026-11-20",
+          "2026-11-25"
+        ]
+      },
+      {
+        "county": "Northampton County",
+        "region": "Pennsylvania",
+        "country": "United States",
+        "events": 2,
+        "dates": [
+          "2026-11-20",
+          "2026-11-25"
+        ]
+      },
+      {
+        "county": "Pennington County",
+        "region": "South Dakota",
+        "country": "United States",
+        "events": 2,
+        "dates": [
+          "2026-11-22",
+          "2026-11-25"
+        ]
+      },
+      {
+        "county": "Clackamas County",
+        "region": "Oregon",
+        "country": "United States",
+        "events": 2,
+        "dates": [
+          "2026-11-24",
+          "2026-11-27"
+        ]
       }
     ],
     "stacked_recent": [
@@ -24205,31 +24285,30 @@
     ],
     "headline": {
       "country": "United States",
-      "from": "2026-11-16",
-      "to": "2026-11-29",
+      "from": "2026-11-17",
+      "to": "2026-11-30",
       "days": 14,
       "hoax": {
-        "total": 93,
-        "bomb": 61,
-        "swatting": 32,
-        "schools": 56,
+        "total": 85,
+        "bomb": 55,
+        "swatting": 30,
+        "schools": 49,
         "by_sector": {
-          "K-12": 51,
+          "K-12": 44,
           "Retail": 11,
-          "Transit": 6,
-          "Venue": 6,
-          "Workplace": 5,
+          "Venue": 5,
           "Higher Ed": 5,
-          "Healthcare": 3,
-          "Government": 3,
+          "Transit": 5,
+          "Workplace": 4,
+          "Healthcare": 4,
+          "Government": 4,
           "Other": 3
         },
         "states": 32,
-        "confirmed_hoax": 35,
+        "confirmed_hoax": 31,
         "arrests": 3,
-        "under_investigation": 50,
+        "under_investigation": 46,
         "per_day": {
-          "2026-11-16": 12,
           "2026-11-17": 7,
           "2026-11-18": 9,
           "2026-11-19": 11,
@@ -24240,12 +24319,12 @@
           "2026-11-24": 7,
           "2026-11-25": 11,
           "2026-11-26": 0,
-          "2026-11-27": 6,
+          "2026-11-27": 7,
           "2026-11-28": 3,
-          "2026-11-29": 2
+          "2026-11-29": 2,
+          "2026-11-30": 3
         },
         "per_day_schools": {
-          "2026-11-16": 8,
           "2026-11-17": 6,
           "2026-11-18": 6,
           "2026-11-19": 9,
@@ -24256,26 +24335,27 @@
           "2026-11-24": 5,
           "2026-11-25": 5,
           "2026-11-26": 0,
-          "2026-11-27": 1,
+          "2026-11-27": 2,
           "2026-11-28": 1,
-          "2026-11-29": 1
+          "2026-11-29": 1,
+          "2026-11-30": 0
         }
       },
       "suspicious_mail": {
-        "total": 9,
-        "government": 3
+        "total": 7,
+        "government": 1
       }
     }
   },
   "last_run": {
-    "ingested": 123,
-    "skipped_seen": 70,
-    "recognized": 27,
-    "new": 7,
-    "updated": 2,
+    "ingested": 140,
+    "skipped_seen": 89,
+    "recognized": 25,
+    "new": 4,
+    "updated": 1,
     "rejected": 25,
     "errors": 0,
-    "attempted": 53,
+    "attempted": 51,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -24291,7 +24371,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 45
+        "items": 60
       },
       {
         "edition": "GB:en",
@@ -24305,7 +24385,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 51
+        "items": 60
       },
       {
         "edition": "CA:en",
@@ -24319,10 +24399,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 44
+        "items": 48
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-11-30T21:30:20.406809Z"
+    "ran_at": "2026-12-01T10:55:24.717971Z"
   }
 }
