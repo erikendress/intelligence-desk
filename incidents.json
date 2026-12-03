@@ -1,46 +1,240 @@
 {
-  "generated": "2026-12-02T09:04:36.449718Z",
-  "count": 1205,
+  "generated": "2026-12-03T11:36:13.041896Z",
+  "count": 1217,
   "incidents": [
     {
-      "id": 2006,
-      "country": "United Kingdom",
-      "date": "2026-12-02",
-      "school": "UK airbase used by US forces",
-      "city": null,
-      "state": "England",
-      "sector": "Other",
-      "type": "Suspicious Package / Mail",
-      "response": null,
+      "id": 2018,
+      "country": "United States",
+      "date": "2026-12-03",
+      "school": "Quinnipiac University",
+      "city": "Hamden",
+      "state": "Connecticut",
+      "sector": "Higher Ed",
+      "type": "Weapon / Intruder",
+      "response": "Lockdown",
       "outcome": "Under investigation",
-      "cluster": "UK airbase suspicious package 2026-12-02",
-      "notes": "Suspicious package reported at UK airbase used by US forces",
-      "lat": 51.503,
-      "lng": -0.0015,
-      "src": "A News",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOREEwaENPSXgzeFlGMmFNXzZuSlNILUY2anNMSXBHdG9iWFV0anIzREc3YjBzZEZiYUtDQkVWemZuSEVWemhyX2EwUHI0QTdqUVplUE1qU0dJSGg5YVMweGJqUEdsZFk4MkFnOWxjMGk3TFh4OG93NGhGTnlFWUNuWF80ODAxdHFDd2UtSzVJMHdnckZiaFVrUmhQMnpOLVRYWWRzV3dGU0o?oc=5",
+      "cluster": "Quinnipiac University suspected gunman 2026-12-03",
+      "notes": "Quinnipiac University lockdown lifted after suspected gunman report",
+      "lat": 41.3836,
+      "lng": -72.902,
+      "src": "KATU",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNR2N2eV9FSFBCSktkZFZQeW9iVGxpbE04cjVmb0NHRUhfaVFwTXlwaTNnRFFMR2VyRmtlUTE3MlZrVmRsRm5Qbm9RUDh2RHZFNjQtUUIwVk11a0JDQV9zZzZiMjhCSFRmRlJYRm0tdUxNU1J3NzNwa1VwSC01QmxacFJwbnlYQm01ZTJpcEJvNXZBVHdvLTQxQ0FSbzdRLUFkaXpBdXJvS1dlZ2N3dDg3LVozenNJZlp0OFNtaGhYX2pQaWlrNVhPOUFkbGNDUjVxeVpV?oc=5",
       "sources": 1,
-      "county": "Royal Borough of Greenwich"
+      "county": "South Central Connecticut Planning Region"
     },
     {
-      "id": 2001,
+      "id": 2014,
+      "country": "United States",
+      "date": "2026-12-03",
+      "school": "Elementary School in Bisbee",
+      "city": "Bisbee",
+      "state": "Arizona",
+      "sector": "K-12",
+      "type": "Bomb Threat",
+      "response": null,
+      "outcome": "Resolved \u2013 no cause found",
+      "cluster": "Bisbee-AZ-bomb-threat-elementary-20261203",
+      "notes": "No devices located after bomb threat report at elementary school in Bisbee",
+      "lat": 31.4417,
+      "lng": -109.916,
+      "src": "KVOA",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPQ2tTUXRtSHUxcVZFdS1pWnQxN0FleUhxNDJMRlp6TndiVWNXWjhFdU1OMlZOaFJyWTAzSzEzSUJUdDg3RkdQQmc4dFhYNXlmcHYwS2VjbTFObm9ISEdnUXlSTWRUSjNvdEtFNzVfQ0t3eUFra1dTaUVSQWI5RjlPUUthWTlMZWFnajNuOHhkZlRXMXc2d3ZvRndDVUhOclZrRTNTeEoxdkc1ZHBoX1NqUHFIT1k2SFRXSUNQbnh6Nlo4dVdvMlVjUVp4ZW05RWstblZCdnM3SEpVQzZ6cnp4aGktUWk0SDFpVXJYWm1oQ2MtaVR1?oc=5",
+      "sources": 2,
+      "county": "Cochise County"
+    },
+    {
+      "id": 2008,
+      "country": "United States",
+      "date": "2026-12-03",
+      "school": "Clear Creek Middle",
+      "city": "Amana",
+      "state": "Iowa",
+      "sector": "K-12",
+      "type": "Swatting / Active-Shooter Hoax",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Amana swatting calls Dec 2026",
+      "notes": "'Swatting' calls reported at Iowa Valley Elementary, Clear Creek Middle Amana School",
+      "lat": 41.8,
+      "lng": -91.8707,
+      "src": "KCRG",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNN0JhcGlZRU9FZ1lCejRNRG5rTmYwNGg4YXlncE9vOEpTOWJMY050WHo4LXMzQm9OMjZzTU0tZ2hLU0swNzBNcW1aZkJBWE5DMy1MNThOYmlmRGl6MlIyZXhNY2g3WVY2ZHRkblRTWkdEZHNWNm04aV9STl9aSFlzUnRPMWFEaUR2cVp2NDFEVUR5eVJLM0hoNDV4UFhUZVY1YWhFUWFyX3RJbkJTQ0ludw?oc=5",
+      "sources": 1,
+      "county": "Iowa County"
+    },
+    {
+      "id": 2007,
+      "country": "United States",
+      "date": "2026-12-03",
+      "school": "Iowa Valley Elementary",
+      "city": "Amana",
+      "state": "Iowa",
+      "sector": "K-12",
+      "type": "Swatting / Active-Shooter Hoax",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Amana swatting calls Dec 2026",
+      "notes": "'Swatting' calls reported at Iowa Valley Elementary, Clear Creek Middle Amana School",
+      "lat": 41.8,
+      "lng": -91.8707,
+      "src": "KCRG",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNN0JhcGlZRU9FZ1lCejRNRG5rTmYwNGg4YXlncE9vOEpTOWJMY050WHo4LXMzQm9OMjZzTU0tZ2hLU0swNzBNcW1aZkJBWE5DMy1MNThOYmlmRGl6MlIyZXhNY2g3WVY2ZHRkblRTWkdEZHNWNm04aV9STl9aSFlzUnRPMWFEaUR2cVp2NDFEVUR5eVJLM0hoNDV4UFhUZVY1YWhFUWFyX3RJbkJTQ0ludw?oc=5",
+      "sources": 1,
+      "county": "Iowa County"
+    },
+    {
+      "id": 2017,
+      "country": "United States",
+      "date": "2026-12-02",
+      "school": "Founders Classical Academy of Leander",
+      "city": "Leander",
+      "state": "Texas",
+      "sector": "K-12",
+      "type": "Bomb Threat",
+      "response": null,
+      "outcome": "Resolved \u2013 no cause found",
+      "cluster": "Founders Classical Academy of Leander bomb threat 2026-12-02",
+      "notes": "bomb threat at Founders Classical Academy of Leander",
+      "lat": 30.5736,
+      "lng": -97.8567,
+      "src": "KEYE",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTU1IYnpWdTFzTVBpVDFTRjhlSi1PeTVrdlFHWFlZU3BWdTBkYUVabGlzS1I3LUUtT2h2ZDV3aF90M21rTkwzOFdPNkVvcXRvY0lhSWpMMHdRTDBjWmp6X2JxNmZXNkljZWxJeTQtYXA5cjdXcDV5RkdKOWQtakczRC1pYnVoQVNiVDdhOVQ4cG1QdGIwYnZGMk9KYXZiMkhZOFkxNm1Rbw?oc=5",
+      "sources": 1,
+      "county": "Williamson County"
+    },
+    {
+      "id": 2016,
       "country": "United Kingdom",
       "date": "2026-12-02",
-      "school": "British airbase",
-      "city": null,
+      "school": "Heathrow Airport",
+      "city": "London",
       "state": "England",
-      "sector": "Other",
+      "sector": "Transit",
       "type": "Suspicious Package / Mail",
       "response": "Lockout/Secure",
-      "outcome": "Resolved \u2013 no cause found",
-      "cluster": "British airbase suspicious package 2026-12-02",
-      "notes": "Suspicious package found at British airbase poses no threat, US military says",
-      "lat": 51.503,
-      "lng": -0.0015,
-      "src": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMTZkbFdhcWx6VUZWdVJUa2dqWHFPelQtYWE4VnphT2Z1UkFqdXF1ZVd3SmI4ZzVaXzVRMnp1X3NndVVzcTJWQmhjZkV5Q2h3aWZiTUc3VnJ1NEFmd0JVcnphc2NHUktXTHFVOGtCcTF2dF82OGt5Q2VoaUxOV21mdEZxNEtKakZnenVJZ25TekJBSk9RRnEwWHVaM3JQblE3cmc?oc=5",
-      "sources": 3,
-      "county": "Royal Borough of Greenwich"
+      "outcome": "Under investigation",
+      "cluster": "Heathrow Airport suspicious package 2026-12-02",
+      "notes": "'Suspicious package' sparks police response and road closure at Heathrow Airport",
+      "lat": 51.5074,
+      "lng": -0.1278,
+      "src": "Yahoo News UK",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWXhDdnU1YlVMVGxuY2pRajZoRnNaZkxKeUU2V01pa0RlOEVXblR6RzE3MkU5eHVLQjRGaWYyR1RYZWhNaXoyZ3pzdWZaVXB4UjIyVF9xbVlNRkJjRVR1OWhRcXJscms0Z2pHTlJSUlJzWlY4M2JUd1N4SHBoTl9POWcyMjVRNUp1c0E?oc=5",
+      "sources": 1,
+      "county": null
+    },
+    {
+      "id": 2015,
+      "country": "United States",
+      "date": "2026-12-02",
+      "school": "Colter Elementary",
+      "city": "Jackson",
+      "state": "Mississippi",
+      "sector": "K-12",
+      "type": "Bomb Threat",
+      "response": null,
+      "outcome": "Confirmed hoax",
+      "cluster": "Colter Elementary Jackson bomb threat 2026-12-02",
+      "notes": "Hoax bomb threat at Colter Elementary in Jackson",
+      "lat": null,
+      "lng": null,
+      "src": "Local News 8",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRjdJNTlLLURTNnZiZldZcGxNTHFlX0FCSzB6RmVxVEtCVmcxUmE5SUFZUzBnSzZCcF9jQndZaVVUVVIyQUZhX05VdGQ0akYxOVVFcTU4T1hPbFd3SHJDaDEwTXBMVHg5Z1dBUmpEY0JWNUZxM1ZidVAySU9ITVhUXzZuVGtZREQ1NGdNcVBsMDZPR3pIMmpxZHp2N1ZkdXRf?oc=5",
+      "sources": 1,
+      "county": null
+    },
+    {
+      "id": 2013,
+      "country": "United States",
+      "date": "2026-12-02",
+      "school": "Dakota Montessori School",
+      "city": "Fargo",
+      "state": "North Dakota",
+      "sector": "K-12",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Confirmed hoax",
+      "cluster": "Dakota Montessori School bomb threat Fargo ND 2026-12-02",
+      "notes": "Fargo Police clear Dakota Montessori School after bomb threat found not credible",
+      "lat": 46.8772,
+      "lng": -96.7898,
+      "src": "Valley News Live",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbW1FMm8xXzlRZzUzeWczZWxSN1hpdlJfYXIyb2NvUmRCREtSME5ISHNOdEt6N2pqbTM4Qzd3ODU3dGoxYm9VVV90VVh0RHhWams0ZFdna0lPeEdfTFBiOWExdU1ZU0Y0TTl3RUxyTENabXNCQmRSN3N2bjhlZnJ3eFhzUXRKeUV2clpqV1V6TU41MTNMWWREdVJLMkhzUUI4ZW8xR1F2NTdiaGhNdURvOFpkX1Z1cXVCX2wyb3RfVjbSAdQBQVVfeXFMTVRENHFDV2JHV2ltRXZ5ZHR0OTZ0WnppQlpnbFlEVHhHQ1ktX0RPTlZ5dmUzNmNzTmlRUzZNeUdoY0VPVmhjRXBlRnNGSlhNdlRwaUlUR2tkMGFoWndZRnJSdmxBejZSRm1oOXV1d3I1OXRDeEVoNERNTWF5b3AzRUlmYy1wTDg5RExFdkxBVXpLME9Ccmkxc0lIcldtVlFxNFFTRGlmbG9nd2ZRdTZ3SjV4MkdaakR6X0ZEd2g2c3Y5Q1dxLUVXQ2lnU1NxNUVpVUxQWmU?oc=5",
+      "sources": 4,
+      "county": "Cass County"
+    },
+    {
+      "id": 2012,
+      "country": "United States",
+      "date": "2026-12-02",
+      "school": "Burlington daycare",
+      "city": "Burlington",
+      "state": "Vermont",
+      "sector": "Other",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Under investigation",
+      "cluster": "Burlington VT daycare bomb threat 2026-12-02",
+      "notes": "Burlington daycare bomb threat forces infants, toddlers outside",
+      "lat": 44.4762,
+      "lng": -73.2129,
+      "src": "Burlington Free Press",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNeFJWbHdFQjBiZ0pLcFg1NVlwY2s2OGZOYWJMQ1k5X0hqYllmb2ZMeVN2S3l5Z1RseTZVNnZ6STNPVDZWcFZDOFliOGhlUE5TM3VSZFFxejcyZkRKWDRFbGhjZTFHRlA5X0hLVVlYWHplTEN4LWFKMXBwWnM1cElXdzU2cHJJSE95czdKdy1yWjdHV1pkU3dXeklhQlM0YXV4cU1mbGVMQ3EyZUhlY1BjZ0lrSkxtcWFybUo3ZzBmM3NfQkw4WHBoVFUtOURTQXlfYjhfU29pSGlKeTJQbXVLeg?oc=5",
+      "sources": 1,
+      "county": "Chittenden County",
+      "signals": {
+        "repeat": {
+          "prior": 1,
+          "first": "2026-12-01",
+          "window_days": 7
+        }
+      }
+    },
+    {
+      "id": 2011,
+      "country": "United States",
+      "date": "2026-12-02",
+      "school": "Burlington Children's Space",
+      "city": "Burlington",
+      "state": "Vermont",
+      "sector": "Other",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Under investigation",
+      "cluster": "Burlington Children's Space bomb threat 2026-12-02",
+      "notes": "Police investigating bomb threat at Burlington Children's Space",
+      "lat": 44.4762,
+      "lng": -73.2129,
+      "src": "WSMV",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVXdGWmpMRXBBQTFyN0lNSGMwaHh0ZjBRd1pyUEpNX3VqcHU5S1U5S0VzcEs3blpVbHY1czdwOVR5R291MjI0TmJ6THZjbnM5YlRTLUNQS0pYaVMtZ3ZwLUdDTlhGWkFZMk9Lb2ZxUWs3ZW9vV0ZuWld6bjBySTlRb19TWjA4NzdNYXdmZVlsa1lydTlvM1g2dEx2emhZb2M?oc=5",
+      "sources": 8,
+      "county": "Chittenden County",
+      "signals": {
+        "repeat": {
+          "prior": 1,
+          "first": "2026-12-01",
+          "window_days": 7
+        }
+      }
+    },
+    {
+      "id": 2009,
+      "country": "United States",
+      "date": "2026-12-02",
+      "school": "Marksville High School",
+      "city": "Marksville",
+      "state": "Louisiana",
+      "sector": "K-12",
+      "type": "Bomb Threat",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Marksville High School bomb threat 2026-12-02",
+      "notes": "Marksville High receives bomb threat",
+      "lat": 31.128,
+      "lng": -92.0662,
+      "src": "KALB | News Channel 5",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE40WTQxWkptUVlEY1N3ZWQ2ckJHWGMxMmNHU3Q2VkdzYUM2dFdlY1BfLTFla2toM09RNjhZeVlEcWdscVdfaUJyQTZmdUlxWHQyZ29ibUtzaXRPMkxQRzk3dGxMbG0zM2F4Qk50dkRXaHB3U2VNa0FMcA?oc=5",
+      "sources": 1,
+      "county": "Avoyelles Parish"
     },
     {
       "id": 1988,
@@ -61,6 +255,26 @@
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTGZNN1FQblJlX20tekpoWGtTbHloTjhncmRZb1JXTlAzNVU4dmJmaldXdmxEcE00TFVmTmxObzZKX25qLVZicXMyT0JoODhrWWx1XzltZTItRjZ4MVZnb2ZLYU03cTdGMENmMzhuSDhzQkd4LUhhN0ViWE5fR0d4dndXOTJ1cjVWMTZzUFpOQWRPbWluQWdxem9RMkJhS1YzUWV6U3l6Z1I0TGpNVGc?oc=5",
       "sources": 1,
       "county": "Hardin County"
+    },
+    {
+      "id": 2006,
+      "country": "United Kingdom",
+      "date": "2026-12-01",
+      "school": "UK airbase used by US forces",
+      "city": null,
+      "state": "England",
+      "sector": "Other",
+      "type": "Suspicious Package / Mail",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "UK airbase suspicious package 2026-12-02",
+      "notes": "Suspicious package reported at UK airbase used by US forces",
+      "lat": 51.503,
+      "lng": -0.0015,
+      "src": "A News",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOREEwaENPSXgzeFlGMmFNXzZuSlNILUY2anNMSXBHdG9iWFV0anIzREc3YjBzZEZiYUtDQkVWemZuSEVWemhyX2EwUHI0QTdqUVplUE1qU0dJSGg5YVMweGJqUEdsZFk4MkFnOWxjMGk3TFh4OG93NGhGTnlFWUNuWF80ODAxdHFDd2UtSzVJMHdnckZiaFVrUmhQMnpOLVRYWWRzV3dGU0o?oc=5",
+      "sources": 2,
+      "county": "Royal Borough of Greenwich"
     },
     {
       "id": 2005,
@@ -126,12 +340,12 @@
       "id": 2002,
       "country": "United Kingdom",
       "date": "2026-12-01",
-      "school": "RAF Molesworth",
+      "school": "RAF Post Office",
       "city": "Molesworth",
       "state": "England",
       "sector": "Government",
       "type": "Suspicious Package / Mail",
-      "response": null,
+      "response": "Lockdown",
       "outcome": "Under investigation",
       "cluster": "RAF Molesworth suspicious package 2026-12-02",
       "notes": "UK Emergency Services Respond To Suspicious Package At RAF Molesworth Used By US Forces",
@@ -139,14 +353,34 @@
       "lng": -0.427,
       "src": "NewsCord",
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbzJ3Qy1xeGdSR0VMeHd3THowbUVERlUwcXNnSkJUWnN4eDhrVkR6SW90aWt3UWJTQUxVSXd5QUNjNUNERUlrU0FtbGVkUGxwcGxjMENhTzhWMW00bExXYXBLSUl0NnFvRmRzZGUwLWUweTREVzZMM19RYndEc05sV2VwYi1XeVBieGo3d0lHWHlvZlQwWG9wM0k0eEdaR056SHJIUVhueVZHRnFXOTMwRWU4UXNRcmx3ZmcxN0FHbWZ0b01rUkxGZEJTNlBDMmFnV0xXNUlDV240ZFl1UlhxVkVpYUhfM29zd0E?oc=5",
-      "sources": 3,
+      "sources": 7,
       "county": "Cambridgeshire"
+    },
+    {
+      "id": 2001,
+      "country": "United Kingdom",
+      "date": "2026-12-01",
+      "school": "British airbase",
+      "city": null,
+      "state": "England",
+      "sector": "Other",
+      "type": "Suspicious Package / Mail",
+      "response": "Lockout/Secure",
+      "outcome": "Resolved \u2013 no cause found",
+      "cluster": "British airbase suspicious package 2026-12-02",
+      "notes": "Suspicious package found at British airbase poses no threat, US military says",
+      "lat": 51.503,
+      "lng": -0.0015,
+      "src": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMTZkbFdhcWx6VUZWdVJUa2dqWHFPelQtYWE4VnphT2Z1UkFqdXF1ZVd3SmI4ZzVaXzVRMnp1X3NndVVzcTJWQmhjZkV5Q2h3aWZiTUc3VnJ1NEFmd0JVcnphc2NHUktXTHFVOGtCcTF2dF82OGt5Q2VoaUxOV21mdEZxNEtKakZnenVJZ25TekJBSk9RRnEwWHVaM3JQblE3cmc?oc=5",
+      "sources": 4,
+      "county": "Royal Borough of Greenwich"
     },
     {
       "id": 2000,
       "country": "United Kingdom",
       "date": "2026-12-01",
-      "school": "RAF Lakenheath",
+      "school": "RAF Cambridgeshire",
       "city": "Lakenheath",
       "state": "England",
       "sector": "Government",
@@ -159,7 +393,7 @@
       "lng": 0.518,
       "src": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPalMycEdDSDlXMjI2VmR0ZE9lS2FmQVdrVl9hR3FjUzVVUW5KRlV0Mm5hbHQ3Um9FR1VDOFVNcVZoRjRDTEpEVk1pckQzY0k2ZnliT0hTSHZCV2ozMGpGTjlGRGtnMnlZV1JHQ3lnRTVzWjNvMWRLbjRKc1ZBQlhQS0x0bWxUeHBYZ29icXRZUXZCcDhxTGJZWnlaSDZkVW1ndnNwMXkyUUVrTUZsVVAyVE80MHR6bktKN21aVkI1RGVfZw?oc=5",
-      "sources": 4,
+      "sources": 5,
       "county": null
     },
     {
@@ -172,14 +406,14 @@
       "sector": "Other",
       "type": "Suspicious Package / Mail",
       "response": null,
-      "outcome": "Under investigation",
+      "outcome": "Resolved \u2013 no cause found",
       "cluster": "UK air base suspicious package December 2026",
       "notes": "Incident involving suspicious package at UK air base 'has been contained,' US Air Force says",
       "lat": 51.503,
       "lng": -0.0015,
       "src": "CNN",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdTEySTZKVDZpeFdUbUlQS3NsTjB1ZUxMbVlrUmJydTB4c0pvc1VpZmpfV2wtOVdvNVNXXzJXa2k5M19Td3lQNHhYMWZDcmNTc1hnbkRlWGNTdlN6RThXYlhOdHp0LVFxR2lGQXVnUEQyTjQzWDdiWlZmM0RXYzJsWWhmRWdSWEhHVWc?oc=5",
-      "sources": 2,
+      "sources": 3,
       "county": "Royal Borough of Greenwich"
     },
     {
@@ -359,7 +593,7 @@
       "lng": -118.388,
       "src": "AppleValleyNewsNow.com",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWHlVY1NtYVpuVWNuS0xTM1JMSUE1RTF6TU9OQ1lPbERaMmpqb3ZDX1ljYjdoYzhhdzdTc3BTOUgxSGcxamNDNkpfamJZMXFMRHBkcUp2ckRqaklPd2JQS0F2QU9hbFpuMjI3TWdxSF84czBwbUNwcnpPeVAydnViTERMTTBZQkFXU2p2d0IwTjRwd3BiSnRPT1hXMUZEMXZLV1M3MEhfU1RqcTJVWm9PTTVuSVJZMmROaUNQVWJ0ZWV0WFFDTXdwODFLZGJweEJRdlRDRjZR?oc=5",
-      "sources": 4,
+      "sources": 5,
       "county": "Walla Walla County"
     },
     {
@@ -419,7 +653,7 @@
       "lng": -73.2129,
       "src": "WCAX",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSUJIV19DRnQxTFBFUUlMcC1TWkc2T2t0MXc2Tm1HTXp2YmQ4cFdRQmY3NHJXUXRYakRPQzBDcDBJWGRIMFhvYWxMVWlQMzBLaC0tRDBVekE0TDh3MzAtbi1RVWFvX1NPZGVfdDR0NVhFbF80VnQ2Y0xRajhwRFFjOVlDMTJsMk1BRXVlNmxvY3NXTnlwdFVv?oc=5",
-      "sources": 11,
+      "sources": 12,
       "county": "Chittenden County"
     },
     {
@@ -7433,6 +7667,26 @@
       "county": "Bernalillo County"
     },
     {
+      "id": 2010,
+      "country": "United States",
+      "date": "2026-11-01",
+      "school": "Markham Courthouse",
+      "city": "Markham",
+      "state": "Illinois",
+      "sector": "Government",
+      "type": "Bomb Threat",
+      "response": null,
+      "outcome": "Arrest made",
+      "cluster": "Markham Courthouse bomb threat November 2026",
+      "notes": "Burnham man charged in November bomb threat near Markham Courthouse",
+      "lat": 41.5936,
+      "lng": -87.6948,
+      "src": "FOX 32 Chicago",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWEM0M2RUNDFKMGZLcGdqT2hndHE3NDBXbGdNSjQ0VlN1SE9vU0MycFZDNWZtME1NZmFzRkRCNVlOVmExWUlnQlZzS2ladlMzWUVxTVFCekpOYjBnQUdVbnpVRE92ek5hV2dYQTZEYWxIam8ydHV5UjBKVjBCRlBMTVhfdjhwdExjblIzQnhKUm4xa3RrX2JrZ1plVW0wUWs?oc=5",
+      "sources": 1,
+      "county": "Cook County"
+    },
+    {
       "id": 1660,
       "country": "United States",
       "date": "2026-11-01",
@@ -10115,14 +10369,7 @@
       "src": "Southgate News Herald",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORC0xaHlERHA1djQyRm5weklQaURhQmtTdGJrZGo5RGdkS1pQWnVBd2xrWjJiMnBkN0xiNUFWX3lBcEdLVXJ3Ym1ZaDhiTGV2R2ZSOGczb0FsbEFNb3hYaTU5ajVRWjFIWGZwNFlEV1pQaXQtc094SzZLOURZNTNvSDJhbFlZakpWLVJYa2FFaWQ2WEtoRFAzVjYwblhEWF9PX1V3QkhQRk5Jb0tOa21V?oc=5",
       "sources": 1,
-      "county": "Wayne County",
-      "signals": {
-        "repeat": {
-          "prior": 1,
-          "first": "2026-10-18",
-          "window_days": 7
-        }
-      }
+      "county": "Wayne County"
     },
     {
       "id": 1517,
@@ -24527,7 +24774,7 @@
   ],
   "signals": {
     "version": "1",
-    "computed": "2026-12-02",
+    "computed": "2026-12-03",
     "definitions": {
       "repeat": "another hoax threat in the same county within the prior 7 days (~2x base rate; usually a local serial offender)",
       "wave": "same-day hoax threats in 3+ counties of one state (remote-caller sweep)",
@@ -24559,16 +24806,6 @@
         ]
       },
       {
-        "county": "Jefferson County",
-        "region": "Alabama",
-        "country": "United States",
-        "events": 2,
-        "dates": [
-          "2026-11-18",
-          "2026-11-19"
-        ]
-      },
-      {
         "county": "Barnstable County",
         "region": "Massachusetts",
         "country": "United States",
@@ -24595,16 +24832,6 @@
         "events": 2,
         "dates": [
           "2026-11-20",
-          "2026-11-24"
-        ]
-      },
-      {
-        "county": "Kane County",
-        "region": "Illinois",
-        "country": "United States",
-        "events": 2,
-        "dates": [
-          "2026-11-18",
           "2026-11-24"
         ]
       },
@@ -24657,6 +24884,26 @@
           "2026-11-25",
           "2026-11-27"
         ]
+      },
+      {
+        "county": "Erie County",
+        "region": "New York",
+        "country": "United States",
+        "events": 2,
+        "dates": [
+          "2026-11-23",
+          "2026-11-29"
+        ]
+      },
+      {
+        "county": "Chittenden County",
+        "region": "Vermont",
+        "country": "United States",
+        "events": 2,
+        "dates": [
+          "2026-12-01",
+          "2026-12-02"
+        ]
       }
     ],
     "stacked_recent": [
@@ -24680,56 +24927,34 @@
         "facility": "Crescenta Valley High School",
         "region": "California",
         "country": "United States"
-      },
-      {
-        "id": 1853,
-        "date": "2026-11-18",
-        "facility": "Washington Middle School",
-        "region": "Illinois",
-        "country": "United States"
-      },
-      {
-        "id": 1855,
-        "date": "2026-11-18",
-        "facility": "Auburn High School",
-        "region": "Alabama",
-        "country": "United States"
-      },
-      {
-        "id": 1856,
-        "date": "2026-11-18",
-        "facility": "Bentonville High School",
-        "region": "Arkansas",
-        "country": "United States"
       }
     ],
     "headline": {
       "country": "United States",
-      "from": "2026-11-18",
-      "to": "2026-12-01",
+      "from": "2026-11-19",
+      "to": "2026-12-02",
       "days": 14,
       "hoax": {
-        "total": 89,
+        "total": 86,
         "bomb": 56,
-        "swatting": 33,
-        "schools": 53,
+        "swatting": 30,
+        "schools": 52,
         "by_sector": {
-          "K-12": 48,
+          "K-12": 47,
           "Retail": 11,
-          "Venue": 5,
           "Higher Ed": 5,
           "Transit": 5,
-          "Workplace": 4,
-          "Healthcare": 4,
           "Government": 4,
-          "Other": 3
+          "Other": 4,
+          "Venue": 4,
+          "Workplace": 3,
+          "Healthcare": 3
         },
-        "states": 33,
-        "confirmed_hoax": 34,
+        "states": 36,
+        "confirmed_hoax": 31,
         "arrests": 3,
-        "under_investigation": 48,
+        "under_investigation": 47,
         "per_day": {
-          "2026-11-18": 9,
           "2026-11-19": 11,
           "2026-11-20": 10,
           "2026-11-21": 6,
@@ -24742,10 +24967,10 @@
           "2026-11-28": 3,
           "2026-11-29": 2,
           "2026-11-30": 3,
-          "2026-12-01": 11
+          "2026-12-01": 11,
+          "2026-12-02": 6
         },
         "per_day_schools": {
-          "2026-11-18": 6,
           "2026-11-19": 9,
           "2026-11-20": 8,
           "2026-11-21": 1,
@@ -24758,7 +24983,8 @@
           "2026-11-28": 1,
           "2026-11-29": 1,
           "2026-11-30": 0,
-          "2026-12-01": 10
+          "2026-12-01": 10,
+          "2026-12-02": 5
         }
       },
       "suspicious_mail": {
@@ -24768,14 +24994,14 @@
     }
   },
   "last_run": {
-    "ingested": 182,
-    "skipped_seen": 31,
-    "recognized": 54,
-    "new": 21,
-    "updated": 4,
-    "rejected": 93,
+    "ingested": 199,
+    "skipped_seen": 100,
+    "recognized": 33,
+    "new": 12,
+    "updated": 1,
+    "rejected": 64,
     "errors": 0,
-    "attempted": 151,
+    "attempted": 99,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -24790,7 +25016,7 @@
         "edition": "US:en",
         "q": 1,
         "route": "direct",
-        "attempt": 1,
+        "attempt": 2,
         "items": 60
       },
       {
@@ -24823,6 +25049,6 @@
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-02T09:04:36.433468Z"
+    "ran_at": "2026-12-03T11:36:13.030111Z"
   }
 }
