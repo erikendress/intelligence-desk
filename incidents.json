@@ -1,7 +1,114 @@
 {
-  "generated": "2026-12-04T17:00:47.306828Z",
-  "count": 1240,
+  "generated": "2026-12-04T23:56:56.348378Z",
+  "count": 1246,
   "incidents": [
+    {
+      "id": 2046,
+      "country": "United States",
+      "date": "2026-12-04",
+      "school": "Iowa jail",
+      "city": null,
+      "state": "Iowa",
+      "sector": "Government",
+      "type": "Bomb Threat",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Iowa jail bomb threat via prisoner tablets 2026-12-04",
+      "notes": "Hackers use prisoner tablets to make bomb threat against jail in Iowa",
+      "lat": 41.9217,
+      "lng": -93.3123,
+      "src": "The Des Moines Register",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQd1VBZXZXTjVaMEtfT1BYYkZUWDhTQjRTTmFHSGNnOE1uR3plcDJwWGFNYzM3ekU2a1NtakJZVm9mX24wNmtmLWVNQjVpaHEtNFBLa0JvUm9SMGJ1OWhMQkNMcVRCQk5VMVd6SlpHRVlrQ0ZkYzlVNWstSEhwUGlmQXMtWXFHaUd2bWRPdFMxNUozcHl1aXlZcVVRZWJvRXNFRkQ3elRFOGJvQVowX1dsa3k0MkY1dw?oc=5",
+      "sources": 1,
+      "county": null
+    },
+    {
+      "id": 2045,
+      "country": "United States",
+      "date": "2026-12-04",
+      "school": "Park East Jewish Day School",
+      "city": "New York",
+      "state": "New York",
+      "sector": "K-12",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Under investigation",
+      "cluster": "Park East Jewish School NYC bomb threat 2026-12-04",
+      "notes": "Bomb threat forces evacuation of NYC's Park East Jewish school",
+      "lat": 40.7127,
+      "lng": -74.006,
+      "src": "The Times of Israel",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOE9Kd3JnSk1TclRZQ3ctQVgyUFdaUnB2UDNaZktFY3JXOVdpdHhHSUh1LTBHb0hZTTItTjR1TE1VMEFWRzNsd3V3MmdLSlJpclkxRDV1SGt6YzZlejJfZ0JUYTFtOG56NWpMQmRteDZKSVYwT2kzUU1VSjlOOHpFQWxRLXcwTmRxUXZ3N0hYbDVCY2FEX2hZ0gGcAUFVX3lxTE04LWlRT0RjUnpScFZNZGIyV0RPZWQ1RWFXXzdsVE05eVIzYVgyY05YSy1qcFVUNE1xdWVVbXlBSFZJa3JOZkF1U3k4WDBQSGFXdnJ3T1A1aXQyVkhfdi1HMDFOcXZzaFlqb3NscUtnVzJ1WU9xS0tySnZYY2RlelR1RmZYczRKRWhQSVpuUGIteUZDX3JzVjdyV3BqYw?oc=5",
+      "sources": 2,
+      "county": "New York",
+      "signals": {
+        "wave": {
+          "key": "2026-12-04|United States|New York",
+          "counties": 3,
+          "events": 3
+        }
+      }
+    },
+    {
+      "id": 2044,
+      "country": "United States",
+      "date": "2026-12-04",
+      "school": "Henderson Bay High School",
+      "city": "Gig Harbor",
+      "state": "Washington",
+      "sector": "K-12",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Under investigation",
+      "cluster": "Henderson High School Gig Harbor bomb threat 2026-12-04",
+      "notes": "Police, bomb squad cleared Henderson High School in Gig Harbor following bomb threat",
+      "lat": 47.326,
+      "lng": -122.5879,
+      "src": "KIRO 7 News Seattle",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPeElHTWJSQ2I4dHU1N1NfalU1VUZRc1FqM2F4TVd3RVZJczRHaDJWRFVOQTY0SWl6N2l5aU9zMXZicHhyRjhIM3Y4WDJaMEJIdVdlaDlNWVNNS1lILVhDcURhSzB4YXBFc0N5cFdHRU5tQU9WaHNiOEJ2OEp1ajFma2x1UlJveG80TW5qc3E4dy1na2dxREE0MHZJVjlnQVd0czZDQ21JX290VThabVFEQjRCQmo0Y0E1eFRVNnFiR3EtemhvYWhTTVh5RXlrZ9IB4gFBVV95cUxNOWNMcmhXUGJFRC1XWHMzNk5vNmFZX2J3T2JQSUd6U2RxZ0RUVE5Yd1c5c3FpcS1lS1NFcTk0X3lkaHM1MEVYY1M3NXpnNXY3N25GNTVCbTV4SkplNGVFY0NFOUNOck41N0ZPajJIV3QzN2pZZDlrQmNaZmZRb2R1bzEzN3lFN3dOejlnOGdScnhTZXdic214aDd2MURXMkJVNnR2NmVUaU1jTUxGT0o0aGU0ZG9TeWRoWmtlZ3MxOHQ0OURodnE5TWtLaW5VU0dyV1JMZHdVWVRGTjBjNllPblNB?oc=5",
+      "sources": 2,
+      "county": "Pierce County"
+    },
+    {
+      "id": 2043,
+      "country": "United States",
+      "date": "2026-12-04",
+      "school": "Kehillah High School",
+      "city": "Palo Alto",
+      "state": "California",
+      "sector": "K-12",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Under investigation",
+      "cluster": "Kehillah High School Palo Alto bomb threat evacuation 2026-12-04",
+      "notes": "Kehillah high school in Palo Alto evacuated over bomb threat",
+      "lat": 37.4443,
+      "lng": -122.1598,
+      "src": "The Jewish News of Northern California",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPS2E0dG4wOE55TWQ4YkJfeEJhU291cW9YZk5fb3VkUUJwOFg4ZmpqcEJRaHBKcXlxSzhReThhOXpkVFhwNDRSUUdKWnczcmZXY3lEejNBdnJ5clN2OWxQaXpCWm9VU296dUR3NERaYVpyQTRmY0dMUWZzU3hKbHlodnNfSmJGUlI5VzRlSks2MmktS29TRmpj?oc=5",
+      "sources": 1,
+      "county": "Santa Clara County"
+    },
+    {
+      "id": 2042,
+      "country": "United States",
+      "date": "2026-12-04",
+      "school": "Chicago Botanic Garden",
+      "city": "Glencoe",
+      "state": "Illinois",
+      "sector": "Other",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Under investigation",
+      "cluster": "Chicago Botanic Garden bomb threat 2026-12-04",
+      "notes": "Chicago Botanic Garden evacuated due to bomb threat",
+      "lat": 42.135,
+      "lng": -87.7581,
+      "src": "ABC7 Chicago",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ1U2ZVFtZXVpMjN2LXR0U2Z3SnFROFIwUVV2SnR6OHJmd3E0U21OOFJ4TVgtTFVXU2Nsczh2M3RyV04yRXFDcVpuRlJQX3VfTjFyMm1oR3RHOUxfZkZiblBjM2I5WlpnLXZ5TS1XbzAzX2hRTFdkOG1FM1ZOaGFtcXpVWVJUR3FTREthdUdn?oc=5",
+      "sources": 10,
+      "county": "Cook County"
+    },
     {
       "id": 2041,
       "country": "United States",
@@ -20,7 +127,14 @@
       "src": "WRGB",
       "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOYzFvOWhNNmlERV9idHRQcWtkODlEdFQ5UnRzbXRnMkNURndJTkV6YllPbHFDWmkwc0RWcFdiYmRfaGQxTjlUa1JBbldkSmRMRldWT2U2VFBYN3dlbnF2enNjU3hkNFlBVDFCcE5rMVVjXzJGVnFicGtMbGVsSDNDcjlLZy1yR0tYWDNFNWxMLUstMkxWb0dPcFR0MmpKaFFvcTc2U1F2LTFEVTVCWWZQNDAtRTJreWN2SDV3aS1pcGVxR1dQenJvcDgxQmkxYlJOdnozLWdQQksxdGhjWnh1WG56TnZpNVFKNHF1bTZRTVFWOUlmYjVXZmowT1V4UnZSMjJQMWFCUTQ5eXFlbFhMa0ljMHp4UUNNWHB6NmdKRG5zd0Z0ZjNiT1BReWRIYWU5aWN3bVRZeHc0VlZ3WVJMVVVTN3lXUFFyZnEweUM4MmE?oc=5",
       "sources": 1,
-      "county": "Hamilton County"
+      "county": "Hamilton County",
+      "signals": {
+        "wave": {
+          "key": "2026-12-04|United States|New York",
+          "counties": 3,
+          "events": 3
+        }
+      }
     },
     {
       "id": 2040,
@@ -60,7 +174,14 @@
       "src": "Fingerlakes1.com",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSlRoRzZhSEVSWUtZaExBcHoxbXlHd2IyTVB5Q3BYajVITjd6VmZTaG5lNWM3SWVVN3JWVnVJWTd1Unoxa3ByWWktdjhGb0xXVHdBREtYRVpURVlFRDhSZ2xtVWltSjl0TmE2OHNrTVRWNGpEZEEwQjFUaXh6Z3FEaUx5OVVfaEV3T0pzMDBLcUdNdVpnVVdHd0JrLU16LVl2aldYTw?oc=5",
       "sources": 1,
-      "county": "Seneca County"
+      "county": "Seneca County",
+      "signals": {
+        "wave": {
+          "key": "2026-12-04|United States|New York",
+          "counties": 3,
+          "events": 3
+        }
+      }
     },
     {
       "id": 2038,
@@ -99,7 +220,7 @@
       "lng": -77.5646,
       "src": "LoudounNow.com",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZnJWZjd5MlFrcTdCRndGbzREX1NsejdMRmprM3ZpVE9jMVNOLXczUHUyRTdtQmF0QkdiUDRTMEVyMFZGZGFsb3JnSFgtelV2YTU1Yk0wMk9tRVNVRW5LSUJSQ1pJQlpVd3FaMDAyV1BpeVpGSmdhQ3RaMDRRQ2o1Z3FDaENpNWgxNW9tUGR6dFROVk4wOUdPUmxscGlMaGdGbGdINTVwaGVOSmh5SE5HX005Z2dFLURmbndaTHUwYmZDWkFSTlRQdTlJV29DRzZYSWJkTm9wbnI?oc=5",
-      "sources": 1,
+      "sources": 2,
       "county": "Loudoun County"
     },
     {
@@ -112,14 +233,14 @@
       "sector": "Retail",
       "type": "Bomb Threat",
       "response": "Evacuation",
-      "outcome": "Under investigation",
+      "outcome": "Confirmed hoax",
       "cluster": "Lakewood_supermarket_bomb_threat_2026-12-04",
       "notes": "Bomb threat forces evacuation of Lakewood supermarket and K-9 sweep",
       "lat": 40.0941,
       "lng": -74.215,
       "src": "News12 | New Jersey",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMnhQTVVUR0xvVEZtTDVFaF9wQkNuQTZ1QTVhVVctYnNCcTF4SDU0OTBmbERVUVE4Y011WXlMd1d3YkFVVjV4amhxdzNIMDJ3SXJabUVySjhCWFpwMTlmZDB1Y3otWlRkQjk5UEJkcGktaHM2Um1rQWw2RDVCVURuOS1kdlRVOU1NRHk5R08zUHhEWW5OY3VodlJwUm8?oc=5",
-      "sources": 1,
+      "sources": 3,
       "county": "Ocean County"
     },
     {
@@ -141,26 +262,6 @@
       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQU19VYi1OOUFfQUFDU0xtZ1RUWm9hYllMSGZSRWhsb2o0Si1Hc2pWaXNWcllvTkJ3Z1ZKRnFLZlBoOWZDeEFHRkZzT3Vfd3pDTENxeXZoVlB0VWJra1V5TXRQUE9FYTFHanN4bF9oem9wa3B0RldZT1dZWWsyUXBscC1qZW9CV2ZwVXNmanhsZG5fQkxCYlp2enJjWThpWW01MU93MDU0N3hnZlFyT0tVYi0wLWZZQXlzM0xWc3pUdktwTzJuaUl5NEM3QWdwTXpiUDNvNGFQOFdBZWxQQzFIMmMtUmV3UG5fMy0yX2hxVkxHcHB5?oc=5",
       "sources": 2,
       "county": "Norfolk County"
-    },
-    {
-      "id": 2021,
-      "country": "United States",
-      "date": "2026-12-04",
-      "school": "Astoria High School",
-      "city": "Astoria",
-      "state": "Oregon",
-      "sector": "K-12",
-      "type": "Bomb Threat",
-      "response": "Early dismissal",
-      "outcome": "Under investigation",
-      "cluster": "Astoria_HS_bomb_threat_20261204",
-      "notes": "Astoria High School receives bomb threat, students released",
-      "lat": 46.1882,
-      "lng": -123.832,
-      "src": "KOIN.com",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMkxCWDYycTdpS3E4MnVpb0ZWSE00bEhBbFVHN2d3MlllcW5mQ2pMcFR1RktMMDE0a1o1V29pbDRzLXJWZlk1MDBWOUEwSjlGbmJ5Vmp6MFRkWDFNczI4WHoxRkJaZkFQdTh5NkdYV3lnd1M5ZHpaOHQyTGJwLVYxMXJ1VVlESjNvR085Nnd2enoyb2ppZXdBVDRQdlk5WE5Y0gGmAUFVX3lxTE81Y1M1elpWS1U5QnN6ZE94cXZiaXNybmdpQjc0cDhib3hrOGNoWk9ZcWxLeDBoSkRsWkdRMDFVLTVKRF9iNGFadF9CYzJrUnJ4SEVPd3FoaXluYjkyZ1J6ZEVITFpFZy1aYVhxMW9MZzlzZ2lSRlFuRGRMRi1IZ1Nfa3FrM2JMMi1NNktvRUZuQ0MxTzhxaUxUV244MUQyV2RKTGtabUE?oc=5",
-      "sources": 1,
-      "county": "Clatsop County"
     },
     {
       "id": 2020,
@@ -219,7 +320,7 @@
       "lng": -73.7629,
       "src": "The Journal News | lohud.com",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZzBSRlFFZGZDbE1CeUc0NDZwdHluRnk3b19WbFdTRC1uZVN3eUhFZVFWQjJGVjh2YW9nMWZjdnoxbzk4TlNmVElPU3YzOGJoejYyZ0FSYjZvUGtjSDlCUG8wX2dGT0pUbTdXOE02dDc2TmhZTnVKX2hqSnJ4MDQ4al9mTzBkVjRYTXhEMEdRemlDYWxJWDVOUGVpQVlqZF9KQjZObHVidGdoU2k5bTVtSFoyRHpNN0xVNmx6c1VfTkZaV2duc3Z5bDRzd0liUWVy?oc=5",
-      "sources": 2,
+      "sources": 3,
       "county": "Westchester County"
     },
     {
@@ -437,6 +538,26 @@
       "county": "Placer County"
     },
     {
+      "id": 2021,
+      "country": "United States",
+      "date": "2026-12-03",
+      "school": "Astoria High School",
+      "city": "Astoria",
+      "state": "Oregon",
+      "sector": "K-12",
+      "type": "Bomb Threat",
+      "response": "Early dismissal",
+      "outcome": "Under investigation",
+      "cluster": "Astoria_HS_bomb_threat_20261204",
+      "notes": "Astoria High School receives bomb threat, students released",
+      "lat": 46.1882,
+      "lng": -123.832,
+      "src": "KOIN.com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMkxCWDYycTdpS3E4MnVpb0ZWSE00bEhBbFVHN2d3MlllcW5mQ2pMcFR1RktMMDE0a1o1V29pbDRzLXJWZlk1MDBWOUEwSjlGbmJ5Vmp6MFRkWDFNczI4WHoxRkJaZkFQdTh5NkdYV3lnd1M5ZHpaOHQyTGJwLVYxMXJ1VVlESjNvR085Nnd2enoyb2ppZXdBVDRQdlk5WE5Y0gGmAUFVX3lxTE81Y1M1elpWS1U5QnN6ZE94cXZiaXNybmdpQjc0cDhib3hrOGNoWk9ZcWxLeDBoSkRsWkdRMDFVLTVKRF9iNGFadF9CYzJrUnJ4SEVPd3FoaXluYjkyZ1J6ZEVITFpFZy1aYVhxMW9MZzlzZ2lSRlFuRGRMRi1IZ1Nfa3FrM2JMMi1NNktvRUZuQ0MxTzhxaUxUV244MUQyV2RKTGtabUE?oc=5",
+      "sources": 2,
+      "county": "Clatsop County"
+    },
+    {
       "id": 2019,
       "country": "United States",
       "date": "2026-12-03",
@@ -535,6 +656,26 @@
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNN0JhcGlZRU9FZ1lCejRNRG5rTmYwNGg4YXlncE9vOEpTOWJMY050WHo4LXMzQm9OMjZzTU0tZ2hLU0swNzBNcW1aZkJBWE5DMy1MNThOYmlmRGl6MlIyZXhNY2g3WVY2ZHRkblRTWkdEZHNWNm04aV9STl9aSFlzUnRPMWFEaUR2cVp2NDFEVUR5eVJLM0hoNDV4UFhUZVY1YWhFUWFyX3RJbkJTQ0ludw?oc=5",
       "sources": 2,
       "county": "Iowa County"
+    },
+    {
+      "id": 2047,
+      "country": "United Kingdom",
+      "date": "2026-12-02",
+      "school": "RAF Base East Lothian",
+      "city": "East Lothian",
+      "state": "Scotland",
+      "sector": "Government",
+      "type": "Suspicious Package / Mail",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "RAF_EastLothian_SuspiciousPackage_20261202",
+      "notes": "Emergency services responding to report of suspicious package at RAF base",
+      "lat": 55.9158,
+      "lng": -2.7512,
+      "src": "East Lothian Courier",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSmI1MWtkSjhfNXJlQjZ1Tk03RE5JVUQ5djlHeWhxZDNlWHhKZGdEdjI1OHoxWDdlMVB0M012N1JNMWhYeDJQZDRkWjBQLTBFc2syTmdqZWY5YzdmTGZJVG1oZjc3dEZFZlVvd3QxdUlQdVZsOFMtSm5LcUZwSnF0OGNxa0lFdWNtS1YwLUhwQXJQZzFYNnFNOHRJcXNxR2FYeU5kZXoxV21ZdDY2WUJCZkJhSE11X1FFazI3UUZNemg?oc=5",
+      "sources": 1,
+      "county": "East Lothian"
     },
     {
       "id": 2017,
@@ -807,7 +948,7 @@
       "lng": -0.427,
       "src": "NewsCord",
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbzJ3Qy1xeGdSR0VMeHd3THowbUVERlUwcXNnSkJUWnN4eDhrVkR6SW90aWt3UWJTQUxVSXd5QUNjNUNERUlrU0FtbGVkUGxwcGxjMENhTzhWMW00bExXYXBLSUl0NnFvRmRzZGUwLWUweTREVzZMM19RYndEc05sV2VwYi1XeVBieGo3d0lHWHlvZlQwWG9wM0k0eEdaR056SHJIUVhueVZHRnFXOTMwRWU4UXNRcmx3ZmcxN0FHbWZ0b01rUkxGZEJTNlBDMmFnV0xXNUlDV240ZFl1UlhxVkVpYUhfM29zd0E?oc=5",
-      "sources": 7,
+      "sources": 8,
       "county": "Cambridgeshire"
     },
     {
@@ -25254,7 +25395,16 @@
       "wave": "same-day hoax threats in 3+ counties of one state (remote-caller sweep)",
       "stacked": "one call claiming both a bomb and an active shooter"
     },
-    "waves": [],
+    "waves": [
+      {
+        "date": "2026-12-04",
+        "country": "United States",
+        "region": "New York",
+        "counties": 3,
+        "events": 3,
+        "key": "2026-12-04|United States|New York"
+      }
+    ],
     "repeat_counties": [
       {
         "county": "South Central Connecticut Planning Region",
@@ -25408,12 +25558,12 @@
       "to": "2026-12-03",
       "days": 14,
       "hoax": {
-        "total": 84,
-        "bomb": 54,
+        "total": 85,
+        "bomb": 55,
         "swatting": 30,
-        "schools": 50,
+        "schools": 51,
         "by_sector": {
-          "K-12": 46,
+          "K-12": 47,
           "Retail": 10,
           "Transit": 5,
           "Venue": 5,
@@ -25426,7 +25576,7 @@
         "states": 34,
         "confirmed_hoax": 27,
         "arrests": 2,
-        "under_investigation": 49,
+        "under_investigation": 50,
         "per_day": {
           "2026-11-20": 10,
           "2026-11-21": 6,
@@ -25441,7 +25591,7 @@
           "2026-11-30": 3,
           "2026-12-01": 11,
           "2026-12-02": 6,
-          "2026-12-03": 9
+          "2026-12-03": 10
         },
         "per_day_schools": {
           "2026-11-20": 8,
@@ -25457,7 +25607,7 @@
           "2026-11-30": 0,
           "2026-12-01": 10,
           "2026-12-02": 5,
-          "2026-12-03": 7
+          "2026-12-03": 8
         }
       },
       "suspicious_mail": {
@@ -25467,14 +25617,14 @@
     }
   },
   "last_run": {
-    "ingested": 187,
-    "skipped_seen": 130,
-    "recognized": 12,
+    "ingested": 160,
+    "skipped_seen": 102,
+    "recognized": 23,
     "new": 6,
     "updated": 1,
-    "rejected": 44,
+    "rejected": 33,
     "errors": 0,
-    "attempted": 57,
+    "attempted": 58,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -25522,6 +25672,6 @@
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-04T17:00:47.282120Z"
+    "ran_at": "2026-12-04T23:56:56.326501Z"
   }
 }
