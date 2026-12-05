@@ -1,7 +1,47 @@
 {
-  "generated": "2026-12-05T07:43:34.766467Z",
-  "count": 1247,
+  "generated": "2026-12-05T17:13:18.929456Z",
+  "count": 1250,
   "incidents": [
+    {
+      "id": 2051,
+      "country": "United States",
+      "date": "2026-12-05",
+      "school": "Schools in Desert Hot Springs",
+      "city": "Desert Hot Springs",
+      "state": "California",
+      "sector": "K-12",
+      "type": "Suspicious Package / Mail",
+      "response": "Evacuation",
+      "outcome": "Arrest made",
+      "cluster": "Desert Hot Springs explosive device 2026-12-05",
+      "notes": "Suspected explosive device prompts school lockdown, evacuations in Desert Hot Springs; man arrested",
+      "lat": 33.9611,
+      "lng": -116.5017,
+      "src": "KESQ",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPM1M0OGtQTXVYTFRCTF9RY0UzZjFNUDFDd1FaQ21fYmlHeFdqYnU0d3RZWUxtOURMZ1hsRWVoRWU5cTdub2RwdUM4UE03akEweUFDWm1mREg5R2duMjNWdWc2WVJaVDhBSlpFdGRZdmlrUzJUY0NYN0Fvc1k4cl9OUGptZmE4SE5Hbl9rYXA0R3hzT1dWMXBlOEl4UXp0YlB2TE1ybjh2WkUtSHlOSHN5cFpyTUp6Y3JkNGRvS0NxbDhFajItNURST0tkNEhiRVpjalBTTE9Mel9XQ2VBM09V?oc=5",
+      "sources": 1,
+      "county": "Riverside County"
+    },
+    {
+      "id": 2050,
+      "country": "United Kingdom",
+      "date": "2026-12-05",
+      "school": "Peterborough Shopping Centre",
+      "city": "Peterborough",
+      "state": "England",
+      "sector": "Retail",
+      "type": "Credible Threat",
+      "response": "Lockout/Secure",
+      "outcome": "Under investigation",
+      "cluster": "Peterborough stabbing incident 2026-12-05",
+      "notes": "Police cordon in place at busy shopping centre amid murder investigation",
+      "lat": 52.5726,
+      "lng": -0.2427,
+      "src": "Cambridge News",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRkMtQWFCbXQxZHJJTTJ5RE84SmVSdkQ3a2ZnRXQzZUJmMDJ2WDZSdWU5TkVCRXZfQlFOWXF0em53MThGSTg3Yl9PTkxYMHFCaTdqNTJOZG1EeUc4QTRsX1lJTktRVjNZU2pZNV9BVlQtN1pjcTNjaVI5aDVVX3pselJVSjdYaUxZWTdJeDhhOUczR0ZESkRvclRiMERLc2tFQ0otZl9NamdITzN4QXVVVGVSRHQ0NlFyV2lrODhLbTk1eVBxdkZielZaONIBmwFBVV95cUxQaExLZGk0MmwyaXpLb24zV3BmZFhEeTBxajhmUFNGS1lfXzBkS2paai1oTTM3VFQ5UEhtTHBDX2RZVnJLUDdHTm4zYUxSSDdxR3c3dXluUVpzYW52bWo2YVF4N1BZLVZTTy1ZeXNXUFpkX3g1bHlqdndDaDZjUkFvZFhDYVNlS3dIbV9faTJLNTRkVWxzZW5jd3JLRQ?oc=5",
+      "sources": 1,
+      "county": "Cambridgeshire"
+    },
     {
       "id": 2048,
       "country": "United States",
@@ -12,14 +52,14 @@
       "sector": "Healthcare",
       "type": "Bomb Threat",
       "response": null,
-      "outcome": "Under investigation",
+      "outcome": "Resolved \u2013 no cause found",
       "cluster": "Vanderbilt-Clarksville Hospital bomb threat 2026-12-05",
       "notes": "Bomb Threat at Vanderbilt-Clarksville Hospital Prompts Clarksville Police Response, Search",
       "lat": 36.5278,
       "lng": -87.3589,
       "src": "Clarksville Online",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYXRTWUdrR3NWQ2lzbk9GTWQyRUhYbDNqNVFtV283MWFIaWhCdlVDUEhBYjRrcXpBeWw5ZkFUZVVfS0RDTWlfUjJWT3Q5VFpwR2x5NWVwVFFOcFQxWjNUWkxLQWVuM3NSNVJoOTdDZjh1RVlhQWN5ejVwRWZaOTM5Y0x0NTFDRG8tRkR1dGtKOFJUX25vanpxOUU4LTR1NDhreUtrNEU2bzlReDlxMDY4U0ZoZ2RwLWh0RVE4REdtOTBsNF9VOFdEaWhqM0I5UmJu?oc=5",
-      "sources": 1,
+      "sources": 2,
       "county": "Montgomery County",
       "signals": {
         "repeat": {
@@ -28,6 +68,26 @@
           "window_days": 7
         }
       }
+    },
+    {
+      "id": 2049,
+      "country": "United States",
+      "date": "2026-12-04",
+      "school": "Rep. Henry Cuellar Campaign Office",
+      "city": null,
+      "state": null,
+      "sector": "Workplace",
+      "type": "Suspicious Package / Mail",
+      "response": "Evacuation",
+      "outcome": "Under investigation",
+      "cluster": "Cuellar_campaign_office_suspicious_package_20261204",
+      "notes": "Rep. Henry Cuellar's campaign office evacuated after suspicious package discovered",
+      "lat": null,
+      "lng": null,
+      "src": "WOAI",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQODYwczdYazVkWjJodVZJM3M2bDRWTVA5bXRacWkwWEFuOWd0QnE5UjJINm9JVFBnTUtmLVhaODNzd2c0WGd2bktGU0VHenJUT3RsWDZuOXo4T0ZadEswRXpucFlzSC0tWThHQ1RacHQ1SGhJME43N3lsX1dxVkk3blBLS1dyV1lOZ2VXXzdnYlctRm94SEZFaFVWUFQ1OS1hcWROSllUeTZCZ1RmdzltaWVTMll6NElFNVYwcU5QWGRiRW5lNG9GalV5RmJQTHc4?oc=5",
+      "sources": 1,
+      "county": null
     },
     {
       "id": 2046,
@@ -133,7 +193,7 @@
       "lng": -87.7581,
       "src": "ABC7 Chicago",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ1U2ZVFtZXVpMjN2LXR0U2Z3SnFROFIwUVV2SnR6OHJmd3E0U21OOFJ4TVgtTFVXU2Nsczh2M3RyV04yRXFDcVpuRlJQX3VfTjFyMm1oR3RHOUxfZkZiblBjM2I5WlpnLXZ5TS1XbzAzX2hRTFdkOG1FM1ZOaGFtcXpVWVJUR3FTREthdUdn?oc=5",
-      "sources": 11,
+      "sources": 12,
       "county": "Cook County"
     },
     {
@@ -180,7 +240,7 @@
       "lng": -86.1584,
       "src": "WTHR",
       "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPZVk4a3ZaRDZseTQ0d3hWMm5yWDcwSzFpaUl5U3djalRnVDE2MWJRdC0zeXphS3A1ZHJyd2I4TTNFSy1IWjRPTGxPcXJMbXVZYUN6MlRTcS05TlVDTUFMYXllOE9mUVBJRFVSb3BYakxmemVLbzdublp5ZnlPUjNzNFpaN2JrNjdFVEo2b3BfMW5vN2RUZHNMWnZUU1ZEYkhfQl92TjJjeENDZkdNX3gyVkZrOHNaNndxQ0lyaGpQdWdaT3dLRVNYQXhSam95Vk44YThCdHNIMjFZX2JOdjE1eS1nY2tYVUZXVXdIVE14RkZMMTVtRFJRRHNmNGdBaUV0UXdRQ1JtMnRoSGJNekY0ekJTd0EzbmxqREhwLVVUR0dEQzF0M2NNWWhrWVpxUXItb3NCRkM1WUpuUldEOTYtc0FIb1FQblJTLXc?oc=5",
-      "sources": 1,
+      "sources": 2,
       "county": "Marion County"
     },
     {
@@ -621,7 +681,7 @@
       "lng": -72.902,
       "src": "KATU",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNR2N2eV9FSFBCSktkZFZQeW9iVGxpbE04cjVmb0NHRUhfaVFwTXlwaTNnRFFMR2VyRmtlUTE3MlZrVmRsRm5Qbm9RUDh2RHZFNjQtUUIwVk11a0JDQV9zZzZiMjhCSFRmRlJYRm0tdUxNU1J3NzNwa1VwSC01QmxacFJwbnlYQm01ZTJpcEJvNXZBVHdvLTQxQ0FSbzdRLUFkaXpBdXJvS1dlZ2N3dDg3LVozenNJZlp0OFNtaGhYX2pQaWlrNVhPOUFkbGNDUjVxeVpV?oc=5",
-      "sources": 2,
+      "sources": 3,
       "county": "South Central Connecticut Planning Region"
     },
     {
@@ -25624,20 +25684,20 @@
         }
       },
       "suspicious_mail": {
-        "total": 6,
+        "total": 7,
         "government": 0
       }
     }
   },
   "last_run": {
-    "ingested": 145,
-    "skipped_seen": 124,
+    "ingested": 136,
+    "skipped_seen": 105,
     "recognized": 7,
-    "new": 1,
+    "new": 3,
     "updated": 1,
-    "rejected": 11,
+    "rejected": 24,
     "errors": 0,
-    "attempted": 21,
+    "attempted": 31,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -25653,7 +25713,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 60
+        "items": 50
       },
       {
         "edition": "GB:en",
@@ -25667,7 +25727,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 60
+        "items": 47
       },
       {
         "edition": "CA:en",
@@ -25681,10 +25741,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 60
+        "items": 49
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-05T07:43:34.745998Z"
+    "ran_at": "2026-12-05T17:13:18.911042Z"
   }
 }
