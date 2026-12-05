@@ -1,7 +1,34 @@
 {
-  "generated": "2026-12-04T23:56:56.348378Z",
-  "count": 1246,
+  "generated": "2026-12-05T07:43:34.766467Z",
+  "count": 1247,
   "incidents": [
+    {
+      "id": 2048,
+      "country": "United States",
+      "date": "2026-12-05",
+      "school": "Vanderbilt-Clarksville Hospital",
+      "city": "Clarksville",
+      "state": "Tennessee",
+      "sector": "Healthcare",
+      "type": "Bomb Threat",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Vanderbilt-Clarksville Hospital bomb threat 2026-12-05",
+      "notes": "Bomb Threat at Vanderbilt-Clarksville Hospital Prompts Clarksville Police Response, Search",
+      "lat": 36.5278,
+      "lng": -87.3589,
+      "src": "Clarksville Online",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYXRTWUdrR3NWQ2lzbk9GTWQyRUhYbDNqNVFtV283MWFIaWhCdlVDUEhBYjRrcXpBeWw5ZkFUZVVfS0RDTWlfUjJWT3Q5VFpwR2x5NWVwVFFOcFQxWjNUWkxLQWVuM3NSNVJoOTdDZjh1RVlhQWN5ejVwRWZaOTM5Y0x0NTFDRG8tRkR1dGtKOFJUX25vanpxOUU4LTR1NDhreUtrNEU2bzlReDlxMDY4U0ZoZ2RwLWh0RVE4REdtOTBsNF9VOFdEaWhqM0I5UmJu?oc=5",
+      "sources": 1,
+      "county": "Montgomery County",
+      "signals": {
+        "repeat": {
+          "prior": 1,
+          "first": "2026-11-30",
+          "window_days": 7
+        }
+      }
+    },
     {
       "id": 2046,
       "country": "United States",
@@ -66,7 +93,7 @@
       "lng": -122.5879,
       "src": "KIRO 7 News Seattle",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPeElHTWJSQ2I4dHU1N1NfalU1VUZRc1FqM2F4TVd3RVZJczRHaDJWRFVOQTY0SWl6N2l5aU9zMXZicHhyRjhIM3Y4WDJaMEJIdVdlaDlNWVNNS1lILVhDcURhSzB4YXBFc0N5cFdHRU5tQU9WaHNiOEJ2OEp1ajFma2x1UlJveG80TW5qc3E4dy1na2dxREE0MHZJVjlnQVd0czZDQ21JX290VThabVFEQjRCQmo0Y0E1eFRVNnFiR3EtemhvYWhTTVh5RXlrZ9IB4gFBVV95cUxNOWNMcmhXUGJFRC1XWHMzNk5vNmFZX2J3T2JQSUd6U2RxZ0RUVE5Yd1c5c3FpcS1lS1NFcTk0X3lkaHM1MEVYY1M3NXpnNXY3N25GNTVCbTV4SkplNGVFY0NFOUNOck41N0ZPajJIV3QzN2pZZDlrQmNaZmZRb2R1bzEzN3lFN3dOejlnOGdScnhTZXdic214aDd2MURXMkJVNnR2NmVUaU1jTUxGT0o0aGU0ZG9TeWRoWmtlZ3MxOHQ0OURodnE5TWtLaW5VU0dyV1JMZHdVWVRGTjBjNllPblNB?oc=5",
-      "sources": 2,
+      "sources": 3,
       "county": "Pierce County"
     },
     {
@@ -106,7 +133,7 @@
       "lng": -87.7581,
       "src": "ABC7 Chicago",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ1U2ZVFtZXVpMjN2LXR0U2Z3SnFROFIwUVV2SnR6OHJmd3E0U21OOFJ4TVgtTFVXU2Nsczh2M3RyV04yRXFDcVpuRlJQX3VfTjFyMm1oR3RHOUxfZkZiblBjM2I5WlpnLXZ5TS1XbzAzX2hRTFdkOG1FM1ZOaGFtcXpVWVJUR3FTREthdUdn?oc=5",
-      "sources": 10,
+      "sources": 11,
       "county": "Cook County"
     },
     {
@@ -220,7 +247,7 @@
       "lng": -77.5646,
       "src": "LoudounNow.com",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZnJWZjd5MlFrcTdCRndGbzREX1NsejdMRmprM3ZpVE9jMVNOLXczUHUyRTdtQmF0QkdiUDRTMEVyMFZGZGFsb3JnSFgtelV2YTU1Yk0wMk9tRVNVRW5LSUJSQ1pJQlpVd3FaMDAyV1BpeVpGSmdhQ3RaMDRRQ2o1Z3FDaENpNWgxNW9tUGR6dFROVk4wOUdPUmxscGlMaGdGbGdINTVwaGVOSmh5SE5HX005Z2dFLURmbndaTHUwYmZDWkFSTlRQdTlJV29DRzZYSWJkTm9wbnI?oc=5",
-      "sources": 2,
+      "sources": 3,
       "county": "Loudoun County"
     },
     {
@@ -594,7 +621,7 @@
       "lng": -72.902,
       "src": "KATU",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNR2N2eV9FSFBCSktkZFZQeW9iVGxpbE04cjVmb0NHRUhfaVFwTXlwaTNnRFFMR2VyRmtlUTE3MlZrVmRsRm5Qbm9RUDh2RHZFNjQtUUIwVk11a0JDQV9zZzZiMjhCSFRmRlJYRm0tdUxNU1J3NzNwa1VwSC01QmxacFJwbnlYQm01ZTJpcEJvNXZBVHdvLTQxQ0FSbzdRLUFkaXpBdXJvS1dlZ2N3dDg3LVozenNJZlp0OFNtaGhYX2pQaWlrNVhPOUFkbGNDUjVxeVpV?oc=5",
-      "sources": 1,
+      "sources": 2,
       "county": "South Central Connecticut Planning Region"
     },
     {
@@ -941,14 +968,14 @@
       "sector": "Government",
       "type": "Suspicious Package / Mail",
       "response": "Lockdown",
-      "outcome": "Under investigation",
+      "outcome": "Resolved \u2013 no cause found",
       "cluster": "RAF Molesworth suspicious package 2026-12-02",
       "notes": "UK Emergency Services Respond To Suspicious Package At RAF Molesworth Used By US Forces",
       "lat": 52.3705,
       "lng": -0.427,
       "src": "NewsCord",
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbzJ3Qy1xeGdSR0VMeHd3THowbUVERlUwcXNnSkJUWnN4eDhrVkR6SW90aWt3UWJTQUxVSXd5QUNjNUNERUlrU0FtbGVkUGxwcGxjMENhTzhWMW00bExXYXBLSUl0NnFvRmRzZGUwLWUweTREVzZMM19RYndEc05sV2VwYi1XeVBieGo3d0lHWHlvZlQwWG9wM0k0eEdaR056SHJIUVhueVZHRnFXOTMwRWU4UXNRcmx3ZmcxN0FHbWZ0b01rUkxGZEJTNlBDMmFnV0xXNUlDV240ZFl1UlhxVkVpYUhfM29zd0E?oc=5",
-      "sources": 8,
+      "sources": 10,
       "county": "Cambridgeshire"
     },
     {
@@ -10177,14 +10204,7 @@
       "src": "ABC27",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcUN3NmNHVzdSQjBac0R1aE00WmxIRnlvTkZpZk1jSlJrbkZqTFQxVVNQaVBJVlgyclJBVUxXV29RVk1iZ0hEZ3NpQ3RUN2xkNTlaWUQ2dWdVLXJwWDY2SUxWOEFjSHVZU0VUakc4dVNDNjl2QVoyQ1h4Qm16b0NwTXF1a0xZUlMtdkt2bmZBNnFtUEZOam1NV2V6OU82cmtVZWhUcjZNQ2s5eUdBbjV1ZmtJQjgxbDgx0gG-AUFVX3lxTE4xaEE0NzR2MGh4amlTVmVxcTN5R2lhVDVYSHREM2YyNWNuT1h6bHFjMEZBLUNURDVqZnJsR2JTRFZEa0FfLXV6V20tWVg0cW5YVTIyWkFtcHY0S3NHcE9OdlBjbmM2WDE2RWhtYlN3bU1wbGY5TUZheUE4Tzd4UEFaNXE2RXRaclNXR192OE50OEkxT3N2a0dMZHlQRTBMSXZ3UlVRS2l5N2hoQ3RmWVM2bUxzZktKVkVUMlNjS0E?oc=5",
       "sources": 3,
-      "county": "Allegheny County",
-      "signals": {
-        "repeat": {
-          "prior": 1,
-          "first": "2026-10-20",
-          "window_days": 7
-        }
-      }
+      "county": "Allegheny County"
     },
     {
       "id": 1560,
@@ -25389,7 +25409,7 @@
   ],
   "signals": {
     "version": "1",
-    "computed": "2026-12-04",
+    "computed": "2026-12-05",
     "definitions": {
       "repeat": "another hoax threat in the same county within the prior 7 days (~2x base rate; usually a local serial offender)",
       "wave": "same-day hoax threats in 3+ counties of one state (remote-caller sweep)",
@@ -25449,36 +25469,6 @@
         ]
       },
       {
-        "county": "Miami-Dade County",
-        "region": "Florida",
-        "country": "United States",
-        "events": 2,
-        "dates": [
-          "2026-11-20",
-          "2026-11-24"
-        ]
-      },
-      {
-        "county": "Los Angeles County",
-        "region": "California",
-        "country": "United States",
-        "events": 2,
-        "dates": [
-          "2026-11-20",
-          "2026-11-25"
-        ]
-      },
-      {
-        "county": "Northampton County",
-        "region": "Pennsylvania",
-        "country": "United States",
-        "events": 2,
-        "dates": [
-          "2026-11-20",
-          "2026-11-25"
-        ]
-      },
-      {
         "county": "Pennington County",
         "region": "South Dakota",
         "country": "United States",
@@ -25527,6 +25517,36 @@
           "2026-12-01",
           "2026-12-02"
         ]
+      },
+      {
+        "county": "Ada County",
+        "region": "Idaho",
+        "country": "United States",
+        "events": 2,
+        "dates": [
+          "2026-11-30",
+          "2026-12-03"
+        ]
+      },
+      {
+        "county": "Henry County",
+        "region": "Ohio",
+        "country": "United States",
+        "events": 2,
+        "dates": [
+          "2026-11-25",
+          "2026-12-03"
+        ]
+      },
+      {
+        "county": "Jackson County",
+        "region": "Michigan",
+        "country": "United States",
+        "events": 2,
+        "dates": [
+          "2026-12-01",
+          "2026-12-03"
+        ]
       }
     ],
     "stacked_recent": [
@@ -25543,42 +25563,34 @@
         "facility": "Lodge Kohler",
         "region": "Wisconsin",
         "country": "United States"
-      },
-      {
-        "id": 1893,
-        "date": "2026-11-20",
-        "facility": "Crescenta Valley High School",
-        "region": "California",
-        "country": "United States"
       }
     ],
     "headline": {
       "country": "United States",
-      "from": "2026-11-20",
-      "to": "2026-12-03",
+      "from": "2026-11-21",
+      "to": "2026-12-04",
       "days": 14,
       "hoax": {
         "total": 85,
-        "bomb": 55,
-        "swatting": 30,
-        "schools": 51,
+        "bomb": 56,
+        "swatting": 29,
+        "schools": 49,
         "by_sector": {
-          "K-12": 47,
-          "Retail": 10,
+          "K-12": 45,
+          "Retail": 11,
+          "Government": 6,
           "Transit": 5,
           "Venue": 5,
-          "Other": 4,
           "Higher Ed": 4,
-          "Government": 4,
-          "Workplace": 3,
-          "Healthcare": 3
+          "Other": 4,
+          "Healthcare": 3,
+          "Workplace": 2
         },
         "states": 34,
-        "confirmed_hoax": 27,
+        "confirmed_hoax": 26,
         "arrests": 2,
-        "under_investigation": 50,
+        "under_investigation": 51,
         "per_day": {
-          "2026-11-20": 10,
           "2026-11-21": 6,
           "2026-11-22": 3,
           "2026-11-23": 6,
@@ -25591,10 +25603,10 @@
           "2026-11-30": 3,
           "2026-12-01": 11,
           "2026-12-02": 6,
-          "2026-12-03": 10
+          "2026-12-03": 10,
+          "2026-12-04": 10
         },
         "per_day_schools": {
-          "2026-11-20": 8,
           "2026-11-21": 1,
           "2026-11-22": 1,
           "2026-11-23": 4,
@@ -25607,7 +25619,8 @@
           "2026-11-30": 0,
           "2026-12-01": 10,
           "2026-12-02": 5,
-          "2026-12-03": 8
+          "2026-12-03": 8,
+          "2026-12-04": 6
         }
       },
       "suspicious_mail": {
@@ -25617,14 +25630,14 @@
     }
   },
   "last_run": {
-    "ingested": 160,
-    "skipped_seen": 102,
-    "recognized": 23,
-    "new": 6,
+    "ingested": 145,
+    "skipped_seen": 124,
+    "recognized": 7,
+    "new": 1,
     "updated": 1,
-    "rejected": 33,
+    "rejected": 11,
     "errors": 0,
-    "attempted": 58,
+    "attempted": 21,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -25672,6 +25685,6 @@
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-04T23:56:56.326501Z"
+    "ran_at": "2026-12-05T07:43:34.745998Z"
   }
 }
