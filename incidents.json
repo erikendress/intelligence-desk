@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-06T03:58:36.963879Z",
-  "count": 1252,
+  "generated": "2026-12-06T13:28:22.356243Z",
+  "count": 1254,
   "incidents": [
     {
       "id": 2053,
@@ -39,7 +39,7 @@
       "lng": -82.6151,
       "src": "wtsp.com",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVUZDTXFKc1o5WUtsSXFMVk0wc0RPWldndHd1RFNDWkNNM2piRXZ2eTk1RnBCaWxodkpPbkxxMnJ1Ynd3Q2NsVVFKZU5DTHdjWjZXNHRURThOM2ZYbGx1amsxeVpFMEtFZTduYnM2Q3BhcjVkSmlwUF9jcWttbl9xTkFySFl6amp0REtUZ3hmWWlKSVVmX1JNSXpjdWw5dFVuQ2NkRzkta09vbldtN3lrdUl6Rzdfazd0Qy1GOHg2VUVfWlB3d1IzMEFDQ3Q?oc=5",
-      "sources": 5,
+      "sources": 6,
       "county": "Citrus County"
     },
     {
@@ -409,6 +409,46 @@
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQTZFclpHS1o3YVFpTXk5MlZOZU00cElYSzFvM3dDSGVGMUI2MURrMEdUSFFDc1dCYmRULUE0Z3A1S0ZhN1FPTXdraFR1cmZxM0pDckRPaW8wSXN6eFd2bWY1MUt1S2lBT2M2RFpDbWtiblp0QW5EQVdWWnhuQVZsNS1XN0tIa3JtNk5NdTlpeW05RHozNzhTajA3Tk9QVlZHUWtBN2RsQXM5d0N5LThxRkVyVE5kQUQ3?oc=5",
       "sources": 4,
       "county": "Salt Lake County"
+    },
+    {
+      "id": 2055,
+      "country": "United States",
+      "date": "2026-12-03",
+      "school": "IDEA Judson",
+      "city": "Judson",
+      "state": "Texas",
+      "sector": "K-12",
+      "type": "Weapon / Intruder",
+      "response": "Lockdown",
+      "outcome": "Under investigation",
+      "cluster": "IDEA Judson weapon report Dec 2026",
+      "notes": "Lockdown lifted at IDEA Judson after report of gun on campus",
+      "lat": 32.5826,
+      "lng": -94.7532,
+      "src": "WOAI",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNV3k5UGxzeTdYdXp3U0FKYW5rVHBmOHBkVEoydEt0MTdUNWR0a1lRR2JnQTVIS2pTMzFlV3ZmaWFFS0lDRnBMNTlpVld1QnN0YWJDbmY4X0liRDdDa0dmXzVhV3A2ODlaLU0yYkIwN2M0azhKN012VTJ6eWkyWVBvZFZ2NzZndXpZZVB2VFg1cDkyRTZSX2k5cXVLeURiTmoxZHpnU3g1V3ozSE9zcjlMRVJrZDZNYzZmSlpodUtlV2J4R0U4Q2RXXzV3bTJxZGthcmJ3TVVhYVBybjkwcFhueXFrQXpvUnZzVFA1LUZBQWZlOWhaMjhMdmNmNkJ0UmNM?oc=5",
+      "sources": 1,
+      "county": "Gregg County"
+    },
+    {
+      "id": 2054,
+      "country": "United States",
+      "date": "2026-12-03",
+      "school": "United States Capitol",
+      "city": "Washington",
+      "state": "District of Columbia",
+      "sector": "Government",
+      "type": "Suspicious Package / Mail",
+      "response": "Lockout/Secure",
+      "outcome": "Under investigation",
+      "cluster": "US Capitol suspicious package 2026-12-03",
+      "notes": "Several roads closed near US Capitol reopen after suspicious package investigated",
+      "lat": 38.8951,
+      "lng": -77.0364,
+      "src": "WJLA",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNzRyNjhST3NkZk1KVzIyVmhjUkFxUmx6UmtYRnViVnFXdjNBSDMyb0J6aG5jSnNuelQwZWVaOVdaaG1aanY1Q2hCd0l5MUU1Z1BrT3FzbE9GRmtpYmFQNTRTRHJmcUFmX1Nqd3lqN1dpQ2dCekQtTnlzQmNBWlI1aGhFcTZRaUNPQ04xcVV1VkF3WG5sRWFrbmFISU9uMVFVY1lMR3RB?oc=5",
+      "sources": 1,
+      "county": null
     },
     {
       "id": 2034,
@@ -25713,20 +25753,20 @@
         }
       },
       "suspicious_mail": {
-        "total": 8,
-        "government": 0
+        "total": 9,
+        "government": 1
       }
     }
   },
   "last_run": {
-    "ingested": 133,
-    "skipped_seen": 123,
-    "recognized": 6,
-    "new": 1,
+    "ingested": 136,
+    "skipped_seen": 118,
+    "recognized": 3,
+    "new": 2,
     "updated": 0,
-    "rejected": 4,
+    "rejected": 15,
     "errors": 0,
-    "attempted": 10,
+    "attempted": 18,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -25742,7 +25782,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 43
+        "items": 44
       },
       {
         "edition": "GB:en",
@@ -25756,7 +25796,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 43
+        "items": 46
       },
       {
         "edition": "CA:en",
@@ -25770,10 +25810,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 43
+        "items": 45
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-06T03:58:36.952060Z"
+    "ran_at": "2026-12-06T13:28:22.336019Z"
   }
 }
