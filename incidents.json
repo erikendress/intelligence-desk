@@ -1,7 +1,27 @@
 {
-  "generated": "2026-12-05T23:15:42.940845Z",
-  "count": 1251,
+  "generated": "2026-12-06T03:58:36.963879Z",
+  "count": 1252,
   "incidents": [
+    {
+      "id": 2053,
+      "country": "United States",
+      "date": "2026-12-05",
+      "school": "Northern Light Mercy Hospital",
+      "city": null,
+      "state": null,
+      "sector": "Healthcare",
+      "type": "Bomb Threat",
+      "response": "Lockdown",
+      "outcome": "Confirmed hoax",
+      "cluster": "Northern Light Mercy Hospital bomb threat 2026-12-05",
+      "notes": "Northern Light Mercy Hospital temporarily locks down for unfounded bomb threat",
+      "lat": null,
+      "lng": null,
+      "src": "newscentermaine.com",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOUm5Ob0FtNERfUHdKSUtUQVJnWDdFUklKRjY1YXRSdDR6Vl9Fal9yX3g2aGxEZ1lHVW9kdnplVi04X1o0NHpSNVFPZ19YUTFaaXNLc3d2Q1k1S1ZCU19sMmRhUjBUcF95TTZ4Y09FN3hGYkNOZUFiNUhUMXljeXFMZUNfOTV2azBCdTlOd3FXaTNFTjdGUmJ5QlVTSVh6ZXhSYndYcDU5WkpWUXhZVnNudnltSEdSNGQwMFNzd3NqbW0tTENiU3BGdTY5ZzdBWFh3Z0FKbnZ3ZkZKWW1XaUs1Y3BRemo1bUFkUnRXRk1iRnVfaWJ5Y05PdGtRMGlxQUJuTTB1TzY2Y1pEWUdOUGNtc0MxN1B0V2FnVUh6TEZKa1o?oc=5",
+      "sources": 2,
+      "county": null
+    },
     {
       "id": 2052,
       "country": "United States",
@@ -19,7 +39,7 @@
       "lng": -82.6151,
       "src": "wtsp.com",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVUZDTXFKc1o5WUtsSXFMVk0wc0RPWldndHd1RFNDWkNNM2piRXZ2eTk1RnBCaWxodkpPbkxxMnJ1Ynd3Q2NsVVFKZU5DTHdjWjZXNHRURThOM2ZYbGx1amsxeVpFMEtFZTduYnM2Q3BhcjVkSmlwUF9jcWttbl9xTkFySFl6amp0REtUZ3hmWWlKSVVmX1JNSXpjdWw5dFVuQ2NkRzkta09vbldtN3lrdUl6Rzdfazd0Qy1GOHg2VUVfWlB3d1IzMEFDQ3Q?oc=5",
-      "sources": 2,
+      "sources": 5,
       "county": "Citrus County"
     },
     {
@@ -327,7 +347,7 @@
       "lng": -77.5646,
       "src": "LoudounNow.com",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZnJWZjd5MlFrcTdCRndGbzREX1NsejdMRmprM3ZpVE9jMVNOLXczUHUyRTdtQmF0QkdiUDRTMEVyMFZGZGFsb3JnSFgtelV2YTU1Yk0wMk9tRVNVRW5LSUJSQ1pJQlpVd3FaMDAyV1BpeVpGSmdhQ3RaMDRRQ2o1Z3FDaENpNWgxNW9tUGR6dFROVk4wOUdPUmxscGlMaGdGbGdINTVwaGVOSmh5SE5HX005Z2dFLURmbndaTHUwYmZDWkFSTlRQdTlJV29DRzZYSWJkTm9wbnI?oc=5",
-      "sources": 3,
+      "sources": 4,
       "county": "Loudoun County"
     },
     {
@@ -25489,7 +25509,7 @@
   ],
   "signals": {
     "version": "1",
-    "computed": "2026-12-05",
+    "computed": "2026-12-06",
     "definitions": {
       "repeat": "another hoax threat in the same county within the prior 7 days (~2x base rate; usually a local serial offender)",
       "wave": "same-day hoax threats in 3+ counties of one state (remote-caller sweep)",
@@ -25507,17 +25527,6 @@
     ],
     "repeat_counties": [
       {
-        "county": "South Central Connecticut Planning Region",
-        "region": "Connecticut",
-        "country": "United States",
-        "events": 3,
-        "dates": [
-          "2026-11-21",
-          "2026-11-27",
-          "2026-11-29"
-        ]
-      },
-      {
         "county": "Allegheny County",
         "region": "Pennsylvania",
         "country": "United States",
@@ -25526,26 +25535,6 @@
           "2026-11-25",
           "2026-11-27",
           "2026-11-30"
-        ]
-      },
-      {
-        "county": "Barnstable County",
-        "region": "Massachusetts",
-        "country": "United States",
-        "events": 2,
-        "dates": [
-          "2026-11-21",
-          "2026-11-22"
-        ]
-      },
-      {
-        "county": "Hall County",
-        "region": "Nebraska",
-        "country": "United States",
-        "events": 2,
-        "dates": [
-          "2026-11-21",
-          "2026-11-23"
         ]
       },
       {
@@ -25576,6 +25565,16 @@
         "dates": [
           "2026-11-25",
           "2026-11-27"
+        ]
+      },
+      {
+        "county": "South Central Connecticut Planning Region",
+        "region": "Connecticut",
+        "country": "United States",
+        "events": 2,
+        "dates": [
+          "2026-11-27",
+          "2026-11-29"
         ]
       },
       {
@@ -25627,6 +25626,16 @@
           "2026-12-01",
           "2026-12-03"
         ]
+      },
+      {
+        "county": "Montgomery County",
+        "region": "Maryland",
+        "country": "United States",
+        "events": 2,
+        "dates": [
+          "2026-11-30",
+          "2026-12-05"
+        ]
       }
     ],
     "stacked_recent": [
@@ -25647,31 +25656,30 @@
     ],
     "headline": {
       "country": "United States",
-      "from": "2026-11-21",
-      "to": "2026-12-04",
+      "from": "2026-11-22",
+      "to": "2026-12-05",
       "days": 14,
       "hoax": {
-        "total": 85,
-        "bomb": 56,
-        "swatting": 29,
-        "schools": 49,
+        "total": 82,
+        "bomb": 55,
+        "swatting": 27,
+        "schools": 48,
         "by_sector": {
           "K-12": 45,
-          "Retail": 11,
+          "Retail": 12,
           "Government": 6,
-          "Transit": 5,
-          "Venue": 5,
-          "Higher Ed": 4,
+          "Healthcare": 5,
           "Other": 4,
-          "Healthcare": 3,
+          "Transit": 3,
+          "Higher Ed": 3,
+          "Venue": 2,
           "Workplace": 2
         },
-        "states": 34,
-        "confirmed_hoax": 26,
+        "states": 33,
+        "confirmed_hoax": 25,
         "arrests": 2,
-        "under_investigation": 51,
+        "under_investigation": 48,
         "per_day": {
-          "2026-11-21": 6,
           "2026-11-22": 3,
           "2026-11-23": 6,
           "2026-11-24": 7,
@@ -25684,10 +25692,10 @@
           "2026-12-01": 11,
           "2026-12-02": 6,
           "2026-12-03": 10,
-          "2026-12-04": 10
+          "2026-12-04": 10,
+          "2026-12-05": 3
         },
         "per_day_schools": {
-          "2026-11-21": 1,
           "2026-11-22": 1,
           "2026-11-23": 4,
           "2026-11-24": 5,
@@ -25700,24 +25708,25 @@
           "2026-12-01": 10,
           "2026-12-02": 5,
           "2026-12-03": 8,
-          "2026-12-04": 6
+          "2026-12-04": 6,
+          "2026-12-05": 0
         }
       },
       "suspicious_mail": {
-        "total": 7,
+        "total": 8,
         "government": 0
       }
     }
   },
   "last_run": {
     "ingested": 133,
-    "skipped_seen": 128,
-    "recognized": 2,
+    "skipped_seen": 123,
+    "recognized": 6,
     "new": 1,
     "updated": 0,
-    "rejected": 2,
+    "rejected": 4,
     "errors": 0,
-    "attempted": 5,
+    "attempted": 10,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -25765,6 +25774,6 @@
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-05T23:15:42.927917Z"
+    "ran_at": "2026-12-06T03:58:36.952060Z"
   }
 }
