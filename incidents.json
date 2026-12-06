@@ -1,7 +1,88 @@
 {
-  "generated": "2026-12-06T13:28:22.356243Z",
-  "count": 1254,
+  "generated": "2026-12-06T21:52:45.675124Z",
+  "count": 1257,
   "incidents": [
+    {
+      "id": 2058,
+      "country": "United States",
+      "date": "2026-12-06",
+      "school": "Park East Day School",
+      "city": "New York",
+      "state": "New York",
+      "sector": "K-12",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Under investigation",
+      "cluster": "Park East Day School bomb threat 2026-12-06",
+      "notes": "Bomb Threat Forces Evacuation of Park East Day School on East 68th Street",
+      "lat": 40.7127,
+      "lng": -74.006,
+      "src": "East Side Feed",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQaHkzVlFMTVA0YklmOWI5dDJsMU1jZDE1T1U0dWhUMmJibGNCa0ZjZkR4OE5Cby1CT3VsN1diZXNrR1BfRHVYakJ1UEl0WEczUy04eUR4cHlXUndOR2lWcllsa09QbHV6d2ZFelNJWndSVlBLc0RWU1FKdU0tTVdRM0FmNm5HTDExRTNiNTBHQm5od2FfN2p1MjRmeXVqMHB4UHhGb3JNNGpkSHRDUFNQNlkxQmhvMEdaX2xSLUhOWmF4dW1ieVF6SGZ4dw?oc=5",
+      "sources": 1,
+      "county": "New York",
+      "signals": {
+        "repeat": {
+          "prior": 1,
+          "first": "2026-12-04",
+          "window_days": 7
+        }
+      }
+    },
+    {
+      "id": 2057,
+      "country": "United States",
+      "date": "2026-12-06",
+      "school": "Palo Alto Jewish Day School",
+      "city": "Palo Alto",
+      "state": "California",
+      "sector": "K-12",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Under investigation",
+      "cluster": "Palo Alto Jewish Day School bomb threat December 2026",
+      "notes": "Palo Alto Jewish Day School Evacuates After Hanukkah Bomb Threat",
+      "lat": 37.4443,
+      "lng": -122.1598,
+      "src": "SFist",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdFBPWnpOd3RwX2FSa2FWVEI4MUZKdnpxb3ZmSUhhZ2kwUWNaUHM2X0hNSlowTkpSaXJoV0lGd1A1YnVvS0t2YndCNWZCMGRhckFSY2lkd3NTR0pBQ2RHZEZZMDJxNTdMcUdXYnpkeDl2VmFKbWpxOFJzSGR5emtQcWdJS2g2andsZFAtdjY4SU82YTJCWGVFMk0tTEZWVWlmWkRsTTU3Nno4VmM?oc=5",
+      "sources": 1,
+      "county": "Santa Clara County",
+      "signals": {
+        "repeat": {
+          "prior": 1,
+          "first": "2026-12-04",
+          "window_days": 7
+        }
+      }
+    },
+    {
+      "id": 2056,
+      "country": "United States",
+      "date": "2026-12-06",
+      "school": "Tweed New Haven Airport",
+      "city": "New Haven",
+      "state": "Connecticut",
+      "sector": "Transit",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Confirmed hoax",
+      "cluster": "Tweed_New_Haven_Airport_bomb_threat_20261206",
+      "notes": "Reported bomb threat prompts evacuation at Tweed New Haven Airport",
+      "lat": 41.3082,
+      "lng": -72.9251,
+      "src": "NBC Connecticut",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQnpIcTcwa3gtaTBLN01vSjRjaElCeXh3dnRKNHUtdjRtOGVWVUNobXprdGs5NkkwSGI2YnA5czYyX0RxOENWZEZaWXlIdVhYeGlhdEIyMjBnYkl5bHB4M2tMX3ZWNk5YazVPNVVCZm5zSlUtV2RkTHdVdDJwVnBRXy02TFVDTl80UnQ5cWcxVWNrc0pyYlFmd0pZZnpRcVQxTnRGV0VsYXhfWG0waWRsbm1oR0MyYVdf0gHAAUFVX3lxTE05Tm0wd1RPZ0JpZ3JXZjJoTXNLNS1HeUVMeF8yaktsbm1fX2VXWXhqSEJnMTVxM2R4ckNqWUl1TU9FdmQ3OHBvbENSSVRGRUhuUnk3YWs0SDM2TnozZFRCeUQtVzhvQ3JrWUstMWtaTDZ1RTNIUEdMNkVCXzFUcFpkdFdHUTgycHpZZGdmenc4eVJCTllaVEszUlBKbjIyYi1MQ2hlb3h4dXJfVGNRa1NMNkk4OWp6bDc3SXJJbmUwdw?oc=5",
+      "sources": 5,
+      "county": "South Central Connecticut Planning Region",
+      "signals": {
+        "repeat": {
+          "prior": 1,
+          "first": "2026-11-29",
+          "window_days": 7
+        }
+      }
+    },
     {
       "id": 2053,
       "country": "United States",
@@ -39,7 +120,7 @@
       "lng": -82.6151,
       "src": "wtsp.com",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVUZDTXFKc1o5WUtsSXFMVk0wc0RPWldndHd1RFNDWkNNM2piRXZ2eTk1RnBCaWxodkpPbkxxMnJ1Ynd3Q2NsVVFKZU5DTHdjWjZXNHRURThOM2ZYbGx1amsxeVpFMEtFZTduYnM2Q3BhcjVkSmlwUF9jcWttbl9xTkFySFl6amp0REtUZ3hmWWlKSVVmX1JNSXpjdWw5dFVuQ2NkRzkta09vbldtN3lrdUl6Rzdfazd0Qy1GOHg2VUVfWlB3d1IzMEFDQ3Q?oc=5",
-      "sources": 6,
+      "sources": 7,
       "county": "Citrus County"
     },
     {
@@ -25578,6 +25659,17 @@
         ]
       },
       {
+        "county": "South Central Connecticut Planning Region",
+        "region": "Connecticut",
+        "country": "United States",
+        "events": 3,
+        "dates": [
+          "2026-11-27",
+          "2026-11-29",
+          "2026-12-06"
+        ]
+      },
+      {
         "county": "Pennington County",
         "region": "South Dakota",
         "country": "United States",
@@ -25605,16 +25697,6 @@
         "dates": [
           "2026-11-25",
           "2026-11-27"
-        ]
-      },
-      {
-        "county": "South Central Connecticut Planning Region",
-        "region": "Connecticut",
-        "country": "United States",
-        "events": 2,
-        "dates": [
-          "2026-11-27",
-          "2026-11-29"
         ]
       },
       {
@@ -25675,6 +25757,16 @@
         "dates": [
           "2026-11-30",
           "2026-12-05"
+        ]
+      },
+      {
+        "county": "New York",
+        "region": "New York",
+        "country": "United States",
+        "events": 2,
+        "dates": [
+          "2026-12-04",
+          "2026-12-06"
         ]
       }
     ],
@@ -25759,14 +25851,14 @@
     }
   },
   "last_run": {
-    "ingested": 136,
-    "skipped_seen": 118,
-    "recognized": 3,
-    "new": 2,
-    "updated": 0,
-    "rejected": 15,
+    "ingested": 131,
+    "skipped_seen": 110,
+    "recognized": 8,
+    "new": 3,
+    "updated": 1,
+    "rejected": 13,
     "errors": 0,
-    "attempted": 18,
+    "attempted": 21,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -25782,7 +25874,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 44
+        "items": 43
       },
       {
         "edition": "GB:en",
@@ -25793,27 +25885,27 @@
       },
       {
         "edition": "GB:en",
-        "q": 1,
-        "route": "direct",
-        "attempt": 1,
-        "items": 46
-      },
-      {
-        "edition": "CA:en",
-        "q": 0,
-        "route": "direct",
-        "attempt": 1,
-        "items": 60
-      },
-      {
-        "edition": "CA:en",
         "q": 1,
         "route": "direct",
         "attempt": 1,
         "items": 45
+      },
+      {
+        "edition": "CA:en",
+        "q": 0,
+        "route": "direct",
+        "attempt": 1,
+        "items": 60
+      },
+      {
+        "edition": "CA:en",
+        "q": 1,
+        "route": "direct",
+        "attempt": 1,
+        "items": 43
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-06T13:28:22.336019Z"
+    "ran_at": "2026-12-06T21:52:45.652798Z"
   }
 }
