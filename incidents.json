@@ -1,7 +1,27 @@
 {
-  "generated": "2026-12-07T03:29:13.103373Z",
-  "count": 1258,
+  "generated": "2026-12-07T15:19:23.184079Z",
+  "count": 1260,
   "incidents": [
+    {
+      "id": 2060,
+      "country": "United Kingdom",
+      "date": "2026-12-07",
+      "school": "UK Military Barracks",
+      "city": null,
+      "state": "England",
+      "sector": "Government",
+      "type": "Suspicious Package / Mail",
+      "response": "Evacuation",
+      "outcome": "Under investigation",
+      "cluster": "UK_military_barracks_suspicious_package_2026-12-07",
+      "notes": "Residents evacuated after a suspicious package was sent to a UK military barracks",
+      "lat": 51.503,
+      "lng": -0.0015,
+      "src": "Ottumwa Courier",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOc2JBSW5MZUpUUWQtZFgxOTRtZ2p3T1p0VzRzdjAzVHZ2alRkWXZFLUg2YWdYMnRWQ1o1dElac1JXRzNzd0psRlZEZ3lsTnpXRjFvUEhUYlBneWk1NnJFVlVJTWo3ZTJlbElnMmZ2b3ZydUNzRHotanpablF5RGhxc29tRmJ1T0Rha3oxWER1ckVCT05vT2RPTUd0QmxDUDJiWUNnYWFDYk9PUTF1dGxqY2dGakh1MjRyS0lrUjNzU2ZBOTM2ajFyU0NJajhSemtxUVJmcGh4QVkwLVNpOVNjbHVfUnN5UHJsVmEweTlaekNqRlNWQ1JwWlBaQXpQQlkwZG5DcUh5NGUyVGJwNmc?oc=5",
+      "sources": 3,
+      "county": "Royal Borough of Greenwich"
+    },
     {
       "id": 2059,
       "country": "United States",
@@ -11,7 +31,7 @@
       "state": "Virginia",
       "sector": "Retail",
       "type": "Bomb Threat",
-      "response": null,
+      "response": "Evacuation",
       "outcome": "Under investigation",
       "cluster": "Waynesboro Walmart bomb threat 2026-12-07",
       "notes": "Police investigating bomb threat at Waynesboro Walmart",
@@ -19,7 +39,7 @@
       "lng": null,
       "src": "WHSV",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUU03UlRtTGVVNUNMa1ZYZDU3T2VWTEVXLUszUU5uV1h6TXpLWXZoZWhLNjd4ZGVNWmIwU3hfZTdldXNYWEdIN2hKZC1zZmVackFtWTVWUDA0TUw1Y3RCTFF2UmpnUUJ1eF9wQ2JHS2hRQU9lY2o5UThXa1M1MXR4T3NuQ1VnbWJuSkpjT9IBoAFBVV95cUxOdDJ5WXBmNE9wT3B3QzBtNjlUZ09jTjN6QW0yM3pQcjlxakZDQlF3VGJHOXZqdk1qbUlpdWNxN3NwNDFkdl9TZ3AtbEppOHZpeHZPaDZYN1hhTWRqb2VmaENsTmNDMGRBcEZaS2ZicHhHZURERlZOY3FIYjN3UHk1ZGUxTG94bkdLZ1NmYkhDbWNEUU1QQW80Rm5XRHRnQ3Fp?oc=5",
-      "sources": 1,
+      "sources": 2,
       "county": null
     },
     {
@@ -93,7 +113,7 @@
       "lng": -72.9251,
       "src": "NBC Connecticut",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQnpIcTcwa3gtaTBLN01vSjRjaElCeXh3dnRKNHUtdjRtOGVWVUNobXprdGs5NkkwSGI2YnA5czYyX0RxOENWZEZaWXlIdVhYeGlhdEIyMjBnYkl5bHB4M2tMX3ZWNk5YazVPNVVCZm5zSlUtV2RkTHdVdDJwVnBRXy02TFVDTl80UnQ5cWcxVWNrc0pyYlFmd0pZZnpRcVQxTnRGV0VsYXhfWG0waWRsbm1oR0MyYVdf0gHAAUFVX3lxTE05Tm0wd1RPZ0JpZ3JXZjJoTXNLNS1HeUVMeF8yaktsbm1fX2VXWXhqSEJnMTVxM2R4ckNqWUl1TU9FdmQ3OHBvbENSSVRGRUhuUnk3YWs0SDM2TnozZFRCeUQtVzhvQ3JrWUstMWtaTDZ1RTNIUEdMNkVCXzFUcFpkdFdHUTgycHpZZGdmenc4eVJCTllaVEszUlBKbjIyYi1MQ2hlb3h4dXJfVGNRa1NMNkk4OWp6bDc3SXJJbmUwdw?oc=5",
-      "sources": 7,
+      "sources": 9,
       "county": "South Central Connecticut Planning Region",
       "signals": {
         "repeat": {
@@ -448,7 +468,7 @@
       "lng": -77.5646,
       "src": "LoudounNow.com",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZnJWZjd5MlFrcTdCRndGbzREX1NsejdMRmprM3ZpVE9jMVNOLXczUHUyRTdtQmF0QkdiUDRTMEVyMFZGZGFsb3JnSFgtelV2YTU1Yk0wMk9tRVNVRW5LSUJSQ1pJQlpVd3FaMDAyV1BpeVpGSmdhQ3RaMDRRQ2o1Z3FDaENpNWgxNW9tUGR6dFROVk4wOUdPUmxscGlMaGdGbGdINTVwaGVOSmh5SE5HX005Z2dFLURmbndaTHUwYmZDWkFSTlRQdTlJV29DRzZYSWJkTm9wbnI?oc=5",
-      "sources": 5,
+      "sources": 6,
       "county": "Loudoun County"
     },
     {
@@ -25487,6 +25507,26 @@
       "county": null
     },
     {
+      "id": 2061,
+      "country": "United Kingdom",
+      "date": "2024-12-07",
+      "school": "Vauxhall Barracks",
+      "city": "London",
+      "state": "England",
+      "sector": "Government",
+      "type": "Suspicious Package / Mail",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Vauxhall_Barracks_suspicious_package_2024-12-07",
+      "notes": "Counter-terror officers probing suspicious package sent to Vauxhall Barracks",
+      "lat": 51.5074,
+      "lng": -0.1278,
+      "src": "The Independent",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNm9pZkdvbnFEU1NINV9jQl8zV2hncVRqVTZrYzNMbzZvVDZacDJUWWVaRDZDTTQzWDNUMW9BcDh1XzFhbmxZNVhIbm4yQlNSQ1RSM0N2YVBxbWpGUFk4Y2JCUEE4Smt0Q3NzN2E2d3d3SVBmdFNSdHBUdkpQVDY5UnItemVkQ0otUmI3NzVNclB0V2JvMkJZQ0VzTlg?oc=5",
+      "sources": 1,
+      "county": null
+    },
+    {
       "id": 1685,
       "country": "United States",
       "date": "2024-11-05",
@@ -25850,14 +25890,14 @@
     }
   },
   "last_run": {
-    "ingested": 128,
-    "skipped_seen": 111,
-    "recognized": 5,
-    "new": 1,
+    "ingested": 158,
+    "skipped_seen": 47,
+    "recognized": 8,
+    "new": 2,
     "updated": 0,
-    "rejected": 12,
+    "rejected": 103,
     "errors": 0,
-    "attempted": 17,
+    "attempted": 111,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -25873,7 +25913,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 45
+        "items": 60
       },
       {
         "edition": "GB:en",
@@ -25886,8 +25926,8 @@
         "edition": "GB:en",
         "q": 1,
         "route": "direct",
-        "attempt": 1,
-        "items": 45
+        "attempt": 2,
+        "items": 60
       },
       {
         "edition": "CA:en",
@@ -25901,10 +25941,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 45
+        "items": 60
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-07T03:29:13.082291Z"
+    "ran_at": "2026-12-07T15:19:23.171274Z"
   }
 }
