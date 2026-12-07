@@ -1,7 +1,27 @@
 {
-  "generated": "2026-12-06T21:52:45.675124Z",
-  "count": 1257,
+  "generated": "2026-12-07T03:29:13.103373Z",
+  "count": 1258,
   "incidents": [
+    {
+      "id": 2059,
+      "country": "United States",
+      "date": "2026-12-07",
+      "school": "Walmart",
+      "city": "Waynesboro",
+      "state": "Virginia",
+      "sector": "Retail",
+      "type": "Bomb Threat",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Waynesboro Walmart bomb threat 2026-12-07",
+      "notes": "Police investigating bomb threat at Waynesboro Walmart",
+      "lat": null,
+      "lng": null,
+      "src": "WHSV",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUU03UlRtTGVVNUNMa1ZYZDU3T2VWTEVXLUszUU5uV1h6TXpLWXZoZWhLNjd4ZGVNWmIwU3hfZTdldXNYWEdIN2hKZC1zZmVackFtWTVWUDA0TUw1Y3RCTFF2UmpnUUJ1eF9wQ2JHS2hRQU9lY2o5UThXa1M1MXR4T3NuQ1VnbWJuSkpjT9IBoAFBVV95cUxOdDJ5WXBmNE9wT3B3QzBtNjlUZ09jTjN6QW0yM3pQcjlxakZDQlF3VGJHOXZqdk1qbUlpdWNxN3NwNDFkdl9TZ3AtbEppOHZpeHZPaDZYN1hhTWRqb2VmaENsTmNDMGRBcEZaS2ZicHhHZURERlZOY3FIYjN3UHk1ZGUxTG94bkdLZ1NmYkhDbWNEUU1QQW80Rm5XRHRnQ3Fp?oc=5",
+      "sources": 1,
+      "county": null
+    },
     {
       "id": 2058,
       "country": "United States",
@@ -73,7 +93,7 @@
       "lng": -72.9251,
       "src": "NBC Connecticut",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQnpIcTcwa3gtaTBLN01vSjRjaElCeXh3dnRKNHUtdjRtOGVWVUNobXprdGs5NkkwSGI2YnA5czYyX0RxOENWZEZaWXlIdVhYeGlhdEIyMjBnYkl5bHB4M2tMX3ZWNk5YazVPNVVCZm5zSlUtV2RkTHdVdDJwVnBRXy02TFVDTl80UnQ5cWcxVWNrc0pyYlFmd0pZZnpRcVQxTnRGV0VsYXhfWG0waWRsbm1oR0MyYVdf0gHAAUFVX3lxTE05Tm0wd1RPZ0JpZ3JXZjJoTXNLNS1HeUVMeF8yaktsbm1fX2VXWXhqSEJnMTVxM2R4ckNqWUl1TU9FdmQ3OHBvbENSSVRGRUhuUnk3YWs0SDM2TnozZFRCeUQtVzhvQ3JrWUstMWtaTDZ1RTNIUEdMNkVCXzFUcFpkdFdHUTgycHpZZGdmenc4eVJCTllaVEszUlBKbjIyYi1MQ2hlb3h4dXJfVGNRa1NMNkk4OWp6bDc3SXJJbmUwdw?oc=5",
-      "sources": 5,
+      "sources": 7,
       "county": "South Central Connecticut Planning Region",
       "signals": {
         "repeat": {
@@ -172,7 +192,7 @@
       "state": "Tennessee",
       "sector": "Healthcare",
       "type": "Bomb Threat",
-      "response": null,
+      "response": "Evacuation",
       "outcome": "Resolved \u2013 no cause found",
       "cluster": "Vanderbilt-Clarksville Hospital bomb threat 2026-12-05",
       "notes": "Bomb Threat at Vanderbilt-Clarksville Hospital Prompts Clarksville Police Response, Search",
@@ -180,7 +200,7 @@
       "lng": -87.3589,
       "src": "Clarksville Online",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYXRTWUdrR3NWQ2lzbk9GTWQyRUhYbDNqNVFtV283MWFIaWhCdlVDUEhBYjRrcXpBeWw5ZkFUZVVfS0RDTWlfUjJWT3Q5VFpwR2x5NWVwVFFOcFQxWjNUWkxLQWVuM3NSNVJoOTdDZjh1RVlhQWN5ejVwRWZaOTM5Y0x0NTFDRG8tRkR1dGtKOFJUX25vanpxOUU4LTR1NDhreUtrNEU2bzlReDlxMDY4U0ZoZ2RwLWh0RVE4REdtOTBsNF9VOFdEaWhqM0I5UmJu?oc=5",
-      "sources": 2,
+      "sources": 3,
       "county": "Montgomery County",
       "signals": {
         "repeat": {
@@ -428,7 +448,7 @@
       "lng": -77.5646,
       "src": "LoudounNow.com",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZnJWZjd5MlFrcTdCRndGbzREX1NsejdMRmprM3ZpVE9jMVNOLXczUHUyRTdtQmF0QkdiUDRTMEVyMFZGZGFsb3JnSFgtelV2YTU1Yk0wMk9tRVNVRW5LSUJSQ1pJQlpVd3FaMDAyV1BpeVpGSmdhQ3RaMDRRQ2o1Z3FDaENpNWgxNW9tUGR6dFROVk4wOUdPUmxscGlMaGdGbGdINTVwaGVOSmh5SE5HX005Z2dFLURmbndaTHUwYmZDWkFSTlRQdTlJV29DRzZYSWJkTm9wbnI?oc=5",
-      "sources": 4,
+      "sources": 5,
       "county": "Loudoun County"
     },
     {
@@ -8961,14 +8981,7 @@
       "src": "TribLIVE.com",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IR2xMeUZuREJwZVFBbjR1ZnlhNV8tcndReTQ5dnZjRUJ2UWpmWlpPVUttZFdVQ3hrTkE5eHRYVGlVRWhJQkhQVEp5cHBMY1BuWHdkWGJB?oc=5",
       "sources": 13,
-      "county": "Allegheny County",
-      "signals": {
-        "repeat": {
-          "prior": 1,
-          "first": "2026-10-22",
-          "window_days": 7
-        }
-      }
+      "county": "Allegheny County"
     },
     {
       "id": 1632,
@@ -9531,14 +9544,7 @@
       "src": "KWTX",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdHh2VlE0VXc4U05WUVdRcV9GVHl3ZF90YV9Fd1FnRG9HWUI2RUV0M1p5U0FjaWxHdDJsZFBmTGhmR2M0VFNXQlhaOUdJdjEzWHFia1dlX1pEWkItVXB0ZGh4eXZ1SE1oX2tQbkgwM0F3UnAyUUpuTnpCN1NZSEZ0V3dCVUNFQdIBmgFBVV95cUxOTFh6QzRXbEpybU9vRFRvd2kwYXAwSkZuNWt0QzZJVHJSM3ZJUVIwWVRvMWdjeGRKak53TkpjZjBiaGRheUEweUJ3aGdQMG4xQzhsd2N1Qk9GcTJnaTBleEdrYUdnYjcxOFMweDFOck4tRC11TEhVX0FQVFRMV0tqbGtpZURxMHVITE5UU2dZSGlqcWZvMmxoYkR3?oc=5",
       "sources": 2,
-      "county": "Hamilton County",
-      "signals": {
-        "repeat": {
-          "prior": 1,
-          "first": "2026-10-22",
-          "window_days": 7
-        }
-      }
+      "county": "Hamilton County"
     },
     {
       "id": 1604,
@@ -9798,14 +9804,7 @@
       "src": "WFAA",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcUhtUnU0bnV5RVJid0dtWXlaUHFXUDBZSkM1Y19TRDNPTHVvVjhnQWhLRGR5blBKUE5QaEx1Mk5UQ0p3aldYWWZTVXhEQlhGWk9yM1VOYk5pMS11OHFxeVRsTm5KaW9nbHVLU2VMakpsZnNzV1JiV3VlM1FwNXdzT0x4S3dnaEV5WEFiREVDYkd3RXpRNU1CeHdlRzdkRkNhaDJCMS10bmFQRDJWc1NvN2RRRGY2cVNESmJBRGFyc3hNY3BDWTBHR3NyVFRUdlJFMDJOMg?oc=5",
       "sources": 1,
-      "county": "Dallas County",
-      "signals": {
-        "repeat": {
-          "prior": 1,
-          "first": "2026-10-22",
-          "window_days": 7
-        }
-      }
+      "county": "Dallas County"
     },
     {
       "id": 1588,
@@ -25630,7 +25629,7 @@
   ],
   "signals": {
     "version": "1",
-    "computed": "2026-12-06",
+    "computed": "2026-12-07",
     "definitions": {
       "repeat": "another hoax threat in the same county within the prior 7 days (~2x base rate; usually a local serial offender)",
       "wave": "same-day hoax threats in 3+ counties of one state (remote-caller sweep)",
@@ -25667,16 +25666,6 @@
           "2026-11-27",
           "2026-11-29",
           "2026-12-06"
-        ]
-      },
-      {
-        "county": "Pennington County",
-        "region": "South Dakota",
-        "country": "United States",
-        "events": 2,
-        "dates": [
-          "2026-11-22",
-          "2026-11-25"
         ]
       },
       {
@@ -25768,6 +25757,16 @@
           "2026-12-04",
           "2026-12-06"
         ]
+      },
+      {
+        "county": "Santa Clara County",
+        "region": "California",
+        "country": "United States",
+        "events": 2,
+        "dates": [
+          "2026-12-04",
+          "2026-12-06"
+        ]
       }
     ],
     "stacked_recent": [
@@ -25788,31 +25787,30 @@
     ],
     "headline": {
       "country": "United States",
-      "from": "2026-11-22",
-      "to": "2026-12-05",
+      "from": "2026-11-23",
+      "to": "2026-12-06",
       "days": 14,
       "hoax": {
         "total": 82,
-        "bomb": 55,
-        "swatting": 27,
-        "schools": 48,
+        "bomb": 57,
+        "swatting": 25,
+        "schools": 49,
         "by_sector": {
-          "K-12": 45,
-          "Retail": 12,
+          "K-12": 47,
+          "Retail": 11,
           "Government": 6,
           "Healthcare": 5,
           "Other": 4,
           "Transit": 3,
-          "Higher Ed": 3,
           "Venue": 2,
-          "Workplace": 2
+          "Workplace": 2,
+          "Higher Ed": 2
         },
-        "states": 33,
-        "confirmed_hoax": 25,
+        "states": 32,
+        "confirmed_hoax": 24,
         "arrests": 2,
-        "under_investigation": 48,
+        "under_investigation": 50,
         "per_day": {
-          "2026-11-22": 3,
           "2026-11-23": 6,
           "2026-11-24": 7,
           "2026-11-25": 11,
@@ -25825,10 +25823,10 @@
           "2026-12-02": 6,
           "2026-12-03": 10,
           "2026-12-04": 10,
-          "2026-12-05": 3
+          "2026-12-05": 3,
+          "2026-12-06": 3
         },
         "per_day_schools": {
-          "2026-11-22": 1,
           "2026-11-23": 4,
           "2026-11-24": 5,
           "2026-11-25": 5,
@@ -25841,7 +25839,8 @@
           "2026-12-02": 5,
           "2026-12-03": 8,
           "2026-12-04": 6,
-          "2026-12-05": 0
+          "2026-12-05": 0,
+          "2026-12-06": 2
         }
       },
       "suspicious_mail": {
@@ -25851,14 +25850,14 @@
     }
   },
   "last_run": {
-    "ingested": 131,
-    "skipped_seen": 110,
-    "recognized": 8,
-    "new": 3,
-    "updated": 1,
-    "rejected": 13,
+    "ingested": 128,
+    "skipped_seen": 111,
+    "recognized": 5,
+    "new": 1,
+    "updated": 0,
+    "rejected": 12,
     "errors": 0,
-    "attempted": 21,
+    "attempted": 17,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -25874,7 +25873,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 43
+        "items": 45
       },
       {
         "edition": "GB:en",
@@ -25902,10 +25901,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 43
+        "items": 45
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-06T21:52:45.652798Z"
+    "ran_at": "2026-12-07T03:29:13.082291Z"
   }
 }
