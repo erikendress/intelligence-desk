@@ -1,7 +1,114 @@
 {
-  "generated": "2026-12-09T02:38:10.749635Z",
-  "count": 1290,
+  "generated": "2026-12-09T16:40:49.031461Z",
+  "count": 1295,
   "incidents": [
+    {
+      "id": 2096,
+      "country": "Canada",
+      "date": "2026-12-09",
+      "school": "Metro Vancouver Transit",
+      "city": "Vancouver",
+      "state": "British Columbia",
+      "sector": "Transit",
+      "type": "Bomb Threat",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Metro Vancouver bomb threat 2026-12-09",
+      "notes": "suspected hoax bomb threat on Metro Vancouver transit",
+      "lat": 49.2609,
+      "lng": -123.114,
+      "src": "CBC",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9vLU52X1Y5T3lNUmptYTFDU25uT0Vib0JzNWllaTY5dVA0NFBudE40QmczWERTNlp6QWF2ZDRyWnhjeFJxdEtTUDlZV0NaWXZaR2VKUzB1dm5FZw?oc=5",
+      "sources": 1,
+      "county": "Metro Vancouver Regional District",
+      "signals": {
+        "repeat": {
+          "prior": 2,
+          "first": "2026-12-07",
+          "window_days": 7
+        }
+      }
+    },
+    {
+      "id": 2095,
+      "country": "United States",
+      "date": "2026-12-09",
+      "school": "McDonald's",
+      "city": "Findlay",
+      "state": "Ohio",
+      "sector": "Retail",
+      "type": "Suspicious Package / Mail",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Findlay McDonald's suspicious package 2026-12-09",
+      "notes": "Findlay police investigating 'suspicious package' at McDonald's",
+      "lat": 41.0414,
+      "lng": -83.6504,
+      "src": "wtol.com",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxONUsxemhpVE5XYmFlc0x0cGFmeUFNQmNZQ0RKOEFZbTU3aEVLdzZjVWFGYV8wX3FYQjJOYm45TkpvZDIzY3VxVG1oOGh3VjIwZnc2bFRsZkp0VE1SQ1Z0SUhWQURwaFU2Qk81N2lZUS1pV181c3VQRjB5XzJRUlp5d1dhNkpqOVZndlRpby1tZTJQb1JBWmdLczJzQkU0dVVDZVVVN2xhRm5xbmxPVVBqT1B3RVBRSFItUS1yRERDc0lULURPekNMbWpGMUZZZ3lUSjR4MDRPcVR0U0RNQW1JQVMtOHE?oc=5",
+      "sources": 2,
+      "county": "Hancock County"
+    },
+    {
+      "id": 2094,
+      "country": "United States",
+      "date": "2026-12-09",
+      "school": "Stonestown Galleria",
+      "city": "San Francisco",
+      "state": "California",
+      "sector": "Retail",
+      "type": "Credible Threat",
+      "response": "Shelter-in-place",
+      "outcome": "Under investigation",
+      "cluster": "Stonestown Galleria shooting 2026-12-09",
+      "notes": "Shelter-In-Place Issued After Person Shot Outside Stonestown Galleria",
+      "lat": 37.7765,
+      "lng": -122.3948,
+      "src": "SFist",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNc3l2eURsX09FMVVScEFFV1cwNDJUZ3AzSzlrbDVnS0tPTnB3dDhUcmdMUFdBMGVKeDNvNzlELXJZWVM2ZC1lTE5rUHMyaGNLOEFydjVPZTFRX0E4NWZqbXlKX0pST2NkVEp3TExGeFRtVjFaQTdWZ3JsTUM3VHJSd2Y4cDZYR28xV2ZuTF9lN2ZKMXBFMV9aZDlvblpQQllSNGZkT3F3eVEzTTlCV0haaXBfRlZQcVl3eXc?oc=5",
+      "sources": 1,
+      "county": "San Francisco"
+    },
+    {
+      "id": 2093,
+      "country": "United States",
+      "date": "2026-12-09",
+      "school": "Rochester Hills Islamic Center",
+      "city": "Rochester Hills",
+      "state": "Michigan",
+      "sector": "Worship",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Under investigation",
+      "cluster": "Rochester Hills bomb threat Dec 2026",
+      "notes": "Bomb Threat Forces Evacuations At Rochester Hills Islamic Center",
+      "lat": 42.6584,
+      "lng": -83.1499,
+      "src": "Patch",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa3V3ZDNLQlNGZVdURnhYM1pBMEVVNGR5RWFhSU1WSm9mcTVrWE9pc3F3eW1rOTRZdkNIOEgycVZOd28yRFFWay05UzVKYlIyUmFxMHA3bGwxQkpZLTZXREI1eWNYaDB6RlIzZFBKLU9nbWhsNUd3X1loS1J0ZkRxRG5MQ2tUdTVHR0d1NUhkaDM1amhHSy02MUNuTF9tRmJqSkw4SEpGM25LQdIBvwFBVV95cUxNazZJYUZZNVJKNnJLRDFScE90WFVyR0RvYks3VTFTeDNVOWtydFRINi0xNEJ4NG5FM0JDYTBUT2wweHRjeUF3MXQ4dHVzbUpVeTk5ME44YUtVQ1NLeDRuZEZrbE5oaDVQckpBM1FuSGNvbjNvVnFucU1HenV2LUxOeWxycUloX3ItcU9NZG5zZkJWTk1aQXdaV2QzMERwVHg3UnAtV1huVUdDdzBYRS1JcDlUVVhIbWFDRWktRWlRUQ?oc=5",
+      "sources": 1,
+      "county": "Oakland County"
+    },
+    {
+      "id": 2092,
+      "country": "United States",
+      "date": "2026-12-09",
+      "school": "Trump International Beach Resort",
+      "city": "Miami",
+      "state": "Florida",
+      "sector": "Venue",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Confirmed hoax",
+      "cluster": "Trump International Beach Resort bomb threat 2026-12-09",
+      "notes": "All clear given at Trump International Beach Resort after reported bomb threat",
+      "lat": 27.7568,
+      "lng": -81.464,
+      "src": "WSVN",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBKR2RZV0hkQjU4VThFSHdhUHRIXzREcmx3SWtKTFdQTVRrUlNCalctclg4ZTZmYzN5MGk0Y0MzM1dkbjBpeWdHbDYyOUQwVmdhcmdxWDFHbDEweDR5UW5OMzR6dVgzSFlTeElrNWIzcmt5N1R5eExwNHlR?oc=5",
+      "sources": 6,
+      "county": null
+    },
     {
       "id": 2091,
       "country": "Canada",
@@ -179,7 +286,7 @@
       "lng": -123.114,
       "src": "Castanet Kamloops",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPY2pTZlVDbG9RV0daUzBfdE9PMmphOXZSVXNLNTBxNkZCcUhEaC1ZanAydmc5OGpydzRUTnIwdWhiM0hxdWRGblVEX0IwYi1iUWJDTVR6TnBPdDVqWTFTWFY4V1ZndFZBU28wYlV0ME9tVlFWMXdOT29DeTQ3MFEwWnV5TEpyTXNPeEtoMERwY1ZhWFdWckU2Tm9uRWdMbzFFeEVDa3Z0RGd0QWpjbFFRZXRFdUZFRVJPNDJuLXlxNFJBTllVWWhzWFhB?oc=5",
-      "sources": 4,
+      "sources": 5,
       "county": "Metro Vancouver Regional District",
       "signals": {
         "repeat": {
@@ -26331,6 +26438,17 @@
         ]
       },
       {
+        "county": "Metro Vancouver Regional District",
+        "region": "British Columbia",
+        "country": "Canada",
+        "events": 3,
+        "dates": [
+          "2026-12-07",
+          "2026-12-08",
+          "2026-12-09"
+        ]
+      },
+      {
         "county": "Bergen County",
         "region": "New Jersey",
         "country": "United States",
@@ -26419,16 +26537,6 @@
           "2026-12-04",
           "2026-12-07"
         ]
-      },
-      {
-        "county": "Los Angeles County",
-        "region": "California",
-        "country": "United States",
-        "events": 2,
-        "dates": [
-          "2026-11-25",
-          "2026-12-08"
-        ]
       }
     ],
     "stacked_recent": [
@@ -26512,14 +26620,14 @@
     }
   },
   "last_run": {
-    "ingested": 174,
-    "skipped_seen": 113,
-    "recognized": 11,
+    "ingested": 184,
+    "skipped_seen": 125,
+    "recognized": 12,
     "new": 5,
-    "updated": 2,
-    "rejected": 46,
+    "updated": 1,
+    "rejected": 45,
     "errors": 0,
-    "attempted": 61,
+    "attempted": 59,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -26567,6 +26675,6 @@
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-09T02:38:10.731329Z"
+    "ran_at": "2026-12-09T16:40:49.020442Z"
   }
 }
