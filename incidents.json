@@ -1,7 +1,87 @@
 {
-  "generated": "2026-12-08T16:43:00.179682Z",
-  "count": 1285,
+  "generated": "2026-12-09T02:38:10.749635Z",
+  "count": 1290,
   "incidents": [
+    {
+      "id": 2091,
+      "country": "Canada",
+      "date": "2026-12-08",
+      "school": "TransLink Lower Mainland",
+      "city": null,
+      "state": "British Columbia",
+      "sector": "Transit",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Confirmed hoax",
+      "cluster": "TransLink_BC_bomb_threat_20261208",
+      "notes": "No explosives found after threat shuts down Lower Mainland TransLink system",
+      "lat": 55.0013,
+      "lng": -125.0024,
+      "src": "Victoria News",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOLUd1d2FqZ1hEeGlpM2xGTmlUbEF4QmdZa3BPRENzYmFDeEdORHBSeld5aEgzalZ2Y0xienJwUC1IR1lPVzM3ejNZaUYyMlpjRGhIbjlka3dwekVWUXhDWTlrUFNvNVJYZlNYQ20wNUxLa2tZYndMWnNFVHNxWFI0V0Ztd0xsRDB4dDJOU2xkLUx1cW92eTlVVkRvWEgydUFac0dr?oc=5",
+      "sources": 1,
+      "county": null
+    },
+    {
+      "id": 2089,
+      "country": "United States",
+      "date": "2026-12-08",
+      "school": "Hanover Park High School",
+      "city": "Hanover Park",
+      "state": "Illinois",
+      "sector": "K-12",
+      "type": "Swatting / Active-Shooter Hoax",
+      "response": "Early dismissal",
+      "outcome": "Under investigation",
+      "cluster": "Hanover Park High School swatting 2026-12-08",
+      "notes": "Hanover Park High School Targeted in Swatting Incident; Dismissal May Be Delayed",
+      "lat": null,
+      "lng": null,
+      "src": "TAPinto",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPUDlsdVh1RlRROUlPaElEYjhDRHh4Q21TMVhHU2VjanFHQzlXR2p5dl9IWTFpajF4NUg5TTRTR2NINEZvMjNOSU03Y0lEaV82TmQ4b2gyOGZ1NGpuZWJpR2lxUC1KU05QXzZGb0xJVWdFa2o0WW9XMlNpUkRndEVHS3Bib0ZtMURJaXJvVjU1VnFmUWtFZE9sWnRxV0VTRl9pX2pFeGpSNHJQWmdVWUxfaVJwZXRITVVFWDZlcEZyRG92TG02LWg4Wm1ON2RqUG1Gd2JiLTJxZ3hmNHFEQUMtbGc4V0pWa0g1TUtMc3BFZ0dpZGZJWlJ0MFAxamRheDhXMVZqX3dXSXZFbGtx?oc=5",
+      "sources": 1,
+      "county": null
+    },
+    {
+      "id": 2088,
+      "country": "United States",
+      "date": "2026-12-08",
+      "school": "Asolo Theatre",
+      "city": "Sarasota",
+      "state": "Florida",
+      "sector": "Venue",
+      "type": "Bomb Threat",
+      "response": null,
+      "outcome": "Resolved \u2013 no cause found",
+      "cluster": "Asolo Theatre bomb threat Sarasota 2026-12-08",
+      "notes": "Sarasota Police find no public threat after bomb threat at Asolo Theatre",
+      "lat": 27.3366,
+      "lng": -82.5309,
+      "src": "ABC7 WWSB",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObzRsdGV0Q0dnRGVRd2I5NXlJZnlKekd4R002T2V5R2dXUXVZUlVJVXhuelVzVHJWV1pic0p6cXh3QmtMYTdEOHhnbDVrZ1R0WGVuSldqR3AwaFJnSE45LUt6bjh1MFlYcmdXMWNNTW1mUldoVVZPOTJfVVNzR0lhMmp0TERzdXZBNFZIakNKOVhhSTducW8wNS1uZHgyYTctSGtGbXFzQ1lOTTliOFdJOGo3TTV2NWUwcWfSAc4BQVVfeXFMUFdYYWdpMUZUWkp2QTFhTjZwcjVQQU9PZkZhRVptUmI5ak5TMWV1QTlkNE9KSFVuMDJrWHdtRVdBTm9QQ2hVNWVlV1kyd1RGbGpkWlotNk54ekNFQ1FfWVFrRXc2eVZpQ3Z5UkZ1czRvQWFsNFFiQmM0di1idVltaFFvay14VG0teE84WklLN0ZSdlhEVWE0R2lIaHlnS1N2dFFJQUxUck5UbHk3am8ybmlLWXZTZHFxM0NnN2JGVnBUdFRJcUpMY2p6YXhTYWc?oc=5",
+      "sources": 1,
+      "county": "Sarasota County"
+    },
+    {
+      "id": 2087,
+      "country": "United States",
+      "date": "2026-12-08",
+      "school": "Diman Regional Vocational Technical High School",
+      "city": "Fall River",
+      "state": "Massachusetts",
+      "sector": "K-12",
+      "type": "Under investigation",
+      "response": "Shelter-in-place",
+      "outcome": "Under investigation",
+      "cluster": "Diman Regional Vocational Technical High School 2026-12-08",
+      "notes": "Shelter-in-place lifted at Diman Regional Vocational Technical High School, police say",
+      "lat": 41.7011,
+      "lng": -71.1546,
+      "src": "WJAR",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNYlp3cW5UZS10REI0cGNWaVN2U0dTclF4ZEFITzhWY3VCVTFYMWFMTk05eDZmTjZQRXJHUVlrQ3lYOFJveGJ4X2Ezd2YtMHpQd2l2NnZJNTRiUDRuME56WGEtb3ZvWFJQRXFHSkJwcmkwUDVpNU1jMVIycXExTmJRZWctSGg3R3d2ODNJN0stUlRzTXJCWHBMd2llVFVrOU92aXVraDI5cl85cGxDeW9JTUZVaUlFRC1JcmUtVjkzNVJZTTZnb2MyVUZ5Q2pTYWNoeGtVNUFNdWh2SnViZ21Wb21KOFQ2aXFZdEhTcmx0VFVMbGpiVXVuN2xWay1UTXc?oc=5",
+      "sources": 2,
+      "county": null
+    },
     {
       "id": 2083,
       "country": "United States",
@@ -59,7 +139,7 @@
       "lng": -79.4903,
       "src": "WPDE",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObVVuYUpFWFliNEpkMHpRT0dUdl9PSmJ2cEh5eVFfY19JVkpYR1UyNDB5Yk0zQ0ZxWXhOdWhqTkFtMF9FR1Z0UnNZSlprTUlNOUc2MVJ1WUNCOWthU0pQeDZxRlFiNGUyeHZ0ZDg5Q2NVVm1tbW5XcDRlcFgySWV6LXdjdUQwSUx3bmhBYUZoRmdlb3FaUUdj?oc=5",
-      "sources": 1,
+      "sources": 2,
       "county": "Scotland County"
     },
     {
@@ -99,7 +179,7 @@
       "lng": -123.114,
       "src": "Castanet Kamloops",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPY2pTZlVDbG9RV0daUzBfdE9PMmphOXZSVXNLNTBxNkZCcUhEaC1ZanAydmc5OGpydzRUTnIwdWhiM0hxdWRGblVEX0IwYi1iUWJDTVR6TnBPdDVqWTFTWFY4V1ZndFZBU28wYlV0ME9tVlFWMXdOT29DeTQ3MFEwWnV5TEpyTXNPeEtoMERwY1ZhWFdWckU2Tm9uRWdMbzFFeEVDa3Z0RGd0QWpjbFFRZXRFdUZFRVJPNDJuLXlxNFJBTllVWWhzWFhB?oc=5",
-      "sources": 3,
+      "sources": 4,
       "county": "Metro Vancouver Regional District",
       "signals": {
         "repeat": {
@@ -148,6 +228,26 @@
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOGwtd3dSRjFyaGFHalB2SWcyM2xoMi1nUEwtdG1HbHUxOWdSVmwzSzBzLXlFY3pwNi14Mm1OcDNwbHNWdzlaM3NYRE9NSE5RUTFmRlQ2ZVcwUU55NS1pLTQ5Q19jZ19PUmEya2VtRDlHU041SnVwMTBXTkoxaldhNzV1dl9adGQtQ01iX2VWWThqdHE1TGVpd19uNVpqRUZvRlBCUEtZMG1hdm9mcmZv?oc=5",
       "sources": 1,
       "county": "San Diego County"
+    },
+    {
+      "id": 2090,
+      "country": "United Kingdom",
+      "date": "2026-12-07",
+      "school": "Vauxhall Barracks",
+      "city": "London",
+      "state": "England",
+      "sector": "Other",
+      "type": "Suspicious Package / Mail",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Vauxhall Barracks suspicious package 2026-12-07",
+      "notes": "Counter-terror officers probing suspicious package sent to Vauxhall Barracks",
+      "lat": 51.5074,
+      "lng": -0.1278,
+      "src": "AOL.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUmJjUnc4SkpUZldHdW1FUE5Fci16VnBJaXlsbWRCSVpBV0ZuRk1nMVF5bVBPUVJySFgxWDFFZFRVTWFDcnFhNVZMUFpjejBXWGF6a0dpR2VlVC05bmNBQzlZdVFubm1ja2VTUVRTVDczSGVkVFBfT1NZVkhzZ2ZUTjVaVTdXd1BLam1FU3EzN2NfQQ?oc=5",
+      "sources": 1,
+      "county": null
     },
     {
       "id": 2086,
@@ -226,7 +326,7 @@
       "lng": -123.114,
       "src": "CTV News",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQM05yMDBrQmJEa0p2dXhuYzFKakgyZm4tRy03ZkZPVlBkZDdvVGhmZ3NyLUo5QjhndzRwdl9TeV8tN3VsZG04SGpRQUV6TWxDQzRNR25DLTJoSHBPUjZOcHVqYzRYdU5mb1BBWFJYdFhUeFR6LWZtQ2VCeFBZbk1EN2NFenR4ZWhUNGJFZFdkb195bTNySGdEckdiaHAxVTRxeEpxQkNLb0owalJnRUFj?oc=5",
-      "sources": 1,
+      "sources": 2,
       "county": "Metro Vancouver Regional District"
     },
     {
@@ -8540,20 +8640,20 @@
       "id": 1679,
       "country": "United States",
       "date": "2026-11-03",
-      "school": "South Toledo polling place",
+      "school": "Polling Place, Metro Detroit",
       "city": "Toledo",
       "state": "Ohio",
       "sector": "Government",
       "type": "Bomb Threat",
       "response": "Evacuation",
-      "outcome": "Under investigation",
+      "outcome": "Arrest made",
       "cluster": "toledo-polling-place-bomb-threat-20261103",
       "notes": "Toldeo-area polling place evacuated for a time due to reported bomb threat",
       "lat": 41.6529,
       "lng": -83.5378,
       "src": "WFMJ",
       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQM09NNkRaandSM1JvZnczVXJuLUwzc3lEQXpBWjZUcl9KZ3FNYUwxOTlHZ3BwWVJGMk9KcFFDdWZBUF9feG5EMC0xdWtRN2NhOUdNWUk3c3MweF9DVHM5TV95N25ackp3dDhtbGNoRTQyNURCcmx2SE01X1lnRElrSTZTR09qMTVodklxWGVKVDdldU9DcDJUNS1LY3o3R1ZESEoyMndQcEw3WEU1RmpzQjZSclpFRGZUZnFnUW1XWVk3ejdlVVA1T21SUmJoRkFrcGFKYlNXU0JyS0NMamtqWEtYZVVCX1VjWXhXZHRLYk5PY28?oc=5",
-      "sources": 2,
+      "sources": 3,
       "county": "Lucas County",
       "signals": {
         "wave": {
@@ -8613,14 +8713,14 @@
       "sector": "K-12",
       "type": "Bomb Threat",
       "response": "Evacuation",
-      "outcome": "Under investigation",
+      "outcome": "Arrest made",
       "cluster": "Gibraltar High School Election Day bomb threat",
       "notes": "Election Day bomb threat at Gibraltar high school polling location",
       "lat": 42.095,
       "lng": -83.1896,
       "src": "ClickOnDetroit | WDIV Local 4",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQUI2NTg1UGNHZW9hdU1BUGxYSmV1dDJDeVdRUW5ZVXhHUVFobElWNTVNdXRZYWhFaTFoOHlxR3pQUGxVY2NFaVM2M1JYVHRVZDNqN2hOZzVTV2YwbldNZTRpeU53b1Q0YXhNeTI4Z05yM1RxVV9YZURMaFBqX2F3N3ducW5tcGllYjZ0b3hhY3BZem1qZ1diVzFSTXdTT09Ldm5scG84MkExbGZLeF9xM08tNEtRNE56aFhfbG1CZ0tCQTJWN3g1UlB6bE9rZ01vSG81WDFfLWs0UkFDSHc?oc=5",
-      "sources": 1,
+      "sources": 2,
       "county": "Wayne County"
     },
     {
@@ -26190,7 +26290,7 @@
   ],
   "signals": {
     "version": "1",
-    "computed": "2026-12-08",
+    "computed": "2026-12-09",
     "definitions": {
       "repeat": "another hoax threat in the same county within the prior 7 days (~2x base rate; usually a local serial offender)",
       "wave": "same-day hoax threats in 3+ counties of one state (remote-caller sweep)",
@@ -26228,16 +26328,6 @@
           "2026-11-27",
           "2026-11-29",
           "2026-12-06"
-        ]
-      },
-      {
-        "county": "Clackamas County",
-        "region": "Oregon",
-        "country": "United States",
-        "events": 2,
-        "dates": [
-          "2026-11-24",
-          "2026-11-27"
         ]
       },
       {
@@ -26329,6 +26419,16 @@
           "2026-12-04",
           "2026-12-07"
         ]
+      },
+      {
+        "county": "Los Angeles County",
+        "region": "California",
+        "country": "United States",
+        "events": 2,
+        "dates": [
+          "2026-11-25",
+          "2026-12-08"
+        ]
       }
     ],
     "stacked_recent": [
@@ -26349,31 +26449,30 @@
     ],
     "headline": {
       "country": "United States",
-      "from": "2026-11-24",
-      "to": "2026-12-07",
+      "from": "2026-11-25",
+      "to": "2026-12-08",
       "days": 14,
       "hoax": {
-        "total": 85,
+        "total": 84,
         "bomb": 59,
-        "swatting": 26,
-        "schools": 52,
+        "swatting": 25,
+        "schools": 51,
         "by_sector": {
-          "K-12": 49,
+          "K-12": 48,
           "Retail": 12,
           "Government": 6,
           "Healthcare": 5,
-          "Other": 4,
+          "Other": 3,
           "Higher Ed": 3,
+          "Venue": 3,
           "Workplace": 2,
-          "Transit": 2,
-          "Venue": 2
+          "Transit": 2
         },
-        "states": 31,
-        "confirmed_hoax": 28,
+        "states": 30,
+        "confirmed_hoax": 27,
         "arrests": 1,
         "under_investigation": 51,
         "per_day": {
-          "2026-11-24": 7,
           "2026-11-25": 11,
           "2026-11-26": 0,
           "2026-11-27": 7,
@@ -26386,10 +26485,10 @@
           "2026-12-04": 10,
           "2026-12-05": 3,
           "2026-12-06": 3,
-          "2026-12-07": 9
+          "2026-12-07": 9,
+          "2026-12-08": 6
         },
         "per_day_schools": {
-          "2026-11-24": 5,
           "2026-11-25": 5,
           "2026-11-26": 0,
           "2026-11-27": 2,
@@ -26402,7 +26501,8 @@
           "2026-12-04": 6,
           "2026-12-05": 0,
           "2026-12-06": 2,
-          "2026-12-07": 7
+          "2026-12-07": 7,
+          "2026-12-08": 4
         }
       },
       "suspicious_mail": {
@@ -26412,14 +26512,14 @@
     }
   },
   "last_run": {
-    "ingested": 167,
-    "skipped_seen": 126,
-    "recognized": 12,
-    "new": 7,
-    "updated": 0,
-    "rejected": 31,
+    "ingested": 174,
+    "skipped_seen": 113,
+    "recognized": 11,
+    "new": 5,
+    "updated": 2,
+    "rejected": 46,
     "errors": 0,
-    "attempted": 41,
+    "attempted": 61,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -26467,6 +26567,6 @@
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-08T16:43:00.156508Z"
+    "ran_at": "2026-12-09T02:38:10.731329Z"
   }
 }
