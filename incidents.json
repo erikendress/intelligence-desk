@@ -1,7 +1,67 @@
 {
-  "generated": "2026-12-11T00:11:26.587070Z",
-  "count": 1325,
+  "generated": "2026-12-11T15:05:09.802615Z",
+  "count": 1328,
   "incidents": [
+    {
+      "id": 2129,
+      "country": "Canada",
+      "date": "2026-12-11",
+      "school": "New Glasgow High School",
+      "city": "New Glasgow",
+      "state": "Nova Scotia",
+      "sector": "K-12",
+      "type": "Weapon / Intruder",
+      "response": "Lockdown",
+      "outcome": "Arrest made",
+      "cluster": "New Glasgow High School weapons lockdown Dec 2026",
+      "notes": "Youth facing weapons charges after lockdown at New Glasgow high school",
+      "lat": 45.5869,
+      "lng": -62.6484,
+      "src": "CTV News",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb0xVZ19sb2xZRWFkMmwwMFB0SUY5UnBNWl9nTkxQYlhDaEdTTURsUnIzbGxPS3kzcFM2OUVIX3JMRkEzckhMUXRtanpvczF0WEM3SE4yVjZ1ZXVES0xhSGphQVFPUmg1QVg1ZkdUc0dzTG04XzZqRkh1WXh1U1VrUDRzQUI4QkVpVWJORXZpUnlOWHhhWDhYU25mS1ZuZ25wX3FSRXBDYm5SY3lQTEUzbTBOc0tYbXVRa2hNaHlBS3Q?oc=5",
+      "sources": 1,
+      "county": "Town of New Glasgow"
+    },
+    {
+      "id": 2127,
+      "country": "United States",
+      "date": "2026-12-11",
+      "school": "Davie County High School",
+      "city": "Davie County",
+      "state": "North Carolina",
+      "sector": "K-12",
+      "type": "Credible Threat",
+      "response": "Lockdown",
+      "outcome": "Arrest made",
+      "cluster": "Davie County High School text threats lockdown 11 Dec 2026",
+      "notes": "19-year-old charged after text threats force Davie County High School lockdown",
+      "lat": 35.8935,
+      "lng": -80.5616,
+      "src": "WXLV",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTVNXSDNPQi16QlJ0Rm5YN1dFTV8yY2RXa2RNTklSWk80dkZnWmd0WkgzdUdNei1YZUY2T0lmbld6V3hVY21XXzFEZU1MaVFRZlVXMmhQSXV0OVVuQlJCanA1RTBLZTFDd1psRy1kU3lHTTBDV09sS3lOR0xFbEUtRkd2cTA3SGIwMVhWTmItWTFPaGdnX0l4bi1aVnZGM2luV2ZwYzVuZ29vdWc?oc=5",
+      "sources": 1,
+      "county": "Davie County"
+    },
+    {
+      "id": 2128,
+      "country": "United States",
+      "date": "2026-12-10",
+      "school": "Johnson County Community College",
+      "city": "Overland Park",
+      "state": "Kansas",
+      "sector": "Higher Ed",
+      "type": "Weapon / Intruder",
+      "response": "Lockdown",
+      "outcome": "Arrest made",
+      "cluster": "JCCC_2026-12-11_pursuit",
+      "notes": "JCCC lockdown lifted after police pursuit, suicide near campus",
+      "lat": 38.8838,
+      "lng": -94.8389,
+      "src": "KCTV",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSEI4Z2xGZVc0SVVqVndMaG1CLW51bUJTOVhtSk9TeUJmemhLSEZpazhiUEF5TXZYV3hxTnYydG1IZGFKY0M2XzBjS1MtR3JYTlYzN3FraDlCMFo5TXlpWW9CZTVEMnlxc1kyRjJsYVVnejNXOGhjcjkxSDlLM2gxejRWeUh6TVBwVXZoVHNoaHRWWjNnX1FlQjk0ZmhvWnl1bWRTcDV3ckVPLXhER185MVRn?oc=5",
+      "sources": 5,
+      "county": "Johnson County"
+    },
     {
       "id": 2125,
       "country": "United States",
@@ -53,7 +113,7 @@
       "id": 2123,
       "country": "United States",
       "date": "2026-12-10",
-      "school": "Davie High School",
+      "school": "Davie County High School",
       "city": "Statesville",
       "state": "North Carolina",
       "sector": "K-12",
@@ -66,7 +126,7 @@
       "lng": -80.8874,
       "src": "WXII",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1COUJ5cG5ZcWxSZFRGZ0ZLYnNvclNNdjJlT2paMjVrUXotUzJ1YnlmX05KX2JlNGQ4QTdaaTB3bHFUcmg3OVpoQVF6VnpBN08yWHMxNXF5Y1hpRW5xck9nRndKaFMzUG1MNDBFWnpsZjNnWWI0?oc=5",
-      "sources": 1,
+      "sources": 2,
       "county": "Iredell County"
     },
     {
@@ -113,7 +173,7 @@
       "lng": -118.2428,
       "src": "Orange County Register",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNzBuR3BoUF9FZzVIbTMyNFBORVNDdkROcU13VVBVSmxBbHRZZ0QxRWp1UW13SGV4dVlRZTJJQzFiTHlZVWNjQlFhYUxRZzNSc0pvaFZmVEdjVDVYNGFocm15alBRdHBDQ2pyb0NKMVdFNHNXQ19peEF1MGI2Z0U4Z2xvNTdMdlNMS0JSUW5VYTlORHJCd3g0aXFtM3pxck9kRlRnRA?oc=5",
-      "sources": 1,
+      "sources": 3,
       "county": "Los Angeles County",
       "signals": {
         "repeat": {
@@ -187,7 +247,7 @@
       "lng": -90.6714,
       "src": "WGEM",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNR0YyZk8ybGVFYW54Z1NUVXEtTmdBeGJiZS1QZWcxMFhlOVN1NlZKRHhPTEhpbkpwRkV5Zl9FVkE2b3N1TU4xdXd4QnZRRTRNdnhqUGdMNEpSaGY4UlV6Wm9LUGlFWWxzb0RSTjlMMnlwVXVvU09ETEwwekdiRHRFYXhMUFBRYWJ4NmFMRjZBcjhxdHIzazVqSldFdEM2bHRy0gG0AUFVX3lxTFBVUVRFN0tCVDVJQjNTZTZkLWtfaDNHXzVLNjJpUWJldl9mejBuZThrLVdSWlRqTnA1T3hDWHJVZGZubU11UXdCOTE2LXRnN3lYa0VKaWRrcFNKdHNvQTBaZWsyaHVrbUZRU2ZQNTBNenNPUTdvOUtWaEoxa2FHVE9Hc0lzT2JsVkZCVjNnbHhuTTNzZU40dFN0SWoyNXRfWnJIdFhOSEJFUm9jaWFDZVhXb3JsUw?oc=5",
-      "sources": 1,
+      "sources": 2,
       "county": "McDonough County"
     },
     {
@@ -667,7 +727,7 @@
       "lng": -83.6504,
       "src": "wtol.com",
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxONUsxemhpVE5XYmFlc0x0cGFmeUFNQmNZQ0RKOEFZbTU3aEVLdzZjVWFGYV8wX3FYQjJOYm45TkpvZDIzY3VxVG1oOGh3VjIwZnc2bFRsZkp0VE1SQ1Z0SUhWQURwaFU2Qk81N2lZUS1pV181c3VQRjB5XzJRUlp5d1dhNkpqOVZndlRpby1tZTJQb1JBWmdLczJzQkU0dVVDZVVVN2xhRm5xbmxPVVBqT1B3RVBRSFItUS1yRERDc0lULURPekNMbWpGMUZZZ3lUSjR4MDRPcVR0U0RNQW1JQVMtOHE?oc=5",
-      "sources": 8,
+      "sources": 9,
       "county": "Hancock County"
     },
     {
@@ -27262,14 +27322,14 @@
     }
   },
   "last_run": {
-    "ingested": 146,
-    "skipped_seen": 64,
-    "recognized": 25,
-    "new": 10,
+    "ingested": 144,
+    "skipped_seen": 100,
+    "recognized": 12,
+    "new": 3,
     "updated": 1,
-    "rejected": 47,
+    "rejected": 25,
     "errors": 0,
-    "attempted": 82,
+    "attempted": 44,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -27277,15 +27337,15 @@
         "edition": "US:en",
         "q": 0,
         "route": "direct",
-        "attempt": 1,
+        "attempt": 2,
         "items": 60
       },
       {
         "edition": "US:en",
         "q": 1,
         "route": "direct",
-        "attempt": 1,
-        "items": 53
+        "attempt": 2,
+        "items": 52
       },
       {
         "edition": "GB:en",
@@ -27297,9 +27357,9 @@
       {
         "edition": "GB:en",
         "q": 1,
-        "route": "direct",
-        "attempt": 1,
-        "items": 53
+        "route": "none",
+        "attempt": 14,
+        "items": 0
       },
       {
         "edition": "CA:en",
@@ -27313,10 +27373,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 53
+        "items": 52
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-11T00:11:26.557802Z"
+    "ran_at": "2026-12-11T15:05:09.780231Z"
   }
 }
