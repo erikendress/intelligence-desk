@@ -1,7 +1,235 @@
 {
-  "generated": "2026-12-10T06:55:37.715008Z",
-  "count": 1315,
+  "generated": "2026-12-11T00:11:26.587070Z",
+  "count": 1325,
   "incidents": [
+    {
+      "id": 2125,
+      "country": "United States",
+      "date": "2026-12-10",
+      "school": "Ribault High School",
+      "city": "Jacksonville",
+      "state": "Florida",
+      "sector": "K-12",
+      "type": "Weapon / Intruder",
+      "response": "Lockdown",
+      "outcome": "Confirmed hoax",
+      "cluster": "Ribault_High_Jacksonville_20261210",
+      "notes": "Lockdown lifted at Ribault High after reported gun not found",
+      "lat": 30.3262,
+      "lng": -81.6579,
+      "src": "firstcoastnews.com",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVXFsWURWSjVzUEFwVmtqeUg5VEY1QmlBWkhhc1dTeUdSSXY0RXJCVUNtbGZEU3F6SVFBS3lYeHRtRGt3anF6MnQ0c1dCNmltRVI5dXVNTUNRdkVuZWx2aktSVVJIWmxzU3dHa0RyUmJHYUROcXZ0blRjWDRNQS1uanktT3RhdUtRVjlxczVaakgtSkZTMkRpYnYxQjA5enBVWGRwYzl0VUg0ZE1ZNVNYNWtIS2FqRzN2NHIybVl5Q1lZRHc0Z3UzUjNadzVSNE1abVhF?oc=5",
+      "sources": 2,
+      "county": "Duval County"
+    },
+    {
+      "id": 2124,
+      "country": "United States",
+      "date": "2026-12-10",
+      "school": "Archbold High School",
+      "city": "Archbold",
+      "state": "Ohio",
+      "sector": "K-12",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Under investigation",
+      "cluster": "Archbold High School bomb threat 2026-12-10",
+      "notes": "Archbold High School Evacuated After Bomb Threat",
+      "lat": 41.5211,
+      "lng": -84.3065,
+      "src": "The Village Reporter",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPb21YTjJZQmVnVzFhUzhURlNMOVcxQzZTNEF4Q0NpOHR2YUZKQS1iaWZUVDZLb1pIWWFJUHR3N3ktTGpySHMxY0VoYmpNWXpFbFVMN3ZEcGpEcVV4alhfVUFKZjRMUVJVcUQ3RmRKTVNYdGdUck51SWVEZ3ZqSUNCUF9ZaktUcmc?oc=5",
+      "sources": 1,
+      "county": "Fulton County",
+      "signals": {
+        "wave": {
+          "key": "2026-12-10|United States|Ohio",
+          "counties": 3,
+          "events": 3
+        }
+      }
+    },
+    {
+      "id": 2123,
+      "country": "United States",
+      "date": "2026-12-10",
+      "school": "Davie High School",
+      "city": "Statesville",
+      "state": "North Carolina",
+      "sector": "K-12",
+      "type": "Credible Threat",
+      "response": "Lockdown",
+      "outcome": "Arrest made",
+      "cluster": "Davie High School threat Statesville NC Dec 2026",
+      "notes": "19-year-old arrested in Statesville in connection with Davie High threat that prompted lockdown",
+      "lat": 35.7828,
+      "lng": -80.8874,
+      "src": "WXII",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1COUJ5cG5ZcWxSZFRGZ0ZLYnNvclNNdjJlT2paMjVrUXotUzJ1YnlmX05KX2JlNGQ4QTdaaTB3bHFUcmg3OVpoQVF6VnpBN08yWHMxNXF5Y1hpRW5xck9nRndKaFMzUG1MNDBFWnpsZjNnWWI0?oc=5",
+      "sources": 1,
+      "county": "Iredell County"
+    },
+    {
+      "id": 2122,
+      "country": "United States",
+      "date": "2026-12-10",
+      "school": "Otsego Local Schools",
+      "city": "Otsego",
+      "state": "Ohio",
+      "sector": "K-12",
+      "type": "Swatting / Active-Shooter Hoax",
+      "response": "Early dismissal",
+      "outcome": "Arrest made",
+      "cluster": "Otsego Local Schools swatting 2026-12-10",
+      "notes": "Swatting threat prompts delayed start at Otsego Local Schools; individual in custody",
+      "lat": 40.1215,
+      "lng": -81.7649,
+      "src": "wtol.com",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPSDI4UEdyTU9tak5KRkVrMXExM0UtQlBxelJSVzNMcGhuc003UWN4cWp0cnVBaHB1bmJwRlZ1MUpyTmtEMjhUdmUyN3ZncWUzYkRYcGJPR0FKdDZ0QWNKaHpOcHFTTm5pd0Z0NWlGeFhsRjVSdmt4d294R21rS0JiM196NWo1Njk3RlhhYlNtZ29NTF9BRlY5N19KOW5BSVBFSlZ1WEVXdFNfbktQSUpKX1pMYXlRcXBKM2lWMVFjeDFtODdwLUlhWDhfeUpQYkJnWlRfdW5IUVNidXlPMnNReGYyWWtIOGFHUGpMRTVHbmpsNVZx?oc=5",
+      "sources": 2,
+      "county": "Muskingum County",
+      "signals": {
+        "wave": {
+          "key": "2026-12-10|United States|Ohio",
+          "counties": 3,
+          "events": 3
+        }
+      }
+    },
+    {
+      "id": 2121,
+      "country": "United States",
+      "date": "2026-12-10",
+      "school": "Los Angeles International Airport",
+      "city": "Los Angeles",
+      "state": "California",
+      "sector": "Transit",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Under investigation",
+      "cluster": "LAX bomb threat December 2026",
+      "notes": "LAX jet returns to airport after alleged bomb threat, passenger to be deported",
+      "lat": 34.0537,
+      "lng": -118.2428,
+      "src": "Orange County Register",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNzBuR3BoUF9FZzVIbTMyNFBORVNDdkROcU13VVBVSmxBbHRZZ0QxRWp1UW13SGV4dVlRZTJJQzFiTHlZVWNjQlFhYUxRZzNSc0pvaFZmVEdjVDVYNGFocm15alBRdHBDQ2pyb0NKMVdFNHNXQ19peEF1MGI2Z0U4Z2xvNTdMdlNMS0JSUW5VYTlORHJCd3g0aXFtM3pxck9kRlRnRA?oc=5",
+      "sources": 1,
+      "county": "Los Angeles County",
+      "signals": {
+        "repeat": {
+          "prior": 1,
+          "first": "2026-12-08",
+          "window_days": 7
+        }
+      }
+    },
+    {
+      "id": 2120,
+      "country": "United States",
+      "date": "2026-12-10",
+      "school": "Mahoning County Courthouse, Administrative Building",
+      "city": "Youngstown",
+      "state": "Ohio",
+      "sector": "Government",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Under investigation",
+      "cluster": "Mahoning County Courthouse bomb threat 2026-12-10",
+      "notes": "Mahoning County Courthouse, administration building evacuated due to bomb threat",
+      "lat": 41.1036,
+      "lng": -80.652,
+      "src": "WFMJ",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPZ0I4bnpHaTRVLXRiMnBIZ2phVGFZZUhRbnA0eXNCVXhDbGdsLWVIVm1rOElDbVJFallQTjFlaWRmRmYwS2xpaW1lRWdXX25OTXFET0FwVmFWZWpkLXYtTDJkX2tYc3l4eGEwMGhjNFNzNFRKblExMndYaXFqcy1qcVpCbFBOSFRUM0ZIYjRiNjdIR29INTBSQjBHTUZfYk92V2V5aGY1YXNHOUY3SWJwajNuT25OOTJWTFVPaHgtcDZYX3VvME80VTFXUmVKSDN6eDU3b1VKNE1ESHl0akJXREpIUnRqbmNkMHVtclk3c3E1VkIyMF9KRk1JWXEwclpUYjJOZ1hueHE?oc=5",
+      "sources": 3,
+      "county": "Mahoning County",
+      "signals": {
+        "wave": {
+          "key": "2026-12-10|United States|Ohio",
+          "counties": 3,
+          "events": 3
+        }
+      }
+    },
+    {
+      "id": 2119,
+      "country": "United States",
+      "date": "2026-12-10",
+      "school": "Schools in Otsego",
+      "city": "Otsego",
+      "state": "New York",
+      "sector": "K-12",
+      "type": "Bomb Threat",
+      "response": "Early dismissal",
+      "outcome": "Arrest made",
+      "cluster": "Otsego bomb threat Dec 2026",
+      "notes": "Man in custody for making bomb threat to Otsego schools",
+      "lat": 40.1215,
+      "lng": -81.7649,
+      "src": "wtol.com",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPRkJmU1ppdk5sZHM5d3gzZnVTWVFhb0JKQjVtWGxEUFdtLXYwdHB2QVFtRmdOVGJCT3lKcFE5azlGWWNYUlUxUlpJb3ktUnFzSHN3MFNJZXE1RHltMkRpcEhZUTFlT2ZZemV4MnBaYV9Tdk9LUm9qR1dWVG8ybDJlcFlWRzRGWUxyNE5HeVU4bHVyZDZuNXBLUzAzbC11RGNzdl9RTWs5bUdsdWNHLVhnUWJnUnhmNlFxUFpoZHNUVmdOOEJkZVBGNVN0M2MzV3pKdU5rTHkxeEhVVUNOMUFLeDk4VGNweldBb1REa2pEZ1RwempDVVBDY0l2RTEza1R0SndvQlVn?oc=5",
+      "sources": 2,
+      "county": null
+    },
+    {
+      "id": 2118,
+      "country": "United States",
+      "date": "2026-12-10",
+      "school": "Macomb High School",
+      "city": "Macomb",
+      "state": "Illinois",
+      "sector": "K-12",
+      "type": "Bomb Threat",
+      "response": "Early dismissal",
+      "outcome": "Under investigation",
+      "cluster": "Macomb High School bomb threat 2026-12-10",
+      "notes": "Macomb High School resumes normal day after bomb threat discovered",
+      "lat": 40.4589,
+      "lng": -90.6714,
+      "src": "WGEM",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNR0YyZk8ybGVFYW54Z1NUVXEtTmdBeGJiZS1QZWcxMFhlOVN1NlZKRHhPTEhpbkpwRkV5Zl9FVkE2b3N1TU4xdXd4QnZRRTRNdnhqUGdMNEpSaGY4UlV6Wm9LUGlFWWxzb0RSTjlMMnlwVXVvU09ETEwwekdiRHRFYXhMUFBRYWJ4NmFMRjZBcjhxdHIzazVqSldFdEM2bHRy0gG0AUFVX3lxTFBVUVRFN0tCVDVJQjNTZTZkLWtfaDNHXzVLNjJpUWJldl9mejBuZThrLVdSWlRqTnA1T3hDWHJVZGZubU11UXdCOTE2LXRnN3lYa0VKaWRrcFNKdHNvQTBaZWsyaHVrbUZRU2ZQNTBNenNPUTdvOUtWaEoxa2FHVE9Hc0lzT2JsVkZCVjNnbHhuTTNzZU40dFN0SWoyNXRfWnJIdFhOSEJFUm9jaWFDZVhXb3JsUw?oc=5",
+      "sources": 1,
+      "county": "McDonough County"
+    },
+    {
+      "id": 2117,
+      "country": "United States",
+      "date": "2026-12-10",
+      "school": "Powell Middle School",
+      "city": "Powell",
+      "state": "Tennessee",
+      "sector": "K-12",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Under investigation",
+      "cluster": "Powell Middle School bomb threat 2026-12-10",
+      "notes": "Bomb threat prompts evacuation at Powell Middle School, Knox County Sheriff's Office says",
+      "lat": 36.0317,
+      "lng": -84.028,
+      "src": "WVLT",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTDY5UDFIUGc1a25TSXNYcERuR1pyUHl4WnNLeXZRWlNqLUlZOUswRXBEMTg3VFR6U1lpRkdyOHpiVEVqYlc0YjVhd3lYRnV2QnJCcy1kWXFxS0RpS29zRUNGQWlVYzJia3ZwWUoyR3BNSHU1bDlacG9wVVlYaW5CUHZSWFZOMlJSaVpFaE42Qll0dVpjRldyVm40VDBidGtwa2pocEhuUDM4WHRsMzZVZmlmS1ZTVjA?oc=5",
+      "sources": 1,
+      "county": "Knox County"
+    },
+    {
+      "id": 2126,
+      "country": "United Kingdom",
+      "date": "2026-12-09",
+      "school": "Royal Mail Sorting Office",
+      "city": "Derry",
+      "state": "Northern Ireland",
+      "sector": "Workplace",
+      "type": "Suspicious Package / Mail",
+      "response": "Evacuation",
+      "outcome": "Under investigation",
+      "cluster": "Royal_Mail_Derry_20261209",
+      "notes": "Royal Mail sorting office evacuated after suspicious package reported in Derry, Northern Ireland",
+      "lat": 54.9979,
+      "lng": -7.3213,
+      "src": "cedarnews.net",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYVFTS1JEaTdhaXdBZ2hwMGZ3QmExajRRZy1ib2FyZEhaYzBOTS1QVng2WHo2a2xXM2oyemhLaWJuaHhEWXVIT1gtbkJ0bnJ3bGxIb3lLSXdnTlcydmIyUzd5ejQ3TGRlMnNldEZrcmo1Ql94Sl9ULXRubWNKYmtHNjdtcGZJc3lreVJNZ1JCNC15NlN4UVJ1UjBySmhHb2M0OGJyQ2tMY1UwNWFWNEpDWUFtMkxrbmJka25feFd2LUpOeFFabVI4Yjd1azRycjZnMGN2TE5uQk9tZw?oc=5",
+      "sources": 1,
+      "county": "County Londonderry"
+    },
     {
       "id": 2116,
       "country": "United States",
@@ -292,7 +520,7 @@
       "lng": -123.0245,
       "src": "NPR for Oregonians",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSzNQcHVielhDcHBibnU0TGNGNXFET0tXdk5DXzJwcjl1WnhpQS1wcXRrWHpQQUdzejVOeGdhd3NHRjRFSC1QZ3FpZnJVTFVrUGNTWVNoVXBjcVBtbGpUNzJjY3pSS3hVLUJTaHRTWENlUlAwcGFaVFRldmxpUDNDM29VdFpDcVJ3RmRiZGlRZl9RTHVDZXUtYkNtWV9uX0g0RUpBOEthMUpzakFHbzhyRjNUdlk?oc=5",
-      "sources": 5,
+      "sources": 6,
       "county": "Lane County"
     },
     {
@@ -332,7 +560,7 @@
       "lng": -71.104,
       "src": "NBC Boston",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWVpuZWcwOVBMSUxUV011MGZpT2tsUVhYNHBhckdjMlhLNzQ5YnhXZU9fTWFYZFI3NFFxaldTb0swQjdXSDlhSEFmMEg0ZWVkUlBfUU1ob0xycVE1QU1lNWl3eVRrenVCQktQc0Qxc1Q2QlpMdnI0VW52WUJhX2R0Q0VWdHlsS1liMGFISTViT1FlV3NOWktUWDJnb09idDRyc3kxdXk1c0tfWjNyQmRWQ0NFZmlveEhyVHdVUU05a1dHUdIBygFBVV95cUxOS3hsQkxRSl9mbWZ6T1djVEN6T08zREtXcE14cjRKcmh5VmNOVjJqR3NfT2xDTnBLYXJ6X0k0NXB0V3ZUeUxWS2Uyb3N0ZUVPck9ENDBRbHlwT0gta3BweEwyd0pNV1EtZFoyamxQSGd6YzNPLUNHQnl3V0dRdnZ1YUNNUXNZcW5IYmJFOTZmUG4zN3NUemRoUmlGVTY3SlFJVTBiRjJfejNqb1BPVlNhakJza080UDBBdlo5MjB6T29tbk5aNGlyR0JB?oc=5",
-      "sources": 6,
+      "sources": 8,
       "county": "Middlesex County"
     },
     {
@@ -352,7 +580,7 @@
       "lng": -71.4367,
       "src": "WJAR",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSklaNWx2VmRLdUlaQUZ1WURZaFNCQmUzZnNzM0NBa2NEdGxFbWJFWDYxYjhyNWM1MDFGNVFIN2hBdEVENDlIYVNva3BWQnQwUWJfYWY3MEcyalVZMFpWNEdEWjlhMTRkdWVld2xEcDJzS3oyd1QzZHBnRUdzLWwwa3M2cHN0RUJTZkJtb2ZMeGdKdE51UGNoZUxOeXhPZXJkazV6QVFYYWgyRmphbXNxbXhGUVlTazQ?oc=5",
-      "sources": 5,
+      "sources": 8,
       "county": "Providence County"
     },
     {
@@ -372,7 +600,7 @@
       "lng": -73.1182,
       "src": "NBC Connecticut",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPN0g2aXpieWk5RXhlSVl6TnVqYmtfOEVHZ0VyMzhXMWE2d2dIYUFSOWFwcENqdUpMWl9ZcnFvTlVPcVRrSDkzRmo0QUlQZHFvakREdVRNNmF1YUhWamZBNXFiWnFjdjh2Z3lwXy03dlR6RlZPLW8xM05jVk00Qm5ZYUpWdzVYeDRCcE1JVF9ENkxOU2ZVRVhIT0pXbm9VaktQR1NUSzd6dXF6OGpJNGVOX19RbVkzaUI0Nkc5dzYzLXlHTmFKUWxoWk5Ob9IB0wFBVV95cUxNN3Z0eHdVR29LUEhLaGZ5QzdUXzQ5VnAwbmZkSmZENzVySERxM0wyNUFwWndLWldfY1JBOS1FMlhUSjJGSlRrS3BzZUFya1JRQW0zaEQ0YXZWSjh0UzBOQU54dmFyeFBuNHVPRmNrSWZWWEVqU3pxUVVCSWpqTmdrV1B2QVdUSld4Mm1BbXVZcXF1azdNZ0RQWXZHbk50MUVER1NiSHlwcjhNZ3NwVVRjU0FQSDNnX3YxOG9wb3RCdUg2VHI5eDJUV3I5Yl96d3llc1hB?oc=5",
-      "sources": 4,
+      "sources": 6,
       "county": "Naugatuck Valley Planning Region"
     },
     {
@@ -392,7 +620,7 @@
       "lng": -71.104,
       "src": "The Harvard Crimson",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5FeUdfSVBZYktVLUFkX1BxRndQZnU2MlB2TlVSbkNCVEZ5d3NiTEpadEFsS09seDU5YnVYaVBFWkVOWEk1MUJyQjZlRFlja05lUE85WU9KM1dhNC1UaDZqcVQxZVNEeEJKb0paVWduOGpTMWJtX2U1YnhOMWFUdw?oc=5",
-      "sources": 3,
+      "sources": 4,
       "county": "Middlesex County"
     },
     {
@@ -26810,13 +27038,21 @@
   ],
   "signals": {
     "version": "1",
-    "computed": "2026-12-10",
+    "computed": "2026-12-11",
     "definitions": {
       "repeat": "another hoax threat in the same county within the prior 7 days (~2x base rate; usually a local serial offender)",
       "wave": "same-day hoax threats in 3+ counties of one state (remote-caller sweep)",
       "stacked": "one call claiming both a bomb and an active shooter"
     },
     "waves": [
+      {
+        "date": "2026-12-10",
+        "country": "United States",
+        "region": "Ohio",
+        "counties": 3,
+        "events": 3,
+        "key": "2026-12-10|United States|Ohio"
+      },
       {
         "date": "2026-12-04",
         "country": "United States",
@@ -26939,6 +27175,16 @@
           "2026-12-04",
           "2026-12-09"
         ]
+      },
+      {
+        "county": "Los Angeles County",
+        "region": "California",
+        "country": "United States",
+        "events": 2,
+        "dates": [
+          "2026-12-08",
+          "2026-12-10"
+        ]
       }
     ],
     "stacked_recent": [
@@ -26952,32 +27198,31 @@
     ],
     "headline": {
       "country": "United States",
-      "from": "2026-11-26",
-      "to": "2026-12-09",
+      "from": "2026-11-27",
+      "to": "2026-12-10",
       "days": 14,
       "hoax": {
-        "total": 85,
-        "bomb": 57,
+        "total": 91,
+        "bomb": 63,
         "swatting": 28,
-        "schools": 54,
+        "schools": 58,
         "by_sector": {
-          "K-12": 50,
+          "K-12": 54,
           "Retail": 9,
-          "Government": 7,
+          "Government": 8,
           "Healthcare": 4,
           "Higher Ed": 4,
           "Venue": 4,
+          "Transit": 3,
           "Other": 3,
-          "Transit": 2,
           "Workplace": 1,
           "Worship": 1
         },
         "states": 31,
         "confirmed_hoax": 27,
-        "arrests": 1,
-        "under_investigation": 53,
+        "arrests": 2,
+        "under_investigation": 58,
         "per_day": {
-          "2026-11-26": 0,
           "2026-11-27": 7,
           "2026-11-28": 3,
           "2026-11-29": 2,
@@ -26990,10 +27235,10 @@
           "2026-12-06": 3,
           "2026-12-07": 9,
           "2026-12-08": 6,
-          "2026-12-09": 12
+          "2026-12-09": 12,
+          "2026-12-10": 6
         },
         "per_day_schools": {
-          "2026-11-26": 0,
           "2026-11-27": 2,
           "2026-11-28": 1,
           "2026-11-29": 1,
@@ -27006,7 +27251,8 @@
           "2026-12-06": 2,
           "2026-12-07": 7,
           "2026-12-08": 4,
-          "2026-12-09": 8
+          "2026-12-09": 8,
+          "2026-12-10": 4
         }
       },
       "suspicious_mail": {
@@ -27016,14 +27262,14 @@
     }
   },
   "last_run": {
-    "ingested": 181,
-    "skipped_seen": 96,
-    "recognized": 47,
-    "new": 20,
-    "updated": 3,
-    "rejected": 36,
+    "ingested": 146,
+    "skipped_seen": 64,
+    "recognized": 25,
+    "new": 10,
+    "updated": 1,
+    "rejected": 47,
     "errors": 0,
-    "attempted": 85,
+    "attempted": 82,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -27039,7 +27285,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 60
+        "items": 53
       },
       {
         "edition": "GB:en",
@@ -27053,7 +27299,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 60
+        "items": 53
       },
       {
         "edition": "CA:en",
@@ -27067,10 +27313,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 60
+        "items": 53
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-10T06:55:37.693367Z"
+    "ran_at": "2026-12-11T00:11:26.557802Z"
   }
 }
