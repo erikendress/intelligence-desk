@@ -1,7 +1,74 @@
 {
-  "generated": "2026-12-13T00:08:04.118028Z",
-  "count": 1350,
+  "generated": "2026-12-13T13:26:30.429988Z",
+  "count": 1353,
   "incidents": [
+    {
+      "id": 2154,
+      "country": "United States",
+      "date": "2026-12-13",
+      "school": "Halls Middle School",
+      "city": "Knoxville",
+      "state": "Tennessee",
+      "sector": "K-12",
+      "type": "Bomb Threat",
+      "response": "Lockdown",
+      "outcome": "Under investigation",
+      "cluster": "Halls Middle School bomb threat 2026-12-13",
+      "notes": "Halls Middle School Bomb Threat Prompts Knoxville Lockdown",
+      "lat": 35.9604,
+      "lng": -83.921,
+      "src": "Hoodline",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSWdjN3ZSUEEyUFhpYThQNlJlR1RDbnFkLV9RUXZFTjVacUVYYlRRRlhhYUUyOXRXTXhiRVFLaFg3NDZrZnE1TXhEUFRSZFlabGxnSUMzb2RiNVZLc09mVE9XZHVfVEh5NXlGdFRILXFzZ09ERFNFTi1NQnVJb1N2bnhkcTd6eXI4bnRuSC1wQ0NXTUNDa3U3bU00VThqX3kxN1Zz?oc=5",
+      "sources": 1,
+      "county": "Knox County",
+      "signals": {
+        "repeat": {
+          "prior": 2,
+          "first": "2026-12-10",
+          "window_days": 7
+        }
+      }
+    },
+    {
+      "id": 2153,
+      "country": "United States",
+      "date": "2026-12-13",
+      "school": "Lorain High School",
+      "city": "Lorain",
+      "state": "Ohio",
+      "sector": "K-12",
+      "type": "Weapon / Intruder",
+      "response": "Lockdown",
+      "outcome": "Under investigation",
+      "cluster": "Lorain_HS_20261213_weapon",
+      "notes": "Lockdown Lifted After Report of Possible Weapon in Building",
+      "lat": 41.2634,
+      "lng": -82.1735,
+      "src": "Hoodline",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQ2d6M2VwRkFVM1VFZ25JZ1JEeEFvdjVVRWo3YmhPNDI2WXRxTEFvV0ZuVWdIbGdNY29QVkc2dVQ5ODhrcmRNT1lKc3hzSExGOUlJbEh3Qkk0YzFYUVhYR1ctampLRXo3Q0JQX0pOd2hsNEVyQldJZWU1cjl4ck1DRjlvUnZLX3RrRXlJZnhLbDZyRlZUYjBUc3RsNWVPc2Q2eXdIUkpPVDJOQU1p?oc=5",
+      "sources": 1,
+      "county": "Lorain County"
+    },
+    {
+      "id": 2152,
+      "country": "United States",
+      "date": "2026-12-13",
+      "school": "University of Southern Indiana",
+      "city": "Evansville",
+      "state": "Indiana",
+      "sector": "Higher Ed",
+      "type": "Swatting / Active-Shooter Hoax",
+      "response": "Lockdown",
+      "outcome": "Confirmed hoax",
+      "cluster": "USI-swatting-2026-12-13",
+      "notes": "Unfounded active shooter report at USI was a swatting call, sheriff's office says",
+      "lat": 37.9705,
+      "lng": -87.5716,
+      "src": "14 News",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPREJFUlVlUmdKS3hOeWtyRXJ5a0dNZGFBemQ5OU4wOHk3ODZXSkJJcWgxazJOdGt2QU1OVDU0VktZajdUN2V5OEgwTWI1Zi1PdnU4SzM0TXRIZlRPOG1fSkJMU01ZZ3RCcUFINHdsMENvaXBLdW5vSndhbHBmc1NBT0VfMXQtWTEwS0x2SlFwbk9RdW0yTTB6MA?oc=5",
+      "sources": 2,
+      "county": "Vanderburgh County"
+    },
     {
       "id": 2151,
       "country": "United States",
@@ -39,7 +106,7 @@
       "lng": -71.7843,
       "src": "WJAR",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOEkzR3dtaGlMdWFaOUlZZFZLMjgwXzJENmJMSG5CV2tTU0xmV0ZETjVoNHdITlhnUXBJcFdYdEktWGs2aW5ZaEllVkRjc2VOVmg1eWh5SkxOdkFXRWJBVzFfWlF2ak9oY25EbTRYZW5PWS16bUQzS1pEdllUMnE4NlhwanVWZXdlQ2RKRUFvNmdvZE44UF9XRFlEc0tiS2lna2RlVXVn?oc=5",
-      "sources": 6,
+      "sources": 8,
       "county": "South County"
     },
     {
@@ -27601,6 +27668,17 @@
         ]
       },
       {
+        "county": "Knox County",
+        "region": "Tennessee",
+        "country": "United States",
+        "events": 3,
+        "dates": [
+          "2026-12-10",
+          "2026-12-11",
+          "2026-12-13"
+        ]
+      },
+      {
         "county": "Chittenden County",
         "region": "Vermont",
         "country": "United States",
@@ -27689,16 +27767,6 @@
           "2026-12-04",
           "2026-12-09"
         ]
-      },
-      {
-        "county": "Los Angeles County",
-        "region": "California",
-        "country": "United States",
-        "events": 2,
-        "dates": [
-          "2026-12-08",
-          "2026-12-10"
-        ]
       }
     ],
     "stacked_recent": [
@@ -27776,14 +27844,14 @@
     }
   },
   "last_run": {
-    "ingested": 146,
-    "skipped_seen": 84,
-    "recognized": 16,
-    "new": 2,
-    "updated": 2,
-    "rejected": 36,
+    "ingested": 162,
+    "skipped_seen": 135,
+    "recognized": 6,
+    "new": 3,
+    "updated": 0,
+    "rejected": 21,
     "errors": 0,
-    "attempted": 62,
+    "attempted": 27,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -27799,7 +27867,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 56
+        "items": 60
       },
       {
         "edition": "GB:en",
@@ -27813,7 +27881,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 55
+        "items": 60
       },
       {
         "edition": "CA:en",
@@ -27827,10 +27895,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 57
+        "items": 60
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-13T00:08:04.088146Z"
+    "ran_at": "2026-12-13T13:26:30.409375Z"
   }
 }
