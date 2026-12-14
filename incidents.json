@@ -1,7 +1,147 @@
 {
-  "generated": "2026-12-13T13:26:30.429988Z",
-  "count": 1353,
+  "generated": "2026-12-14T05:06:51.583069Z",
+  "count": 1361,
   "incidents": [
+    {
+      "id": 2159,
+      "country": "United States",
+      "date": "2026-12-14",
+      "school": "Quinnipiac University",
+      "city": "Hamden",
+      "state": "Connecticut",
+      "sector": "Higher Ed",
+      "type": "Swatting / Active-Shooter Hoax",
+      "response": "Lockdown",
+      "outcome": "Under investigation",
+      "cluster": "Quinnipiac-AI-gunman-Dec2026",
+      "notes": "Quinnipiac student allegedly created AI-generated photo of gunman that sparked campus lockdown",
+      "lat": 41.3836,
+      "lng": -72.902,
+      "src": "New York Post",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSGtwMnVrNW1mQkFvajJiZmIwMXN6UVBnNGlITkw3bEY0ZDh4dGtWbGptUThJNjlUWU9zSDFwVTI3RjQxVnVoNGR0WWdGWVZYNFRXNlJnb29UdDJPLVJvOS1JdjZWaVMtTVlHVEdzcjRnX0Z5cjYtVW9FUDMwZkdRbmJXcXJqUF8tSDdZdGZERThxLTBYRFNUODV4b1VkOFo0azdmdjJEOUhHRHIyazQzaW9zTkhEMWs5TmpqVnp3S1ZLRHdPV2c?oc=5",
+      "sources": 1,
+      "county": "South Central Connecticut Planning Region"
+    },
+    {
+      "id": 2161,
+      "country": "United States",
+      "date": "2026-12-13",
+      "school": "College Mall",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "sector": "Retail",
+      "type": "Swatting / Active-Shooter Hoax",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "College Mall Bloomington active shooter report 2026-12-13",
+      "notes": "Active shooter reported at College Mall in Bloomington",
+      "lat": 39.167,
+      "lng": -86.5343,
+      "src": "WNDU",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQR09ZanJCZHJGQTZzekN3UnNfWTVRcFBxbm9LdWdyTmxycFYwTkF5RzgyUzdva3d3LXd3LWNDbU9zNmNhbzBwRjNQU2pKNkF3MVJJV01ULVB1MjV0MDIxdkZLTFlTc0FzMTZLTWdjOHRyZlFjbmtyX0NRU1JEcjF4eWQtc3VLRTdQWnRCRHRxb1U?oc=5",
+      "sources": 2,
+      "county": "Monroe County"
+    },
+    {
+      "id": 2160,
+      "country": "United States",
+      "date": "2026-12-13",
+      "school": "Long Island Islamic Center",
+      "city": "Long Island",
+      "state": "New York",
+      "sector": "Worship",
+      "type": "Bomb Threat",
+      "response": "Early dismissal",
+      "outcome": "Under investigation",
+      "cluster": "Long Island Islamic Center bomb threat Dec 2026",
+      "notes": "Bomb Threat Made At Long Island Islamic Center",
+      "lat": 40.8515,
+      "lng": -73.0994,
+      "src": "News12 | Long Island",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYTYwQ1ZONXZESDUzZnJCeDh0V1I5a0RieElzRHVrMjhwQWUzWDl4RjFuNU5kQWVmaHl6ZERnZ2tfbUc0SW5YdENWWWpNcTF6YmNLVTRBTEF0V0dMRU9xS2xyVENhZklwdWIwRTVibElpY0p3bWxBM1BpdWt6czlQYmM1WlFtMXJiY1lkVU92bFMtR3gyMmY0cjV2QTd1ZjB5M2EzcnhmMnpUNUFQSFU0?oc=5",
+      "sources": 2,
+      "county": null
+    },
+    {
+      "id": 2158,
+      "country": "United States",
+      "date": "2026-12-13",
+      "school": "Mall near IU",
+      "city": null,
+      "state": null,
+      "sector": "Retail",
+      "type": "Swatting / Active-Shooter Hoax",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Active shooter report at retail mall near Indiana University, 13 Dec 2026",
+      "notes": "'No imminent threat' after active shooter reported at mall near IU",
+      "lat": null,
+      "lng": null,
+      "src": "ABC7 Chicago",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWDE1cEp4eUMzMS1JR1NOY0tUTldIMDktcVdORTlWZmtNYU5jMW9vOV9YNVFyQlJNYjVTWmV5Y3M1aFJER1Y0Q3BmdlRXQUxHb2FFeFFDX0JicVZtWHVqYmpqa0tPajVOTGFwOFpTRTZIeE1mSEpTV01ISGRDV3g1VmRXOHJqM0xyQTBURkVkSndtS0tMMGFDUjFCVDg2VFhQcmln?oc=5",
+      "sources": 1,
+      "county": null
+    },
+    {
+      "id": 2157,
+      "country": "United States",
+      "date": "2026-12-13",
+      "school": "Indiana University Bloomington",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "sector": "Higher Ed",
+      "type": "Weapon / Intruder",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "IUB active shooter investigation 2026-12-13",
+      "notes": "Police investigating active shooter at Indiana University Bloomington",
+      "lat": 39.167,
+      "lng": -86.5343,
+      "src": "WPTA | 21Alive | Fort Wayne, IN",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOck5tQ2NDMkc0RHJJR0g0RHNPdWpTa21VYnZSMGVGOUgydkhwZW0xVkl0SU9Yb1ZHc3FtTWp2YVNXbWN2MkZEQ1NqOFdwbnRZM213SXlpakUxTXA5ODk5amI5THhSVmtReE5Kc25WLXhOdW9Bcy1TVzg2bkVuZVNOdXdva05JQmNtT01QeUFTaWlQMF9yaFptN2ttZEIybUQ1OXR3clVSaGw3Zw?oc=5",
+      "sources": 1,
+      "county": "Monroe County"
+    },
+    {
+      "id": 2156,
+      "country": "United States",
+      "date": "2026-12-13",
+      "school": "Indiana shopping mall",
+      "city": null,
+      "state": "Indiana",
+      "sector": "Retail",
+      "type": "Swatting / Active-Shooter Hoax",
+      "response": null,
+      "outcome": "Confirmed real",
+      "cluster": "Indiana mall active shooter report 2026-12-13",
+      "notes": "Police respond to report of active shooter at Indiana shopping mall, later say no 'imminent threat'",
+      "lat": 40.327,
+      "lng": -86.1747,
+      "src": "KCBD",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSkNvbl94dU1EcHNUdVFKQk90clZ5eS01d3d4dEg5Tk12dk9HWVNrTU4wQW1jQnJCVUFYenVhRlRtamZtc05SWFp3NHdNQ19LQk9DNklSeFBQNUdMZk4tTHdwdnh5NFlCTkZYSU05RjlhSWJha2RKT3F4SHVvR1ozdlZ2WXdFbk1nbC1QMHotUnQ4WGJnYVRNMFV3Yw?oc=5",
+      "sources": 12,
+      "county": null
+    },
+    {
+      "id": 2155,
+      "country": "United States",
+      "date": "2026-12-13",
+      "school": "Bloomington Mall",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "sector": "Retail",
+      "type": "Weapon / Intruder",
+      "response": null,
+      "outcome": "Confirmed real",
+      "cluster": "College Mall active shooter Bloomington IN 2026-12-13",
+      "notes": "Police investigating an active shooter at College Mall near Indiana University",
+      "lat": 39.167,
+      "lng": -86.5343,
+      "src": "Fox 59",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONy1FbzdPaDVsT1JoV0JhaGFIWC11RkZjYmdoSThZd1VwUUZDLVpJT2F2Qk5RUnlxbmo1NU9KbW5BREptYnBtNTljUVZIRUR0cFpfLUx2UFNiQ1hnT1VTUHZWLTRuSnlKc3o3Z3NSWUJhdk43T2Q2MS0zeGVMOWh1RU9IMEVwSmx0cVFhMWxyQWNHc24zUTRReksyUHE4MUxyRUxRNWFJZkZWb0JNNnRCdnRlOHZCQTBLNTVz0gHAAUFVX3lxTE9MeVZnVVNpUktnQmFyWXpCRUFkNFpYRVZTTjA4QWx2U3pvZEZDdjBJcU9CeVh1R2RObXBVUEJfLTNGdURZZTNrcml2amNjcU1ZVXV1MTA0TUM5OFVLbkc4NDFyLW9vNlRJTmw5aG9DMlVTdm1LLUJMMzB0ZXYyQ3llSllVNHhrbGoxVVMtZXVkZnlCVl9Pc2JpdzUtd1YxSHVISGdGcENKZTZZTUtTQWZhS1Z0UEpURXNOQmJhOEdLdw?oc=5",
+      "sources": 5,
+      "county": "Monroe County"
+    },
     {
       "id": 2154,
       "country": "United States",
@@ -53,7 +193,7 @@
       "id": 2152,
       "country": "United States",
       "date": "2026-12-13",
-      "school": "University of Southern Indiana",
+      "school": "Indiana University Bloomington",
       "city": "Evansville",
       "state": "Indiana",
       "sector": "Higher Ed",
@@ -66,7 +206,7 @@
       "lng": -87.5716,
       "src": "14 News",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPREJFUlVlUmdKS3hOeWtyRXJ5a0dNZGFBemQ5OU4wOHk3ODZXSkJJcWgxazJOdGt2QU1OVDU0VktZajdUN2V5OEgwTWI1Zi1PdnU4SzM0TXRIZlRPOG1fSkJMU01ZZ3RCcUFINHdsMENvaXBLdW5vSndhbHBmc1NBT0VfMXQtWTEwS0x2SlFwbk9RdW0yTTB6MA?oc=5",
-      "sources": 2,
+      "sources": 6,
       "county": "Vanderburgh County"
     },
     {
@@ -9125,8 +9265,8 @@
       "county": "Rockland County",
       "signals": {
         "repeat": {
-          "prior": 2,
-          "first": "2026-10-29",
+          "prior": 1,
+          "first": "2026-10-31",
           "window_days": 7
         }
       }
@@ -10664,14 +10804,7 @@
       "src": "Hoodline",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUE5Cc1E4cmIzRGlIeW9JT0pYWUF3ZGc2R2pvYVNJT2JtZGp6NGN2VzZ1N3NiV1F6Mnh6WE5PU0VOZmRyRG5wbDB2OGxIczBnbXE2ZWxjdFlnT0FpbWZsUWZIQXV6eUhndHR4MWV3TGgwcTlranJib2dWVEhzZVBPNmJPM2o1ZDBwRDJWMUtlSnQ4XzBIbG5GZHctTktsbTJUMUlNcGg3SVBWWDZKSlFN?oc=5",
       "sources": 1,
-      "county": "Rockland County",
-      "signals": {
-        "repeat": {
-          "prior": 1,
-          "first": "2026-10-29",
-          "window_days": 7
-        }
-      }
+      "county": "Rockland County"
     },
     {
       "id": 1645,
@@ -11031,10 +11164,7 @@
       "src": "Pensacola News Journal",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSEt3dFVNQ2QzUXJfQnRfdTFCdlZleUtWTkRRRENkelVUVFRrdzdpTHA0cHdrZU9kbmVaU3o5bC1jNWF3aHdSRzhITDBaNFNBaVgxcHlwMFNjSUo4LXFIalY0ZU02cTFrSnBQTVhxMDhUdDRDLU01WG4zZElDS3hiQmxxdUhsZ2xxSXF0cUZpM01WWG9HVlFoR1ZZMkdnb1lreUhHeHJ1bGdTSGZidFlFdGZ6UG9uNnpOV3NvcWpiYmRCUU4tQmc?oc=5",
       "sources": 3,
-      "county": "Escambia County",
-      "signals": {
-        "stacked": true
-      }
+      "county": "Escambia County"
     },
     {
       "id": 1628,
@@ -27457,6 +27587,26 @@
       "county": null
     },
     {
+      "id": 2162,
+      "country": "United States",
+      "date": "2024-12-14",
+      "school": "Indiana University Bloomington",
+      "city": "Bloomington",
+      "state": "Indiana",
+      "sector": "Higher Ed",
+      "type": "Swatting / Active-Shooter Hoax",
+      "response": "Lockdown",
+      "outcome": "Under investigation",
+      "cluster": "College Mall active-shooter report Bloomington IN 2024-12-14",
+      "notes": "Indiana University Bloomington issues emergency alert following reports of active shooter at College Mall",
+      "lat": 39.167,
+      "lng": -86.5343,
+      "src": "US Muslims",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMGhtRFAwMkxiNXNWRmdBaGJwOFZmanc2UTMxa0htR09TVGNJQ0dHaUI0NmowcFJsR081Ykl5bHNSTnVCQ2tPSko2a1lLTklWOWRhTXNTZzlIQXo0dzBtOGtPa3JUM2dHelFXZWtoaFVJYjZGRlRidnlrWFJWMlVRM0Zzb2FNaXhaNUZaRGs3SHFQZU1aOWFFSTNIOFhfQWtSRDYxWENaNk9jTDlKaGpjLTdncjJ6elNMX09WNF9EZ0tzV0N6Qnd1bFpiUdIBywFBVV95cUxPMGhtRFAwMkxiNXNWRmdBaGJwOFZmanc2UTMxa0htR09TVGNJQ0dHaUI0NmowcFJsR081Ykl5bHNSTnVCQ2tPSko2a1lLTklWOWRhTXNTZzlIQXo0dzBtOGtPa3JUM2dHelFXZWtoaFVJYjZGRlRidnlrWFJWMlVRM0Zzb2FNaXhaNUZaRGs3SHFQZU1aOWFFSTNIOFhfQWtSRDYxWENaNk9jTDlKaGpjLTdncjJ6elNMX09WNF9EZ0tzV0N6Qnd1bFpiUQ?oc=5",
+      "sources": 1,
+      "county": "Monroe County"
+    },
+    {
       "id": 2061,
       "country": "United Kingdom",
       "date": "2024-12-07",
@@ -27619,7 +27769,7 @@
   ],
   "signals": {
     "version": "1",
-    "computed": "2026-12-13",
+    "computed": "2026-12-14",
     "definitions": {
       "repeat": "another hoax threat in the same county within the prior 7 days (~2x base rate; usually a local serial offender)",
       "wave": "same-day hoax threats in 3+ counties of one state (remote-caller sweep)",
@@ -27729,16 +27879,6 @@
         ]
       },
       {
-        "county": "South Central Connecticut Planning Region",
-        "region": "Connecticut",
-        "country": "United States",
-        "events": 2,
-        "dates": [
-          "2026-11-29",
-          "2026-12-06"
-        ]
-      },
-      {
         "county": "Allegheny County",
         "region": "Pennsylvania",
         "country": "United States",
@@ -27767,6 +27907,16 @@
           "2026-12-04",
           "2026-12-09"
         ]
+      },
+      {
+        "county": "Los Angeles County",
+        "region": "California",
+        "country": "United States",
+        "events": 2,
+        "dates": [
+          "2026-12-08",
+          "2026-12-10"
+        ]
       }
     ],
     "stacked_recent": [
@@ -27780,32 +27930,31 @@
     ],
     "headline": {
       "country": "United States",
-      "from": "2026-11-29",
-      "to": "2026-12-12",
+      "from": "2026-11-30",
+      "to": "2026-12-13",
       "days": 14,
       "hoax": {
-        "total": 88,
-        "bomb": 62,
-        "swatting": 26,
-        "schools": 59,
+        "total": 92,
+        "bomb": 63,
+        "swatting": 29,
+        "schools": 60,
         "by_sector": {
-          "K-12": 55,
+          "K-12": 56,
           "Government": 7,
+          "Retail": 7,
           "Venue": 5,
-          "Higher Ed": 4,
           "Healthcare": 4,
-          "Retail": 4,
           "Other": 4,
-          "Transit": 3,
-          "Workplace": 1,
-          "Worship": 1
+          "Higher Ed": 4,
+          "Transit": 2,
+          "Worship": 2,
+          "Workplace": 1
         },
-        "states": 30,
-        "confirmed_hoax": 24,
+        "states": 31,
+        "confirmed_hoax": 23,
         "arrests": 1,
-        "under_investigation": 59,
+        "under_investigation": 63,
         "per_day": {
-          "2026-11-29": 2,
           "2026-11-30": 3,
           "2026-12-01": 11,
           "2026-12-02": 6,
@@ -27818,10 +27967,10 @@
           "2026-12-09": 12,
           "2026-12-10": 6,
           "2026-12-11": 5,
-          "2026-12-12": 2
+          "2026-12-12": 2,
+          "2026-12-13": 6
         },
         "per_day_schools": {
-          "2026-11-29": 1,
           "2026-11-30": 0,
           "2026-12-01": 10,
           "2026-12-02": 5,
@@ -27834,7 +27983,8 @@
           "2026-12-09": 8,
           "2026-12-10": 4,
           "2026-12-11": 4,
-          "2026-12-12": 0
+          "2026-12-12": 0,
+          "2026-12-13": 2
         }
       },
       "suspicious_mail": {
@@ -27844,14 +27994,14 @@
     }
   },
   "last_run": {
-    "ingested": 162,
-    "skipped_seen": 135,
-    "recognized": 6,
-    "new": 3,
-    "updated": 0,
-    "rejected": 21,
+    "ingested": 143,
+    "skipped_seen": 49,
+    "recognized": 29,
+    "new": 8,
+    "updated": 2,
+    "rejected": 62,
     "errors": 0,
-    "attempted": 27,
+    "attempted": 94,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -27867,7 +28017,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 60
+        "items": 59
       },
       {
         "edition": "GB:en",
@@ -27899,6 +28049,6 @@
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-13T13:26:30.409375Z"
+    "ran_at": "2026-12-14T05:06:51.564133Z"
   }
 }
