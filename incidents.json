@@ -1,7 +1,147 @@
 {
-  "generated": "2026-12-14T05:06:51.583069Z",
-  "count": 1361,
+  "generated": "2026-12-14T22:37:36.153331Z",
+  "count": 1369,
   "incidents": [
+    {
+      "id": 2169,
+      "country": "United States",
+      "date": "2026-12-14",
+      "school": "Tech High",
+      "city": "St. Cloud",
+      "state": "Minnesota",
+      "sector": "K-12",
+      "type": "Credible Threat",
+      "response": "Lockdown",
+      "outcome": "Under investigation",
+      "cluster": "Tech High St. Cloud lockdown Dec 2026",
+      "notes": "threat that put Tech High into lockdown",
+      "lat": 45.5616,
+      "lng": -94.1642,
+      "src": "St. Cloud Times",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNUIyci1SSHhlX3ZEeHBpUU1kR05ub3BMUk5ZbGZuSzdNMm5kNzI5YXEtUE9MeFp4U2U0SmVFXzktam53d1JfRzB4ZGVodzdBNGdrSUN1M2xJY21vNEhJNlFpRDRiWDhVOUo2Q3d1NlQxMV9ySFMyM2draUc5d1dnT1BQUllScXVUaWJHUnkxQlBSU1hULXlMR2lncmZXeUxGMDJNbmxLdzN0ajhYUkxTVXNYc3JnMmhDcHNxeTRJUFRxZ2ZWZlY5N3ZB?oc=5",
+      "sources": 1,
+      "county": "Stearns County"
+    },
+    {
+      "id": 2168,
+      "country": "United States",
+      "date": "2026-12-14",
+      "school": "Islamic Center of Long Island",
+      "city": "Westbury",
+      "state": "New York",
+      "sector": "Worship",
+      "type": "Bomb Threat",
+      "response": null,
+      "outcome": "Confirmed hoax",
+      "cluster": "Westbury Islamic Center bomb threat 2026-12-14",
+      "notes": "Bomb Threat Reported At Westbury Islamic Center: PD",
+      "lat": 40.7557,
+      "lng": -73.5876,
+      "src": "Patch",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZnZ1TDlGSUdBVEtvcmItQ2k3QWx1ZmFoVnpyejJGLU5YUlNRVGRqZkR4aXZuYkdYUHM2R2htUEpmZnYxRHJkeDdrX2lpWTNVZEFCSS1yUmJ4S3NjanFmbUt2ejF2b0U0RGdBbFZaLWRNSDR5dm1RVXQ1MzJYN0dvRlNXaXl2cXp3QlJ4RXJ30gGjAUFVX3lxTFAzMVUwNWJkMHdwWU9hMXpHc0lzRWt1WkUxNUdiVWJERGI3aU1WWm1GN1JTMlRwYzBPVi1GQkFreTNrc0dGWmNfYkExRjJlYjFhQ2hGZU9Kb2ZRVWNxRjBfazhyT2txQWU1LWJUSmIyd21oaF9pVE55T2d0N2ZKWW5xWnVacjM4WHZwdG9nMEE1cHFxcnhLSVVnNkZ0YVhhUzlGUUU?oc=5",
+      "sources": 2,
+      "county": null
+    },
+    {
+      "id": 2167,
+      "country": "United States",
+      "date": "2026-12-14",
+      "school": "Haywood County Courthouse",
+      "city": null,
+      "state": "North Carolina",
+      "sector": "Government",
+      "type": "Bomb Threat",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Haywood County Courthouse bomb threat 2026-12-14",
+      "notes": "Bomb threat reportedly made at Haywood County Courthouse",
+      "lat": 35.5456,
+      "lng": -82.9908,
+      "src": "828 News Now",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNODBZdHVmYkwzTU5ZZk05aUJIZDdxRTU2OXg4Z2xfVm81UmY1dXp6b0xTeXdzYXlFaXpqd2E4TERlZUJPZkZBN201eXRMZS1JUzhmSWZFTmxpLWc5T0ltZDIwVTZINUFSaHBZcHpESndJWGRfVjQ1M1AwbEYtMDNWUWlMdThnMHVISk9qYmRpYmEtQ2E5SWtDTVFLeGdRSWpQ?oc=5",
+      "sources": 1,
+      "county": "Haywood County"
+    },
+    {
+      "id": 2166,
+      "country": "United States",
+      "date": "2026-12-14",
+      "school": "Schools in Dixon",
+      "city": "Dixon",
+      "state": "Illinois",
+      "sector": "K-12",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Under investigation",
+      "cluster": "Dixon IL bomb threat 2026-12-14",
+      "notes": "Possible bomb threat prompts evacuations at schools in Dixon, Illinois",
+      "lat": 41.8425,
+      "lng": -89.4814,
+      "src": "WQAD",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQUVk0UDdWYWlIanowYktibjd1dFY5bXB5SG5EVHdDeWV1a2dCaW1wZWNJb0tvdGFjZ2lQdUpockdPQk5UM1dyWjdwTUltNGxoU1M5dFdUZjBraURMcHRnQXJPNTE1VHlQbUtGMEd1aXJvQnFnNHlTbEJqWHpkcklKOUY5U0ZCSG5HLVRuOU9vREdFUVU4TS1od2s5OUZfcjJSOWNEck9wSmVhR1p1Qnc4WUw0M1gxa0ZSb0lPOU80SzdFRXBhbDdNR1FuQXB0U1VjNUdEeE8zUTlITzZBbjl0SkE0ZzEtbHZ6R3RvWDEwa1NSdFR5?oc=5",
+      "sources": 4,
+      "county": "Lee County"
+    },
+    {
+      "id": 2165,
+      "country": "United States",
+      "date": "2026-12-14",
+      "school": "Vero Beach High School",
+      "city": "Vero Beach",
+      "state": "Florida",
+      "sector": "K-12",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Arrest made",
+      "cluster": "Vero Beach High School bomb threat 2026-12-14",
+      "notes": "Vero Beach High School campus cleared after bomb threat; former student in custody",
+      "lat": 27.6387,
+      "lng": -80.3975,
+      "src": "WPEC",
+      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPelVGbzlQNlp5U3R0bkpKUEVEUjYtbVZpSnFRWXpZMC1RTnZBcXlIVHZMU1JsODJnSUJvRlhkdHB5SDdVanRyVFJ6R0lIVEsxVlRncGcwWEFfQXllUTFLMUtqeHgzWEI0aFJnaE5KN3gwQzRqbldvWHV2WE52ZEY2V2tqMnZSOVdNZ0RKUDFYYllsZi00YzFONjNPVUQ3RDRPNWdOYXZZRmphRHJuLVY4dFBYNF9Nc2ZVY001SVpON2hLZ3g4cnYtME91Vkh1dlAzajBWNmc2VWZWOHhZckNWdE5FQkV4RjFmdUsySXdQOGRGc0VmM1ZTTlQydHM5UGo3SFhxTTgzYTcybTNFbFFPbHFKRFJQU3lOaEIycl82WlBhY1VlcDljNlloVXB3YXFRSmdvdm1seW5idzE4NlBxcg?oc=5",
+      "sources": 14,
+      "county": "Indian River County"
+    },
+    {
+      "id": 2164,
+      "country": "United States",
+      "date": "2026-12-14",
+      "school": "Mundy's Mill High School",
+      "city": null,
+      "state": null,
+      "sector": "K-12",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Under investigation",
+      "cluster": "Mundy's Mill High School bomb threat 2026-12-14",
+      "notes": "Bomb threat at Mundy's Mill High ends with all clear",
+      "lat": null,
+      "lng": null,
+      "src": "11Alive.com",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPa1RNQ3phTlJ5Q2JHREl2V0duUnhvcTlDOUdqNWwtcTlBYXFaZ1N3RjV2QmtvMU4wbzJUaFloTFFCYjFmTmNkWWdNMk5nVEVnV2F0YXF5eG9aZlhYRzdtaExQT2hqOXRNNERfNXEwODcwZTRZcG9nZlQ0XzA2czJVZE9xU0NiZTR3NDg0SVlVSzM0MnNhX1BKY2xFd2hTMjVjU0ZEdzZSQXJSZTYzSmdmV1YzZ2pSUHBnWW0xRERVSGp4RG1kV0lvSUxTXzFnc3VoWHc?oc=5",
+      "sources": 1,
+      "county": null
+    },
+    {
+      "id": 2163,
+      "country": "United States",
+      "date": "2026-12-14",
+      "school": "Haywood County Justice Center",
+      "city": null,
+      "state": "North Carolina",
+      "sector": "Government",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Under investigation",
+      "cluster": "Haywood County Justice Center bomb threat 2026-12-14",
+      "notes": "bomb threat prompts evacuation at Haywood County Justice Center",
+      "lat": 35.5456,
+      "lng": -82.9908,
+      "src": "WLOS",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOd09ua0VxOWltdi1Yc2NBc0pKc19CdXRSYnhQVWpXeEl0a19vbm4tOTBYa3ZuUUV0TnJ5UW1xa2F4V29hYXJXN3hfUUV3dlpjSThXc0FQa3plV1g1MnNpMHl2bTZVZGQxc3RWM1owN2ZmV2lNai1VQlZ2dzFlRi1RZ2k5TkI3OXVPM0RyOHYxdmNNQlBBVWkyeC1aSTBDaFVGN1oydVk1YXQ2MzczSnpLTlhsSQ?oc=5",
+      "sources": 4,
+      "county": "Haywood County"
+    },
     {
       "id": 2159,
       "country": "United States",
@@ -192,7 +332,7 @@
     {
       "id": 2152,
       "country": "United States",
-      "date": "2026-12-13",
+      "date": "2026-12-12",
       "school": "Indiana University Bloomington",
       "city": "Evansville",
       "state": "Indiana",
@@ -206,7 +346,7 @@
       "lng": -87.5716,
       "src": "14 News",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPREJFUlVlUmdKS3hOeWtyRXJ5a0dNZGFBemQ5OU4wOHk3ODZXSkJJcWgxazJOdGt2QU1OVDU0VktZajdUN2V5OEgwTWI1Zi1PdnU4SzM0TXRIZlRPOG1fSkJMU01ZZ3RCcUFINHdsMENvaXBLdW5vSndhbHBmc1NBT0VfMXQtWTEwS0x2SlFwbk9RdW0yTTB6MA?oc=5",
-      "sources": 6,
+      "sources": 7,
       "county": "Vanderburgh County"
     },
     {
@@ -27587,6 +27727,26 @@
       "county": null
     },
     {
+      "id": 2170,
+      "country": "United States",
+      "date": "2024-12-14",
+      "school": "Vero Beach High School",
+      "city": "Vero Beach",
+      "state": "Florida",
+      "sector": "K-12",
+      "type": "Bomb Threat",
+      "response": "Lockdown",
+      "outcome": "Under investigation",
+      "cluster": "Vero Beach High School bomb threat 2024-12-14",
+      "notes": "Vero Beach High School on lockdown following bomb threat, sheriff's office says",
+      "lat": 27.6387,
+      "lng": -80.3975,
+      "src": "Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWlkwMlhBRkJfWjZ6a3RuX09wcnRvcWp2RTVQcjZUblJlWV9nZGs1YjMyTV9sd1pNTmsxQXF6TTh4M1NmUnM5QV9iYm9BOTJOcEE5NE9zN1hDUjg1dTR4SDZ3aTc3REFyUmdoRjdCZnZWRGZBYnlwbkxnQ3kxaWFENmI3bV9hUEE?oc=5",
+      "sources": 1,
+      "county": "Indian River County"
+    },
+    {
       "id": 2162,
       "country": "United States",
       "date": "2024-12-14",
@@ -27967,8 +28127,8 @@
           "2026-12-09": 12,
           "2026-12-10": 6,
           "2026-12-11": 5,
-          "2026-12-12": 2,
-          "2026-12-13": 6
+          "2026-12-12": 3,
+          "2026-12-13": 5
         },
         "per_day_schools": {
           "2026-11-30": 0,
@@ -27983,8 +28143,8 @@
           "2026-12-09": 8,
           "2026-12-10": 4,
           "2026-12-11": 4,
-          "2026-12-12": 0,
-          "2026-12-13": 2
+          "2026-12-12": 1,
+          "2026-12-13": 1
         }
       },
       "suspicious_mail": {
@@ -27994,14 +28154,14 @@
     }
   },
   "last_run": {
-    "ingested": 143,
-    "skipped_seen": 49,
+    "ingested": 135,
+    "skipped_seen": 52,
     "recognized": 29,
     "new": 8,
-    "updated": 2,
-    "rejected": 62,
+    "updated": 1,
+    "rejected": 47,
     "errors": 0,
-    "attempted": 94,
+    "attempted": 83,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -28017,7 +28177,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 59
+        "items": 51
       },
       {
         "edition": "GB:en",
@@ -28031,7 +28191,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 60
+        "items": 52
       },
       {
         "edition": "CA:en",
@@ -28045,10 +28205,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 60
+        "items": 52
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-14T05:06:51.564133Z"
+    "ran_at": "2026-12-14T22:37:36.128095Z"
   }
 }
