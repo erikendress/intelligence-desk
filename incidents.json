@@ -1,7 +1,107 @@
 {
-  "generated": "2026-12-14T22:37:36.153331Z",
-  "count": 1369,
+  "generated": "2026-12-15T16:49:10.911995Z",
+  "count": 1374,
   "incidents": [
+    {
+      "id": 2175,
+      "country": "United States",
+      "date": "2026-12-15",
+      "school": "Long Creek High",
+      "city": null,
+      "state": "Texas",
+      "sector": "K-12",
+      "type": "Credible Threat",
+      "response": "Lockdown",
+      "outcome": "Under investigation",
+      "cluster": "Long Creek High lockdown 2026-12-15",
+      "notes": "Long Creek High lockdown ends after reported threat; no arrests",
+      "lat": 29.798,
+      "lng": -98.2691,
+      "src": "comal.news",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9EZTROUTdjUE95Z256blRNbko0aVYtZ1hOQnBORk1naU4xckltcXhaaHB4M2VZRVdrczBVM0pKSVNZVThTX1FFT0RUV255VXg1YmNPTUhmMVJnTVpwei1VTVJQRmcwQjk3Q25ZcG9sTXdfN3Fxel94RFNoTHlYUQ?oc=5",
+      "sources": 1,
+      "county": "Comal County"
+    },
+    {
+      "id": 2174,
+      "country": "United Kingdom",
+      "date": "2026-12-15",
+      "school": "Chatham Railway Station",
+      "city": "Chatham",
+      "state": "England",
+      "sector": "Transit",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Under investigation",
+      "cluster": "Chatham bomb threat 2026-12-15",
+      "notes": "Eastbound train into Chatham targeted by bomb threat, nothing suspicious located",
+      "lat": 51.3819,
+      "lng": 0.5266,
+      "src": "Sydenham Current",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUXFUZzJUSGVmdzRtd0ZkeGhUWnJtQnl6U3NaaWdHMHFtMGI3Z0hCTGZoUE1lVFd3dEZ3LUFzYnlxU3lSaW1vNFlRVkp0WUlSaDNmVTBqVm5rZnlpTmRLbWF0RVJ6Wk41ODdvTDVZc2htWDQ2d2Y4WjJ5Sy1YZHZFUnZSVXRDYk4tN0twX2F6MzBsdGRBZDBpM0JERjQ2dHhwajhNU19vblVVcWFydGpJUllNdGlJUTdmWXc?oc=5",
+      "sources": 1,
+      "county": "Medway"
+    },
+    {
+      "id": 2172,
+      "country": "United States",
+      "date": "2026-12-15",
+      "school": "Grand Lake School",
+      "city": "Grand Lake",
+      "state": "Colorado",
+      "sector": "K-12",
+      "type": "Bomb Threat",
+      "response": "Lockdown",
+      "outcome": "Under investigation",
+      "cluster": "Grand Lake bomb threat 2026-12-15",
+      "notes": "possible bomb threat put two schools on lockdown",
+      "lat": null,
+      "lng": null,
+      "src": "12newsnow.com",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPUjNvQklGWlNaeXpsMl9aLVRCdXhEN20wald0WTlvYVVtLURCZnBfWDgwQ0lscWkyaXVob3RPZGxZbC1XZ3RUYTFvMUFnaHhZdmQyWlNQMkZYNEZNYlZzMlZCTEpiS0Z1Mm9BYlJNRlVPazRtM0lISjFIbkNtTjVVU3AwUEpXcWVENmlSNThlM3FZV1JFZEJYUjdPV2xiRG9xUzcxclZsbjR2OVpQbG9Zd1RqZDh2QklYVGJOb0pGdWRXcGc3bnZsYy13VDJIVGRZbE9OdklUOUttVkZVTndYeUM5UUV1TmhZMV84VTlxQzZhQjZHQmtEMTI3UmM2VEszZmhRcmc2ekRva0JpNVpEU0VoQ1dBbGFr?oc=5",
+      "sources": 1,
+      "county": null
+    },
+    {
+      "id": 2171,
+      "country": "United States",
+      "date": "2026-12-15",
+      "school": "Mosque in DC",
+      "city": "Washington",
+      "state": "District of Columbia",
+      "sector": "Worship",
+      "type": "Bomb Threat",
+      "response": null,
+      "outcome": "Resolved \u2013 no cause found",
+      "cluster": "DC mosque bomb threat 2026-12-15",
+      "notes": "Police give all clear after a bomb threat against a mosque in DC",
+      "lat": 38.8951,
+      "lng": -77.0364,
+      "src": "WUSA9",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQ2hOdkVxODM3OU1jMlVqc3czcW1fUkxsam9TTnB1Q0ZwSEs3eG1FSnBDSktLSlJNYmVPWUZyZEJ4YV9ObDFSSFhzeGdiNFl1Y3ItOHlpRmNZdFZzM2hpRDA3Z0tNTWIxaTZXQUx2Tm1LX0Iwd1BVTC1JWFluVDFrVzJIM0dNU25xa3BJczNNSkhja1FnUzZRR0FaVTg1Nk1nRnFJTXdJTTlPLTJ0TFRTZFpTalZ3R1QyV2dYM3E3TUFiUDNJenVjTjZKTEJJekl1Um1abWpSZkhWdms?oc=5",
+      "sources": 1,
+      "county": null
+    },
+    {
+      "id": 2173,
+      "country": "United States",
+      "date": "2026-12-14",
+      "school": "Seattle-Tacoma International Airport",
+      "city": "Seattle",
+      "state": "Washington",
+      "sector": "Transit",
+      "type": "Suspicious Package / Mail",
+      "response": "Lockout/Secure",
+      "outcome": "Resolved \u2013 no cause found",
+      "cluster": "Sea-Tac suspicious item 2026-12-15",
+      "notes": "Sea-Tac reopens departures roadway after 'suspicious item' cleared",
+      "lat": 47.6038,
+      "lng": -122.3301,
+      "src": "WKRC",
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNTnYxUUhESU9XcmhpWXU4ZUVla1BuQXVYWVdqZGJlNEF3LWhPN2JPcGRCY2Z0TUhhT2pINmlGVlNITFFuVUJMcGY4am5Yb015eHl6bzFIWDh2cTR0ZzVSdVpKbGFrTy14UmZvTVozbWVhNG5xemhSeUpCSFhtOHYteFRGQzJxbTBGc0M4Q01fX2FMcGtfLW9PLW1TVTVPYjdEbzhEN19COEg4cVVHZmozSzVUZDFybTFkZ29VSF8xNXZGQlU3U3cxaEdpNlhLSzU0Z185czU4MmdfNm5UeEhfV2NhSU9qZFpKUklIUlBRYjdBV1FsXzlqS3E4UEVJVkNBTU91MkVQTkNfSm5IWFZsT2dKOXNrVDZfcnlOek5XNFA5UQ?oc=5",
+      "sources": 2,
+      "county": "King County"
+    },
     {
       "id": 2169,
       "country": "United States",
@@ -31,7 +131,7 @@
       "state": "New York",
       "sector": "Worship",
       "type": "Bomb Threat",
-      "response": null,
+      "response": "Evacuation",
       "outcome": "Confirmed hoax",
       "cluster": "Westbury Islamic Center bomb threat 2026-12-14",
       "notes": "Bomb Threat Reported At Westbury Islamic Center: PD",
@@ -39,7 +139,7 @@
       "lng": -73.5876,
       "src": "Patch",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZnZ1TDlGSUdBVEtvcmItQ2k3QWx1ZmFoVnpyejJGLU5YUlNRVGRqZkR4aXZuYkdYUHM2R2htUEpmZnYxRHJkeDdrX2lpWTNVZEFCSS1yUmJ4S3NjanFmbUt2ejF2b0U0RGdBbFZaLWRNSDR5dm1RVXQ1MzJYN0dvRlNXaXl2cXp3QlJ4RXJ30gGjAUFVX3lxTFAzMVUwNWJkMHdwWU9hMXpHc0lzRWt1WkUxNUdiVWJERGI3aU1WWm1GN1JTMlRwYzBPVi1GQkFreTNrc0dGWmNfYkExRjJlYjFhQ2hGZU9Kb2ZRVWNxRjBfazhyT2txQWU1LWJUSmIyd21oaF9pVE55T2d0N2ZKWW5xWnVacjM4WHZwdG9nMEE1cHFxcnhLSVVnNkZ0YVhhUzlGUUU?oc=5",
-      "sources": 2,
+      "sources": 3,
       "county": null
     },
     {
@@ -72,14 +172,14 @@
       "sector": "K-12",
       "type": "Bomb Threat",
       "response": "Evacuation",
-      "outcome": "Under investigation",
+      "outcome": "Resolved \u2013 no cause found",
       "cluster": "Dixon IL bomb threat 2026-12-14",
       "notes": "Possible bomb threat prompts evacuations at schools in Dixon, Illinois",
       "lat": 41.8425,
       "lng": -89.4814,
       "src": "WQAD",
       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQUVk0UDdWYWlIanowYktibjd1dFY5bXB5SG5EVHdDeWV1a2dCaW1wZWNJb0tvdGFjZ2lQdUpockdPQk5UM1dyWjdwTUltNGxoU1M5dFdUZjBraURMcHRnQXJPNTE1VHlQbUtGMEd1aXJvQnFnNHlTbEJqWHpkcklKOUY5U0ZCSG5HLVRuOU9vREdFUVU4TS1od2s5OUZfcjJSOWNEck9wSmVhR1p1Qnc4WUw0M1gxa0ZSb0lPOU80SzdFRXBhbDdNR1FuQXB0U1VjNUdEeE8zUTlITzZBbjl0SkE0ZzEtbHZ6R3RvWDEwa1NSdFR5?oc=5",
-      "sources": 4,
+      "sources": 9,
       "county": "Lee County"
     },
     {
@@ -99,7 +199,7 @@
       "lng": -80.3975,
       "src": "WPEC",
       "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPelVGbzlQNlp5U3R0bkpKUEVEUjYtbVZpSnFRWXpZMC1RTnZBcXlIVHZMU1JsODJnSUJvRlhkdHB5SDdVanRyVFJ6R0lIVEsxVlRncGcwWEFfQXllUTFLMUtqeHgzWEI0aFJnaE5KN3gwQzRqbldvWHV2WE52ZEY2V2tqMnZSOVdNZ0RKUDFYYllsZi00YzFONjNPVUQ3RDRPNWdOYXZZRmphRHJuLVY4dFBYNF9Nc2ZVY001SVpON2hLZ3g4cnYtME91Vkh1dlAzajBWNmc2VWZWOHhZckNWdE5FQkV4RjFmdUsySXdQOGRGc0VmM1ZTTlQydHM5UGo3SFhxTTgzYTcybTNFbFFPbHFKRFJQU3lOaEIycl82WlBhY1VlcDljNlloVXB3YXFRSmdvdm1seW5idzE4NlBxcg?oc=5",
-      "sources": 14,
+      "sources": 17,
       "county": "Indian River County"
     },
     {
@@ -27929,7 +28029,7 @@
   ],
   "signals": {
     "version": "1",
-    "computed": "2026-12-14",
+    "computed": "2026-12-15",
     "definitions": {
       "repeat": "another hoax threat in the same county within the prior 7 days (~2x base rate; usually a local serial offender)",
       "wave": "same-day hoax threats in 3+ counties of one state (remote-caller sweep)",
@@ -27999,16 +28099,6 @@
         ]
       },
       {
-        "county": "Ada County",
-        "region": "Idaho",
-        "country": "United States",
-        "events": 2,
-        "dates": [
-          "2026-11-30",
-          "2026-12-03"
-        ]
-      },
-      {
         "county": "Jackson County",
         "region": "Michigan",
         "country": "United States",
@@ -28019,16 +28109,6 @@
         ]
       },
       {
-        "county": "Montgomery County",
-        "region": "Maryland",
-        "country": "United States",
-        "events": 2,
-        "dates": [
-          "2026-11-30",
-          "2026-12-05"
-        ]
-      },
-      {
         "county": "New York",
         "region": "New York",
         "country": "United States",
@@ -28036,16 +28116,6 @@
         "dates": [
           "2026-12-04",
           "2026-12-06"
-        ]
-      },
-      {
-        "county": "Allegheny County",
-        "region": "Pennsylvania",
-        "country": "United States",
-        "events": 2,
-        "dates": [
-          "2026-11-30",
-          "2026-12-07"
         ]
       },
       {
@@ -28077,6 +28147,16 @@
           "2026-12-08",
           "2026-12-10"
         ]
+      },
+      {
+        "county": "South Central Connecticut Planning Region",
+        "region": "Connecticut",
+        "country": "United States",
+        "events": 2,
+        "dates": [
+          "2026-12-06",
+          "2026-12-14"
+        ]
       }
     ],
     "stacked_recent": [
@@ -28090,32 +28170,30 @@
     ],
     "headline": {
       "country": "United States",
-      "from": "2026-11-30",
-      "to": "2026-12-13",
+      "from": "2026-12-01",
+      "to": "2026-12-14",
       "days": 14,
       "hoax": {
-        "total": 92,
-        "bomb": 63,
-        "swatting": 29,
-        "schools": 60,
+        "total": 95,
+        "bomb": 65,
+        "swatting": 30,
+        "schools": 64,
         "by_sector": {
-          "K-12": 56,
-          "Government": 7,
+          "K-12": 59,
           "Retail": 7,
+          "Government": 7,
           "Venue": 5,
-          "Healthcare": 4,
+          "Higher Ed": 5,
           "Other": 4,
-          "Higher Ed": 4,
-          "Transit": 2,
-          "Worship": 2,
-          "Workplace": 1
+          "Healthcare": 3,
+          "Worship": 3,
+          "Transit": 2
         },
         "states": 31,
-        "confirmed_hoax": 23,
-        "arrests": 1,
+        "confirmed_hoax": 24,
+        "arrests": 2,
         "under_investigation": 63,
         "per_day": {
-          "2026-11-30": 3,
           "2026-12-01": 11,
           "2026-12-02": 6,
           "2026-12-03": 10,
@@ -28128,10 +28206,10 @@
           "2026-12-10": 6,
           "2026-12-11": 5,
           "2026-12-12": 3,
-          "2026-12-13": 5
+          "2026-12-13": 5,
+          "2026-12-14": 6
         },
         "per_day_schools": {
-          "2026-11-30": 0,
           "2026-12-01": 10,
           "2026-12-02": 5,
           "2026-12-03": 8,
@@ -28144,7 +28222,8 @@
           "2026-12-10": 4,
           "2026-12-11": 4,
           "2026-12-12": 1,
-          "2026-12-13": 1
+          "2026-12-13": 1,
+          "2026-12-14": 4
         }
       },
       "suspicious_mail": {
@@ -28154,14 +28233,14 @@
     }
   },
   "last_run": {
-    "ingested": 135,
-    "skipped_seen": 52,
-    "recognized": 29,
-    "new": 8,
+    "ingested": 126,
+    "skipped_seen": 79,
+    "recognized": 16,
+    "new": 5,
     "updated": 1,
-    "rejected": 47,
+    "rejected": 30,
     "errors": 0,
-    "attempted": 83,
+    "attempted": 47,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -28177,7 +28256,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 51
+        "items": 41
       },
       {
         "edition": "GB:en",
@@ -28191,7 +28270,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 52
+        "items": 41
       },
       {
         "edition": "CA:en",
@@ -28205,10 +28284,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 52
+        "items": 41
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-14T22:37:36.128095Z"
+    "ran_at": "2026-12-15T16:49:10.883757Z"
   }
 }
