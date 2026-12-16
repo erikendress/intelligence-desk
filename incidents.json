@@ -1,7 +1,234 @@
 {
-  "generated": "2026-12-15T16:49:10.911995Z",
-  "count": 1374,
+  "generated": "2026-12-16T08:05:05.297828Z",
+  "count": 1386,
   "incidents": [
+    {
+      "id": 2180,
+      "country": "United States",
+      "date": "2026-12-16",
+      "school": "Downtown Anacortes",
+      "city": "Anacortes",
+      "state": "Washington",
+      "sector": "Other",
+      "type": "Swatting / Active-Shooter Hoax",
+      "response": null,
+      "outcome": "Confirmed hoax",
+      "cluster": "Anacortes downtown swatting 2026-12-16",
+      "notes": "Police: False report of shooting in downtown Anacortes was likely swatting",
+      "lat": 48.5168,
+      "lng": -122.6126,
+      "src": "goSkagit",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOSTBhRjRENTl1V09QZkE4S1YyMkhMM0M1VUF4TzhXMV9tTndYV1JVUUNBbWFnN0tsNlBNVF91eS1fQlpVWEgwQmNVY3Q2TlctVGw4S0h2dkM0eDIySmlPSktfWFpxeVpVQlVIYjRjNVFBZVFzN0JCa210X2F2MXpEVGR5c3ZfdkVsbDI1MVdNS01CSEV3OVZobmdXNGZPQVNhdDU3NzRaaGFFYThCcUdmbnZHbkFxUm1hazh1Mm9IOTlvRnlhQ2RoNHYzZkFMbHdZSlU5c1k5aGNFMk1WajlqTDdpS09yWl9VQ3B4ZTROaw?oc=5",
+      "sources": 1,
+      "county": "Skagit County"
+    },
+    {
+      "id": 2179,
+      "country": "United States",
+      "date": "2026-12-16",
+      "school": "Dakota Elementary School",
+      "city": null,
+      "state": null,
+      "sector": "K-12",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Under investigation",
+      "cluster": "Dakota Elementary School at MAFB bomb threat 2026-12-16",
+      "notes": "Dakota Elementary School at MAFB evacuated due to bomb threat",
+      "lat": null,
+      "lng": null,
+      "src": "KX News",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNU0VOcE5TZld6VDlyeWdCUEE4a3ZoTkhTU0x1WEVDd3hnSkRWWWlsZDFsNUpQMG5zQ2Z2eGdMZGNzRWVOTE1QZC1DQ3Z4ek1nYjZfQXZKaWs4TmJhS1JaUE8zMGhMUk5MQ3RMOE55TUM4ZkFsSmZrd2dEMTJCdjI4aV9BX0dxRXBFRXBFNFJHRUZEWGxfQmZxSjNERnJDMWJjWWtR0gGoAUFVX3lxTE1pWXZDOE5CZ0VkdVhDNFRqUjIyYjRuSmtVbzFqcUxBLWs2MUNlU3VzbGxtNXJHX1dUb0Z1dlE3Nm92eWVmcFZMMnlNUHFxMV9RT2t4OG1iRm1mN2ZVVnFIR3JjMXFHUEJQN1lSUUYwSnVXbkFYdGVWaGZpRnJMQTBHeU1jUUZKVmRsczVhc2dJX29ZX3lDRVNSUFFZSnBGZWRzQnE5eGJ2SA?oc=5",
+      "sources": 1,
+      "county": null
+    },
+    {
+      "id": 2176,
+      "country": "United States",
+      "date": "2026-12-16",
+      "school": "University of Redlands",
+      "city": "Redlands",
+      "state": "California",
+      "sector": "Higher Ed",
+      "type": "Credible Threat",
+      "response": "Shelter-in-place",
+      "outcome": "Resolved \u2013 no cause found",
+      "cluster": "Gas leak near University of Redlands",
+      "notes": "Gas leak shelter-in-place order near University of Redlands lifted",
+      "lat": 34.055,
+      "lng": -117.1827,
+      "src": "Community Forward Redlands",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0I3RXZ4bm9SXy1rV191TGxXR0VxRlAydTJ0cks3TkFRU1BIc3ExNS1XSXo0WEd1V0RGVlAwN2doMWJYNXkyLS11MXpEcmphRmZEbUpZSk9vUzhnejY5dWNlcDMyTWRZZGJoZzhiZHNxOVZGSTFrTVpnbmJISjk3RnN1QzlfZ0lnQnpPTWdYdDdaek5oRkRORGZIYU5KRlB4Ynp0bUp3?oc=5",
+      "sources": 1,
+      "county": "San Bernardino County"
+    },
+    {
+      "id": 2187,
+      "country": "United States",
+      "date": "2026-12-15",
+      "school": "Harmony School",
+      "city": "Milton",
+      "state": "Massachusetts",
+      "sector": "K-12",
+      "type": "Bomb Threat",
+      "response": "Lockout/Secure",
+      "outcome": "Under investigation",
+      "cluster": "Milton School District bomb threat December 2026",
+      "notes": "Milton School District places 'SECURE' on all buildings following Harmony school bomb threat",
+      "lat": null,
+      "lng": null,
+      "src": "GazetteXtra",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOUU10bFRVOFhBQnNIcXZqS3RFSXp1cVk0YWZZbWc4ZnV2TnEwcDh3WllqM0xRVVd1RktfaFJsYjVpaU9ITG0tZHF5cWEtc1I1U2ljZG1xa0ZUZ2tBRGhEeGNkd2IzaWN3WU56aGdmcFdCN1NpZWVjcklGa0ZaTlhfTWExUTBQd0tVR3JpN0Y4dDRyV3FIYWZCbmRmRGtKNkVSb05RYkZHS0VNQjhhQUFvQ1FFU2FSV1oySWVQcF9oZHcwM2p0UThocFJjNzkwZGVaYTFweEc3MnQxcnZhUWtLcFFzaHhRZEU1WTFzZzZRVmZoLXRRNTNZbjlhblZXcGV4MUE?oc=5",
+      "sources": 1,
+      "county": null
+    },
+    {
+      "id": 2186,
+      "country": "Canada",
+      "date": "2026-12-15",
+      "school": "New Westminster Secondary",
+      "city": "New Westminster",
+      "state": "British Columbia",
+      "sector": "K-12",
+      "type": "Credible Threat",
+      "response": "Lockdown",
+      "outcome": "Under investigation",
+      "cluster": "New Westminster Secondary assault 2026-12-15",
+      "notes": "Assault at New Westminster Secondary prompts school lockdown",
+      "lat": 49.2068,
+      "lng": -122.9109,
+      "src": "Freshet News",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbzRrNklQMkNoWDNZV1dnemZGTkdRU29kMjRBUHZla1pNYy1FUm80V0JLaHVRaUFfdnFLZFpvSkZ0WkhQTTJOcnRUY09ydE40cW9ON1Z5YTJTejRvYzd0U2VVVjBuald4V2NzaFRkODlVaWMyWHUwQkNPR21LTGFMODZsZVZaeFB4Mkl0UkVzNUwzUQ?oc=5",
+      "sources": 1,
+      "county": "Metro Vancouver Regional District"
+    },
+    {
+      "id": 2185,
+      "country": "United States",
+      "date": "2026-12-15",
+      "school": "New York Penn Station",
+      "city": "New York",
+      "state": "New York",
+      "sector": "Transit",
+      "type": "Suspicious Package / Mail",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Unattended suitcase on train, New York NY, 2026-12-15",
+      "notes": "Unattended suitcase reported on train in New York",
+      "lat": 40.7127,
+      "lng": -74.006,
+      "src": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWWhwdW9WTUNpMFFMekUwUktYZ2FsS3daMGNlZm5iM3hUVVlLMm5rNUR4SkJKNlhjbDM3MXJ5aHpFSkJvUXEwMlhzNnpxM3VIVmluMmdIdXFrbUhSaHlyUjRwWTNsSUluQTVDWldmcXlnUjlTYll0MXEzdmhsZGJSUHhlb1FjeXBkUjVLQmVyWUNST0hVVjFENEJuVEFZTjVSWkpEZTBwTkkyM1B1SG9VandtamJGOTVFWGpmVVpMbWRBbE1id01R?oc=5",
+      "sources": 1,
+      "county": "New York"
+    },
+    {
+      "id": 2184,
+      "country": "United Kingdom",
+      "date": "2026-12-15",
+      "school": "Royal Mail Postal Centre Belfast",
+      "city": "Belfast",
+      "state": "Northern Ireland",
+      "sector": "Workplace",
+      "type": "Suspicious Package / Mail",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Belfast postal centre suspicious package 2026-12-15",
+      "notes": "Suspicious package at postal centre raises fears of Christmas mail delays and workers' safety",
+      "lat": 54.5964,
+      "lng": -5.9302,
+      "src": "Belfast Telegraph",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxON2RobF9vd1RNMWo0N01yZm1FQ3NWbm1HMldYZFlzZFFoYXFHdldPMWhZZENBUHNJYkw4MVNyWm5UVVdpYTJxUm81cDA4QldSQnQ5c1ZCWWZEcDBHQV90QmNueEIwOWhibjdRRHNaTnh1U3IxcHZlQjF0Y29iUGdoTFAzazdVQnpCRDlmM0NjbDZtdFJ1WlFTUWt2djBEeHM2ZjktZzlqR0FlWWRsdjVlZUtnd1NiaHRGSWhsaHdCclZkTmMtT3E3RzZpdml5aWZzY1lha2xnNktVLVZJZWJLeDBod3VxeFJsbTlQd2NPTkE2dDFNeGE5YXRB?oc=5",
+      "sources": 1,
+      "county": "County Antrim"
+    },
+    {
+      "id": 2183,
+      "country": "United States",
+      "date": "2026-12-15",
+      "school": "Colorado Christian University",
+      "city": "Lakewood",
+      "state": "Colorado",
+      "sector": "Higher Ed",
+      "type": "Suspicious Package / Mail",
+      "response": "Shelter-in-place",
+      "outcome": "Resolved \u2013 no cause found",
+      "cluster": "CCU_suspicious_package_2026-12-15",
+      "notes": "Shelter in place lifted at Colorado Christian University after no threat found from suspicious package",
+      "lat": 39.7086,
+      "lng": -105.0847,
+      "src": "Denver7",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORHFjSmo5Y19PaDFtS05DN25zQ0lydWpNamZKSXVHMU9SZTM0UzlrRlpBUGVaYjZuYzdDYkI1MWFZbUNneWxrMFc1R0xrbmdqWmotNVlkN0QtWTlydVZEUTFzSTAxVDZscUpLa2JtekhMZUlCTFRzejd3LVI4N2dodjdtMU1LaHlXUWJ4UExNd0lteEI5OU5qdjZScU9TOTlQdlJGQU93dWNmeE9VRGJKblYwbzUxTjBxZ2plSkoxU3I1MHpvVEJESg?oc=5",
+      "sources": 1,
+      "county": "Jefferson County"
+    },
+    {
+      "id": 2181,
+      "country": "United States",
+      "date": "2026-12-15",
+      "school": "Cranston High School West",
+      "city": "Cranston",
+      "state": "Rhode Island",
+      "sector": "K-12",
+      "type": "Bomb Threat",
+      "response": null,
+      "outcome": "Confirmed hoax",
+      "cluster": "Cranston High School West bomb threat 2026-12-15",
+      "notes": "Police say Cranston High School West is safe after hoax bomb threat",
+      "lat": 41.7796,
+      "lng": -71.4367,
+      "src": "WJAR",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOGozZHF0RGt2dTl1NDVBOV95M2Nxb2ExeG12S0RBMTlQM2htcDBRSHNpZVJJUWFEZm0tMFExREhkZWFtZEhZQnFJMUoxUWhmcHRLOHhpYlp5aU81SUM0NjRud2o0djFCem9YYVl2YVh0UlBfZExDQnhveVFSMUFsbzR4QmtZMlpHZi10b0k1dXRlVi1xdENqZzI0eUJWRmxDYklsb3dyaVVmSkx0Y05HRF9DQTM3MEhGNUl0Rl9kOUtIX2VlakVRSWFnaHg?oc=5",
+      "sources": 1,
+      "county": "Providence County",
+      "signals": {
+        "repeat": {
+          "prior": 1,
+          "first": "2026-12-09",
+          "window_days": 7
+        }
+      }
+    },
+    {
+      "id": 2178,
+      "country": "United States",
+      "date": "2026-12-15",
+      "school": "Historic Washington Mosque",
+      "city": "Washington",
+      "state": "District of Columbia",
+      "sector": "Worship",
+      "type": "Bomb Threat",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Bomb threat Washington DC mosque Dec 2026",
+      "notes": "bomb threat against historic Washington mosque",
+      "lat": 38.8951,
+      "lng": -77.0364,
+      "src": "Anadolu Ajans\u0131",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQUtpSFo3OE1sb09RUGMtN1dJX1NGcHdkWGFMY0dNTU9JbjFXY0hWQkg1b0YxRmk4S1A2V3kydV81RUxHbnBqUV9PbXlDejFlYm1UNWRITmtudUJJSkJKRnRWZkdlSW9qWWR6anpVNWtVUXZOY25oVUIwby1acWRBUHh2enpDQnlXWG9SZTUySUpVM1RjNDVRZ2JsS2VNd0lWaDJJMnVZRHZrVWphQ3lLRVhIVWFMQ1hCT1U5dg?oc=5",
+      "sources": 1,
+      "county": null
+    },
+    {
+      "id": 2177,
+      "country": "United States",
+      "date": "2026-12-15",
+      "school": "Hollis Public Schools",
+      "city": "Hollis",
+      "state": "Oklahoma",
+      "sector": "K-12",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Under investigation",
+      "cluster": "Hollis OK bomb threat 2026-12-15",
+      "notes": "Hollis Public Schools evacuated following bomb threat",
+      "lat": 34.6846,
+      "lng": -99.9194,
+      "src": "KSWO 7News",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNR1dWYVlIR0ZteXh4VWc0N0JPRDBOejVPclhPTlZTZnIwT2czM1ZtRkpVZzQ1MTVuQzlKaFZmSEtOekJrTHhjMGJpUzBlWUtGT3FhX1dON3MtU2RHb2JwQmsxX2ttYVFlT204NV96Y2prc19YUlk5eXFWN2F4d3Z0RVhYajZvRTYtUndKSHA4Y9IBowFBVV95cUxPWjEwcE5vRkJlX18xcktRdU5DcU1xUEFsc1VmczRsZVBKWWxuN3RkdER4UnlhdmhWalR1LU52OWdTZElWNzV1UGhValFzSHFjTlRKem80akpQUlhROS1rWnRmY1dhajdsMm1KV0pNempxblRmLU16bzZXZDNZSFZOOGxETVVwbWtxdDZLNGY3SXVEU285ejBIcUdHZElueThsS01V?oc=5",
+      "sources": 2,
+      "county": "Harmon County"
+    },
     {
       "id": 2175,
       "country": "United States",
@@ -99,7 +326,7 @@
       "lng": -122.3301,
       "src": "WKRC",
       "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNTnYxUUhESU9XcmhpWXU4ZUVla1BuQXVYWVdqZGJlNEF3LWhPN2JPcGRCY2Z0TUhhT2pINmlGVlNITFFuVUJMcGY4am5Yb015eHl6bzFIWDh2cTR0ZzVSdVpKbGFrTy14UmZvTVozbWVhNG5xemhSeUpCSFhtOHYteFRGQzJxbTBGc0M4Q01fX2FMcGtfLW9PLW1TVTVPYjdEbzhEN19COEg4cVVHZmozSzVUZDFybTFkZ29VSF8xNXZGQlU3U3cxaEdpNlhLSzU0Z185czU4MmdfNm5UeEhfV2NhSU9qZFpKUklIUlBRYjdBV1FsXzlqS3E4UEVJVkNBTU91MkVQTkNfSm5IWFZsT2dKOXNrVDZfcnlOek5XNFA5UQ?oc=5",
-      "sources": 2,
+      "sources": 3,
       "county": "King County"
     },
     {
@@ -199,7 +426,7 @@
       "lng": -80.3975,
       "src": "WPEC",
       "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPelVGbzlQNlp5U3R0bkpKUEVEUjYtbVZpSnFRWXpZMC1RTnZBcXlIVHZMU1JsODJnSUJvRlhkdHB5SDdVanRyVFJ6R0lIVEsxVlRncGcwWEFfQXllUTFLMUtqeHgzWEI0aFJnaE5KN3gwQzRqbldvWHV2WE52ZEY2V2tqMnZSOVdNZ0RKUDFYYllsZi00YzFONjNPVUQ3RDRPNWdOYXZZRmphRHJuLVY4dFBYNF9Nc2ZVY001SVpON2hLZ3g4cnYtME91Vkh1dlAzajBWNmc2VWZWOHhZckNWdE5FQkV4RjFmdUsySXdQOGRGc0VmM1ZTTlQydHM5UGo3SFhxTTgzYTcybTNFbFFPbHFKRFJQU3lOaEIycl82WlBhY1VlcDljNlloVXB3YXFRSmdvdm1seW5idzE4NlBxcg?oc=5",
-      "sources": 17,
+      "sources": 18,
       "county": "Indian River County"
     },
     {
@@ -3915,6 +4142,26 @@
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMDFGaXczc3lqVU1QSjZnLWhwNEtYdzl2NllSMTU4NmN4VkRTQVRaWlFKVnpZSi1UdGNLQ3hnODhKYUhtbm9DeDY5bk1WdEFyTnRpSUdNZHM4V0ZNVk9meURlbUszbnZacFlWQnVfbXhYYk9jLVVEckNwTk9PeU85S1FxWFBobm1JbzZr0gGQAUFVX3lxTFBxTzdoLU5xZHFqTHVvX1lhcHB0em80ek1jVzFBdUhOUml0bVh4THp2NUNqempXcGNuOFFfemhSQzQ1M09aVVl6M3lPU01mTEZTc1A5VktXdUxET2s1YWc2X3l6QW9iYXVmOGxRMHBZa1QyaDA0Q0YzOFF4a2t6WndYR0ZsRk5MTlhpVFgxejU3Tw?oc=5",
       "sources": 1,
       "county": "Mariposa County"
+    },
+    {
+      "id": 2182,
+      "country": "United States",
+      "date": "2026-11-30",
+      "school": "Santa Monica",
+      "city": "Santa Monica",
+      "state": "California",
+      "sector": "Other",
+      "type": "Suspicious Package / Mail",
+      "response": null,
+      "outcome": "Arrest made",
+      "cluster": "SMPD suspicious package investigation November 30 2026",
+      "notes": "SMPD Arrests Suspect in November 30th Suspicious Package Investigation",
+      "lat": 34.0195,
+      "lng": -118.4912,
+      "src": "Santa monica.gov",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNzI0STNrejFDd1FJZWtBZ0hLX1k3QjZ5a2JKRjdKSWszS3ZDc19PRXJ3NGR3bDdqRVk3ZHhCaU4zODI3M3pDNzJFNDdWek01dm9oSFJmaHZmcmEwYkx0aG10WHZZNnYwd00taS1qNU9wN2NNempNQXBKdFZBcVJTSWZlZmZfUE1WNW9VX2lTbmNBZlJVTUt6b1lmNVE0dkJLdHRDNWc1WURhRmFaNGhLenl0cEtYdw?oc=5",
+      "sources": 1,
+      "county": "Los Angeles County"
     },
     {
       "id": 1983,
@@ -9502,14 +9749,7 @@
       "src": "Rockland County Times Newspaper",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZW1nZDBWRE1ZdlNpRFp3MjFpWHJKbExPU0Q3LWs4bTlaYXJWUkdud08xaEw4TUd5NzQ4bHVpY2ZvNk5Nbkg5UkVBUV9TcGFaM2hvMFZkOGRndjJaQlhUMXZUa05CV1l0Q29Qcm5jY1BKTTJsc2lLTkhGSUZPbDdIN1liN0hWUWthcXFySk5GcHlSWWVxZUNaSHRySHEwWkxuckE?oc=5",
       "sources": 1,
-      "county": "Rockland County",
-      "signals": {
-        "repeat": {
-          "prior": 1,
-          "first": "2026-10-31",
-          "window_days": 7
-        }
-      }
+      "county": "Rockland County"
     },
     {
       "id": 1719,
@@ -28029,7 +28269,7 @@
   ],
   "signals": {
     "version": "1",
-    "computed": "2026-12-15",
+    "computed": "2026-12-16",
     "definitions": {
       "repeat": "another hoax threat in the same county within the prior 7 days (~2x base rate; usually a local serial offender)",
       "wave": "same-day hoax threats in 3+ counties of one state (remote-caller sweep)",
@@ -28089,26 +28329,6 @@
         ]
       },
       {
-        "county": "Chittenden County",
-        "region": "Vermont",
-        "country": "United States",
-        "events": 2,
-        "dates": [
-          "2026-12-01",
-          "2026-12-02"
-        ]
-      },
-      {
-        "county": "Jackson County",
-        "region": "Michigan",
-        "country": "United States",
-        "events": 2,
-        "dates": [
-          "2026-12-01",
-          "2026-12-03"
-        ]
-      },
-      {
         "county": "New York",
         "region": "New York",
         "country": "United States",
@@ -28157,6 +28377,16 @@
           "2026-12-06",
           "2026-12-14"
         ]
+      },
+      {
+        "county": "Providence County",
+        "region": "Rhode Island",
+        "country": "United States",
+        "events": 2,
+        "dates": [
+          "2026-12-09",
+          "2026-12-15"
+        ]
       }
     ],
     "stacked_recent": [
@@ -28170,31 +28400,30 @@
     ],
     "headline": {
       "country": "United States",
-      "from": "2026-12-01",
-      "to": "2026-12-14",
+      "from": "2026-12-02",
+      "to": "2026-12-15",
       "days": 14,
       "hoax": {
-        "total": 95,
+        "total": 89,
         "bomb": 65,
-        "swatting": 30,
-        "schools": 64,
+        "swatting": 24,
+        "schools": 58,
         "by_sector": {
-          "K-12": 59,
-          "Retail": 7,
+          "K-12": 53,
           "Government": 7,
+          "Retail": 6,
           "Venue": 5,
           "Higher Ed": 5,
           "Other": 4,
+          "Worship": 4,
           "Healthcare": 3,
-          "Worship": 3,
           "Transit": 2
         },
-        "states": 31,
-        "confirmed_hoax": 24,
+        "states": 34,
+        "confirmed_hoax": 21,
         "arrests": 2,
-        "under_investigation": 63,
+        "under_investigation": 59,
         "per_day": {
-          "2026-12-01": 11,
           "2026-12-02": 6,
           "2026-12-03": 10,
           "2026-12-04": 10,
@@ -28207,10 +28436,10 @@
           "2026-12-11": 5,
           "2026-12-12": 3,
           "2026-12-13": 5,
-          "2026-12-14": 6
+          "2026-12-14": 6,
+          "2026-12-15": 5
         },
         "per_day_schools": {
-          "2026-12-01": 10,
           "2026-12-02": 5,
           "2026-12-03": 8,
           "2026-12-04": 6,
@@ -28223,24 +28452,25 @@
           "2026-12-11": 4,
           "2026-12-12": 1,
           "2026-12-13": 1,
-          "2026-12-14": 4
+          "2026-12-14": 4,
+          "2026-12-15": 4
         }
       },
       "suspicious_mail": {
-        "total": 9,
+        "total": 11,
         "government": 3
       }
     }
   },
   "last_run": {
-    "ingested": 126,
-    "skipped_seen": 79,
-    "recognized": 16,
-    "new": 5,
-    "updated": 1,
-    "rejected": 30,
+    "ingested": 127,
+    "skipped_seen": 75,
+    "recognized": 15,
+    "new": 12,
+    "updated": 0,
+    "rejected": 31,
     "errors": 0,
-    "attempted": 47,
+    "attempted": 52,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -28256,7 +28486,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 41
+        "items": 40
       },
       {
         "edition": "GB:en",
@@ -28270,7 +28500,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 41
+        "items": 39
       },
       {
         "edition": "CA:en",
@@ -28284,10 +28514,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 41
+        "items": 40
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-15T16:49:10.883757Z"
+    "ran_at": "2026-12-16T08:05:05.278427Z"
   }
 }
