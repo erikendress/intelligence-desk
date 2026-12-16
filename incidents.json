@@ -1,7 +1,87 @@
 {
-  "generated": "2026-12-16T08:05:05.297828Z",
-  "count": 1386,
+  "generated": "2026-12-16T18:57:52.082855Z",
+  "count": 1390,
   "incidents": [
+    {
+      "id": 2191,
+      "country": "United States",
+      "date": "2026-12-16",
+      "school": "Davie County High School",
+      "city": "Davie County",
+      "state": "North Carolina",
+      "sector": "K-12",
+      "type": "Credible Threat",
+      "response": "Lockdown",
+      "outcome": "Arrest made",
+      "cluster": "Davie County High School text threat 2026-12-16",
+      "notes": "19-year-old charged after text threats force Davie County High School lockdown",
+      "lat": 35.8935,
+      "lng": -80.5616,
+      "src": "WXLV",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVTZhUXcwYnl2dUt2aXk0UmhtalMxVHowNXR5RjlyWG1BZk1id014Z0hwdFhXbGpISVNxNzlyVl9lY0VOOERPNXFibmlaeW9UQWtqLTFOUVhOY09Pdm1INTZjcXBpZFJpYnd5YU1UUTFJNjBqdzF1T09EX2laVU1peDBLbXNacE9pZ3dwYzdHVTl4U2NhWkZheEotTHI5bGFaS0xBYVdkQ0NWV28xaEFGc1UwU3BpVjRCRnFheHNYbnE?oc=5",
+      "sources": 1,
+      "county": "Davie County"
+    },
+    {
+      "id": 2190,
+      "country": "United States",
+      "date": "2026-12-16",
+      "school": "Location 1 in Boynton Beach",
+      "city": "Boynton Beach",
+      "state": "Florida",
+      "sector": "Other",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Confirmed hoax",
+      "cluster": "Boynton Beach bomb threat 2026-12-16",
+      "notes": "Boynton Beach bomb threat prompts evacuations at 3 locations; no explosives found",
+      "lat": 26.5289,
+      "lng": -80.0581,
+      "src": "WPEC",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPcE1MclBDdm9DZmNoWVdBeWRsT2g1WDBkSEFXQl9rajlvM0xIMmZBek5wVThoQzdEVWk3M3YxSTFPMFNxdno4NmxqVnRNdmotSVhEQzdmWENObXhOTk96ZEhvVDh4UnBmZWRoOE44Uy1rSDZIeFc2Ull2YlhHVkJOQUVKTHVkbTFYTktXN041cklPSkdBaGJYdkljWnBfQkM2dXp4QVhmclVIY0E2S3JGa1pWcXFSdUZhYldSMlMxNkt6VUlqRk9UZDZVTm54SHUweVZNLVY1M3FLWTdVYjZ5eVNTV0tQMGlwMmhibFJOSUZKTDVUcTFzc3ljS0FieUlJSDl5UG9BVUdrdFdfNTZtQWhBejkwbG5CWGduMkpCX2hIeWc?oc=5",
+      "sources": 1,
+      "county": "Palm Beach County"
+    },
+    {
+      "id": 2189,
+      "country": "United States",
+      "date": "2026-12-16",
+      "school": "Summit Elementary",
+      "city": "Butler",
+      "state": "Pennsylvania",
+      "sector": "K-12",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Under investigation",
+      "cluster": "Summit Elementary bomb threat 2026-12-16",
+      "notes": "Summit Elementary evacuated due to bomb threat",
+      "lat": 40.8605,
+      "lng": -79.8971,
+      "src": "Butler Eagle",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYnE2a0Y5RDZGRGFyUmZ3ZlNjcnQ5WE9QdGpSUWZNZGk1SzFlbTZ3amUtR2dVRzltX2o0ZnJRXzJVMUFYVk5jcEV5bzJOazhYd1ZLMkZ3MDVicnhHVUlTZ2cwaWpHaGtoTzZsUWRUanhzU195aDlqb3VBMmwyRDRyUUxVazdjTEVMWGcxZg?oc=5",
+      "sources": 3,
+      "county": null
+    },
+    {
+      "id": 2188,
+      "country": "United States",
+      "date": "2026-12-16",
+      "school": "Del City High School",
+      "city": "Del City",
+      "state": "Oklahoma",
+      "sector": "K-12",
+      "type": "Bomb Threat",
+      "response": "Closure",
+      "outcome": "Under investigation",
+      "cluster": "Del City High School bomb threat Dec 2026",
+      "notes": "Del City High School cancels classes after bomb threat linked to possible swatting calls statewide",
+      "lat": 35.442,
+      "lng": -97.4409,
+      "src": "KOCO",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVTlCYjJGTG1pZDM2TFRIa283S2FiMU1oOW9MX2Y4X0pKeVVDR2JHNVlCbjhBcldiTTNVUGpyaUFENXV3VGYteGVhRWo1V2RzaEFTbjBqQVdEWFEtcXJkRkZmT2hYMG5wZnNQVzhoMnBXZGZ3ZVY3X3dKc29heVZ4X3dYU2ljVWdzam9CTTVELXJETG53bUZn?oc=5",
+      "sources": 1,
+      "county": "Oklahoma County"
+    },
     {
       "id": 2180,
       "country": "United States",
@@ -28463,14 +28543,14 @@
     }
   },
   "last_run": {
-    "ingested": 127,
-    "skipped_seen": 75,
-    "recognized": 15,
-    "new": 12,
+    "ingested": 120,
+    "skipped_seen": 76,
+    "recognized": 8,
+    "new": 4,
     "updated": 0,
-    "rejected": 31,
+    "rejected": 36,
     "errors": 0,
-    "attempted": 52,
+    "attempted": 44,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -28486,7 +28566,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 40
+        "items": 36
       },
       {
         "edition": "GB:en",
@@ -28500,7 +28580,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 39
+        "items": 36
       },
       {
         "edition": "CA:en",
@@ -28514,10 +28594,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 40
+        "items": 36
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-16T08:05:05.278427Z"
+    "ran_at": "2026-12-16T18:57:52.055233Z"
   }
 }
