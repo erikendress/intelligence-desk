@@ -1,7 +1,107 @@
 {
-  "generated": "2026-12-16T18:57:52.082855Z",
-  "count": 1390,
+  "generated": "2026-12-17T00:57:51.481926Z",
+  "count": 1395,
   "incidents": [
+    {
+      "id": 2195,
+      "country": "United States",
+      "date": "2026-12-17",
+      "school": "MedStar Washington Hospital Center",
+      "city": "Washington",
+      "state": "District of Columbia",
+      "sector": "Healthcare",
+      "type": "Bomb Threat",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "MedStar Washington Hospital Center bomb threat Dec 2026",
+      "notes": "Bomb threat reported at MedStar Washington Hospital Center in Northeast DC; investigation underway",
+      "lat": 38.8951,
+      "lng": -77.0364,
+      "src": "Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOQXNoOXBQSGRXcjdVZ0xhbHdBd1k0aWRDQmhTSkFLRU1yaVc1MlhUOEt2R01kZG1JNFBYcWE4Q0V6T0ZVbHRBSXJnZkdKSXJLMFdnc3V6TzJVNHhJS25ER3pqZ2lYMWlvSWdhUEdfQXhTLWZCcUFjdzZvaFU1MGpSLVYwS0Y2SjJELTFmT0xRQnFha2UzalUyZjh2WlhuaGx2cGpWZnYtZ0otNWlhNmlhemtYLWc5QWpiNXBHYnV1WDVydEptc0laTzZEaGdRelN3b2ZrbDZ0WUV3MEotTU96U3h2WUI3N0FfeHVuYkhidVFyaWlMRFEtUjFPdzjSAYICQVVfeXFMT19fbTNiT3pkMkt2Z3hGN0F3RjZIOXZUSEpIZzRQVlpoZlVkMV9LUllTdWFHQWhGRHBINDl5M0hBOHVwWG1CNl9RRThuZW4tbktXTmxpR3VaS1JZYTdZRFVxMElLWVd5R053c1FBMm1Vamg2ckhpNnZ2Snp2LTMycVc3OEJGQ3BSbDdVd002dVMtS0hscmhIQkdLbGx3Z3hQZDlIU2s3eFUtb29Wcy1RNVI0NUtqaUFkYllxc3pkaV9RMVJ2Y0U3SFRPcmNaaDlfQlhJZDV2ZzQ2V0hxcDJnU01qemhGbEVtdnU0R25SdlI5bElsNTN4WGRNY2p4YUlsZnVB?oc=5",
+      "sources": 1,
+      "county": null
+    },
+    {
+      "id": 2196,
+      "country": "United States",
+      "date": "2026-12-16",
+      "school": "Seattle-Tacoma International Airport",
+      "city": "Seattle",
+      "state": "Washington",
+      "sector": "Transit",
+      "type": "Suspicious Package / Mail",
+      "response": "Lockout/Secure",
+      "outcome": "Resolved \u2013 no cause found",
+      "cluster": "Sea-Tac suspicious item 2026-12-16",
+      "notes": "Sea-Tac reopens departures roadway after 'suspicious item' cleared",
+      "lat": 47.6038,
+      "lng": -122.3301,
+      "src": "KFOX",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNMkhLdWxiMkEyN3Nlci0zblNaWUoybHZscGE3VWxZOUM2alkwWjlOWDdpZ1FVZ0VYd3Y5a2RFVHo4YXc3cVFYQTRUZE80MFdxVWROQW1HemxDS25rNzhFWnFDcDlXc3BYR2RNZzV6cUVhalFoTEdBWlp0d2Nsd1hETnk4VjZlS3ZBX2JfUm5LYndXdmVPWlRSOEllSkRzcHFuenZQN0Z6MWxQUDh5d25UQ19JbnJaNEdIOFl0Q20tQTRNaEtELXpZX0FEVktIRHhsdElMckItci03UVl6b3Z5UFQ1eFVLa0ZZZV9vVTAxM3JtTnZKQm1HQ0J3cVdSRGgtN2oyWlZ6RkNMOW9GOWJJVU9nREtBUnBuakludnUzVk0?oc=5",
+      "sources": 1,
+      "county": "King County"
+    },
+    {
+      "id": 2194,
+      "country": "United States",
+      "date": "2026-12-16",
+      "school": "Pasadena High School",
+      "city": "Pasadena",
+      "state": "Texas",
+      "sector": "K-12",
+      "type": "Swatting / Active-Shooter Hoax",
+      "response": null,
+      "outcome": "Confirmed hoax",
+      "cluster": "Pasadena High School swatting 2026-12-16",
+      "notes": "Pasadena High School given all-clear after suspected swatting call, district says",
+      "lat": 29.6911,
+      "lng": -95.2092,
+      "src": "KHOU",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcFVVcld6NHFJUkIwc0xUYy1sdHgzMEp5TllhUFF3SVlNWjJZVWU0OTQteS02SDhqamtTUW84emdBNXJvcFA2M2VBSllqa09JejBmX0FFUHZSdGxXSjdMYVJjR1ozZWRNTWdlY04wR2xCMUs3ZzJlSlVfaVA1QkNGYVdVVS1TSmNXd2YwS1BUR0FVODNGUGxhZWVaejBlcE9vU2p0al9uYXhDRjBuTklKWlVQTi1ReDNOaHJLcVFKYmZpaS1RakF3eFJzc05aUEk?oc=5",
+      "sources": 1,
+      "county": "Harris County"
+    },
+    {
+      "id": 2193,
+      "country": "United States",
+      "date": "2026-12-16",
+      "school": "LyondellBasell Channelview",
+      "city": "Channelview",
+      "state": "Texas",
+      "sector": "Workplace",
+      "type": "Credible Threat",
+      "response": "Shelter-in-place",
+      "outcome": "Under investigation",
+      "cluster": "LyondellBasell_Channelview_fire_20261216",
+      "notes": "Fire at LyondellBasell Channelview prompts shelter-in-place",
+      "lat": 29.7761,
+      "lng": -95.1147,
+      "src": "FOX 26 Houston",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01UjViSDNkMFdTUkM1bkxzMGFNM2ZuamJ0cTdZcDhqNU9oaE80cDFjLS1PamlMNnh5bUdMYjItVl9UYkVrX1JqVmdoeXFic3UxZUZ0WXExT2VBUms2WUhFaXlXZzdud9IBa0FVX3lxTE5uSlpwdmRnYVNwaW9tS3NNNm5fWHlIY0lWcGdLai01OW9EaURzcFZ6TGR1OGFVNlR4eWR3bC1yekR4WU9MaUpEMlVnNGVnb01lelROTWE5S293cVV4LTZjbWJOcWVZRWd6TWVZ?oc=5",
+      "sources": 1,
+      "county": "Harris County"
+    },
+    {
+      "id": 2192,
+      "country": "United States",
+      "date": "2026-12-16",
+      "school": "Channelview Independent School District",
+      "city": "Channelview",
+      "state": "Texas",
+      "sector": "K-12",
+      "type": "Credible Threat",
+      "response": "Closure",
+      "outcome": "Under investigation",
+      "cluster": "LyondellBasell fire Channelview 2026-12-16",
+      "notes": "LyondellBasell fire in Channelview prompts school closures, shelter-in-place",
+      "lat": 29.7761,
+      "lng": -95.1147,
+      "src": "The Business Journals",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQjZBenRvRlFxcGpKU0ZjcjZ3dzFlQWVnLUpIUjlrY0ZrbjVxR3Nod2tHOVJYbGE0T1BNc3Nxa1hhVG1SMkRTbjRHbi1aUElfcjV4TzVoWnc2cEI4aWhaUVR5YXJvMnhHbzgxd3ppYTFtZS1tVmNmUmI5ZnJmdlFoZERDSEFCOEgtcFlxakVpbWJrbWxvNHpCYWhJWG50SWU0RDZRX0ZVb0o?oc=5",
+      "sources": 3,
+      "county": "Harris County"
+    },
     {
       "id": 2191,
       "country": "United States",
@@ -28349,7 +28449,7 @@
   ],
   "signals": {
     "version": "1",
-    "computed": "2026-12-16",
+    "computed": "2026-12-17",
     "definitions": {
       "repeat": "another hoax threat in the same county within the prior 7 days (~2x base rate; usually a local serial offender)",
       "wave": "same-day hoax threats in 3+ counties of one state (remote-caller sweep)",
@@ -28480,31 +28580,30 @@
     ],
     "headline": {
       "country": "United States",
-      "from": "2026-12-02",
-      "to": "2026-12-15",
+      "from": "2026-12-03",
+      "to": "2026-12-16",
       "days": 14,
       "hoax": {
         "total": 89,
-        "bomb": 65,
-        "swatting": 24,
-        "schools": 58,
+        "bomb": 63,
+        "swatting": 26,
+        "schools": 57,
         "by_sector": {
-          "K-12": 53,
+          "K-12": 52,
           "Government": 7,
           "Retail": 6,
           "Venue": 5,
+          "Other": 5,
           "Higher Ed": 5,
-          "Other": 4,
           "Worship": 4,
           "Healthcare": 3,
           "Transit": 2
         },
-        "states": 34,
-        "confirmed_hoax": 21,
+        "states": 29,
+        "confirmed_hoax": 22,
         "arrests": 2,
         "under_investigation": 59,
         "per_day": {
-          "2026-12-02": 6,
           "2026-12-03": 10,
           "2026-12-04": 10,
           "2026-12-05": 3,
@@ -28517,10 +28616,10 @@
           "2026-12-12": 3,
           "2026-12-13": 5,
           "2026-12-14": 6,
-          "2026-12-15": 5
+          "2026-12-15": 5,
+          "2026-12-16": 6
         },
         "per_day_schools": {
-          "2026-12-02": 5,
           "2026-12-03": 8,
           "2026-12-04": 6,
           "2026-12-05": 0,
@@ -28533,24 +28632,25 @@
           "2026-12-12": 1,
           "2026-12-13": 1,
           "2026-12-14": 4,
-          "2026-12-15": 4
+          "2026-12-15": 4,
+          "2026-12-16": 4
         }
       },
       "suspicious_mail": {
-        "total": 11,
+        "total": 12,
         "government": 3
       }
     }
   },
   "last_run": {
-    "ingested": 120,
-    "skipped_seen": 76,
-    "recognized": 8,
-    "new": 4,
+    "ingested": 123,
+    "skipped_seen": 68,
+    "recognized": 7,
+    "new": 5,
     "updated": 0,
-    "rejected": 36,
+    "rejected": 47,
     "errors": 0,
-    "attempted": 44,
+    "attempted": 55,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -28566,7 +28666,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 36
+        "items": 37
       },
       {
         "edition": "GB:en",
@@ -28594,10 +28694,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 36
+        "items": 37
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-16T18:57:52.055233Z"
+    "ran_at": "2026-12-17T00:57:51.463416Z"
   }
 }
