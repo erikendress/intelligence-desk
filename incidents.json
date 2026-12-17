@@ -1,7 +1,34 @@
 {
-  "generated": "2026-12-17T00:57:51.481926Z",
-  "count": 1395,
+  "generated": "2026-12-17T07:17:27.372777Z",
+  "count": 1397,
   "incidents": [
+    {
+      "id": 2197,
+      "country": "United States",
+      "date": "2026-12-17",
+      "school": "Wisconsin Lutheran High School",
+      "city": "Milwaukee",
+      "state": "Wisconsin",
+      "sector": "K-12",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Under investigation",
+      "cluster": "Wisconsin Lutheran High School bomb threat 2026-12-17",
+      "notes": "Wisconsin Lutheran High School bomb threat, police investigate",
+      "lat": 43.0386,
+      "lng": -87.9091,
+      "src": "FOX6 News Milwaukee",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1qUHdkX2V3TTUxYUdBTC14TGhMRld2WUFXellSWEJWRFl1VlNsSlZDSVBUVlJuR282NTFOZ3dnR2kyaElncmptbm5keUkwYlNMTTdrQUtLbjJXRjFvanlCTW9GRU5qa3praVV4UUdrcW1FdnJNYnZmLVc4VdIBgAFBVV95cUxOYnB4Z0RJaEdTVDlRZ0dOaU42UWtidVFGVDhKa1JYNk1ZQk1QTm96cTgxTzg0eFRGTC0xT2owcTJpVVI1Z3JtVTVfajgxeDlHZHVfS3ZNNk5WbkdPTkl2NjByeldUQWlKN25tYktpdXp1UzhiZTlKTVZYRm9nSklhQw?oc=5",
+      "sources": 2,
+      "county": "Milwaukee County",
+      "signals": {
+        "repeat": {
+          "prior": 1,
+          "first": "2026-12-12",
+          "window_days": 7
+        }
+      }
+    },
     {
       "id": 2195,
       "country": "United States",
@@ -21,6 +48,26 @@
       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOQXNoOXBQSGRXcjdVZ0xhbHdBd1k0aWRDQmhTSkFLRU1yaVc1MlhUOEt2R01kZG1JNFBYcWE4Q0V6T0ZVbHRBSXJnZkdKSXJLMFdnc3V6TzJVNHhJS25ER3pqZ2lYMWlvSWdhUEdfQXhTLWZCcUFjdzZvaFU1MGpSLVYwS0Y2SjJELTFmT0xRQnFha2UzalUyZjh2WlhuaGx2cGpWZnYtZ0otNWlhNmlhemtYLWc5QWpiNXBHYnV1WDVydEptc0laTzZEaGdRelN3b2ZrbDZ0WUV3MEotTU96U3h2WUI3N0FfeHVuYkhidVFyaWlMRFEtUjFPdzjSAYICQVVfeXFMT19fbTNiT3pkMkt2Z3hGN0F3RjZIOXZUSEpIZzRQVlpoZlVkMV9LUllTdWFHQWhGRHBINDl5M0hBOHVwWG1CNl9RRThuZW4tbktXTmxpR3VaS1JZYTdZRFVxMElLWVd5R053c1FBMm1Vamg2ckhpNnZ2Snp2LTMycVc3OEJGQ3BSbDdVd002dVMtS0hscmhIQkdLbGx3Z3hQZDlIU2s3eFUtb29Wcy1RNVI0NUtqaUFkYllxc3pkaV9RMVJ2Y0U3SFRPcmNaaDlfQlhJZDV2ZzQ2V0hxcDJnU01qemhGbEVtdnU0R25SdlI5bElsNTN4WGRNY2p4YUlsZnVB?oc=5",
       "sources": 1,
       "county": null
+    },
+    {
+      "id": 2198,
+      "country": "United States",
+      "date": "2026-12-16",
+      "school": "Chemical plant (Houston-area)",
+      "city": "Houston",
+      "state": "Texas",
+      "sector": "Workplace",
+      "type": "Credible Threat",
+      "response": "Shelter-in-place",
+      "outcome": "Under investigation",
+      "cluster": "Houston chemical plant fire 2026-12-16",
+      "notes": "Massive flames at Houston-area chemical plant prompt shelter-in-place",
+      "lat": 29.7589,
+      "lng": -95.3677,
+      "src": "KATV",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPSDE3b3BZV3EyUUdaWTZuYjNaYjZReFFiLW1maDl5V1BhWklyY0JpUDFwWjdveDFLeWdfcERuQ0o5V2pwemVSc0Y5NkxPSkZRcU9hdnF0d2dGOUNlR3NqQkdYYm9wYUFPME0wZzJzTHJQdHRoZWp6X0paWWhfQ0dtdm54Z1VwYnBLNDZKVWV2V25zNW9LTHNqak1kVnBobHU4UEp4THVoU1FycWVaOHJyWHJOak53aHo1NG1VakVUd21SWEFkTFNYaUQxcFJVWmdpUzBoTmVTRmgtcDJnRDZFSU5qV3A3ZlROaGVOTy1Bb1hBa3hxTHc2aHNkUTM4cnhJc2o0YldQVQ?oc=5",
+      "sources": 1,
+      "county": "Harris County"
     },
     {
       "id": 2196,
@@ -66,7 +113,7 @@
       "id": 2193,
       "country": "United States",
       "date": "2026-12-16",
-      "school": "LyondellBasell Channelview",
+      "school": "LyondellBasell chemical plant",
       "city": "Channelview",
       "state": "Texas",
       "sector": "Workplace",
@@ -79,7 +126,7 @@
       "lng": -95.1147,
       "src": "FOX 26 Houston",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01UjViSDNkMFdTUkM1bkxzMGFNM2ZuamJ0cTdZcDhqNU9oaE80cDFjLS1PamlMNnh5bUdMYjItVl9UYkVrX1JqVmdoeXFic3UxZUZ0WXExT2VBUms2WUhFaXlXZzdud9IBa0FVX3lxTE5uSlpwdmRnYVNwaW9tS3NNNm5fWHlIY0lWcGdLai01OW9EaURzcFZ6TGR1OGFVNlR4eWR3bC1yekR4WU9MaUpEMlVnNGVnb01lelROTWE5S293cVV4LTZjbWJOcWVZRWd6TWVZ?oc=5",
-      "sources": 1,
+      "sources": 2,
       "county": "Harris County"
     },
     {
@@ -738,15 +785,15 @@
       "state": "Indiana",
       "sector": "Higher Ed",
       "type": "Weapon / Intruder",
-      "response": null,
-      "outcome": "Under investigation",
+      "response": "Lockdown",
+      "outcome": "Confirmed real",
       "cluster": "IUB active shooter investigation 2026-12-13",
       "notes": "Police investigating active shooter at Indiana University Bloomington",
       "lat": 39.167,
       "lng": -86.5343,
       "src": "WPTA | 21Alive | Fort Wayne, IN",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOck5tQ2NDMkc0RHJJR0g0RHNPdWpTa21VYnZSMGVGOUgydkhwZW0xVkl0SU9Yb1ZHc3FtTWp2YVNXbWN2MkZEQ1NqOFdwbnRZM213SXlpakUxTXA5ODk5amI5THhSVmtReE5Kc25WLXhOdW9Bcy1TVzg2bkVuZVNOdXdva05JQmNtT01QeUFTaWlQMF9yaFptN2ttZEIybUQ1OXR3clVSaGw3Zw?oc=5",
-      "sources": 1,
+      "sources": 2,
       "county": "Monroe County"
     },
     {
@@ -773,7 +820,7 @@
       "id": 2155,
       "country": "United States",
       "date": "2026-12-13",
-      "school": "Bloomington Mall",
+      "school": "Shopping mall in Indiana",
       "city": "Bloomington",
       "state": "Indiana",
       "sector": "Retail",
@@ -786,7 +833,7 @@
       "lng": -86.5343,
       "src": "Fox 59",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONy1FbzdPaDVsT1JoV0JhaGFIWC11RkZjYmdoSThZd1VwUUZDLVpJT2F2Qk5RUnlxbmo1NU9KbW5BREptYnBtNTljUVZIRUR0cFpfLUx2UFNiQ1hnT1VTUHZWLTRuSnlKc3o3Z3NSWUJhdk43T2Q2MS0zeGVMOWh1RU9IMEVwSmx0cVFhMWxyQWNHc24zUTRReksyUHE4MUxyRUxRNWFJZkZWb0JNNnRCdnRlOHZCQTBLNTVz0gHAAUFVX3lxTE9MeVZnVVNpUktnQmFyWXpCRUFkNFpYRVZTTjA4QWx2U3pvZEZDdjBJcU9CeVh1R2RObXBVUEJfLTNGdURZZTNrcml2amNjcU1ZVXV1MTA0TUM5OFVLbkc4NDFyLW9vNlRJTmw5aG9DMlVTdm1LLUJMMzB0ZXYyQ3llSllVNHhrbGoxVVMtZXVkZnlCVl9Pc2JpdzUtd1YxSHVISGdGcENKZTZZTUtTQWZhS1Z0UEpURXNOQmJhOEdLdw?oc=5",
-      "sources": 5,
+      "sources": 6,
       "county": "Monroe County"
     },
     {
@@ -28567,6 +28614,16 @@
           "2026-12-09",
           "2026-12-15"
         ]
+      },
+      {
+        "county": "Milwaukee County",
+        "region": "Wisconsin",
+        "country": "United States",
+        "events": 2,
+        "dates": [
+          "2026-12-12",
+          "2026-12-17"
+        ]
       }
     ],
     "stacked_recent": [
@@ -28643,14 +28700,14 @@
     }
   },
   "last_run": {
-    "ingested": 123,
-    "skipped_seen": 68,
-    "recognized": 7,
-    "new": 5,
-    "updated": 0,
-    "rejected": 47,
+    "ingested": 127,
+    "skipped_seen": 108,
+    "recognized": 6,
+    "new": 2,
+    "updated": 1,
+    "rejected": 14,
     "errors": 0,
-    "attempted": 55,
+    "attempted": 19,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -28666,27 +28723,27 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 37
-      },
-      {
-        "edition": "GB:en",
-        "q": 0,
-        "route": "direct",
-        "attempt": 1,
-        "items": 60
-      },
-      {
-        "edition": "GB:en",
-        "q": 1,
-        "route": "direct",
-        "attempt": 1,
         "items": 36
       },
       {
-        "edition": "CA:en",
+        "edition": "GB:en",
         "q": 0,
         "route": "direct",
         "attempt": 1,
+        "items": 60
+      },
+      {
+        "edition": "GB:en",
+        "q": 1,
+        "route": "direct",
+        "attempt": 1,
+        "items": 35
+      },
+      {
+        "edition": "CA:en",
+        "q": 0,
+        "route": "direct",
+        "attempt": 2,
         "items": 60
       },
       {
@@ -28694,10 +28751,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 37
+        "items": 35
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-17T00:57:51.463416Z"
+    "ran_at": "2026-12-17T07:17:27.351535Z"
   }
 }
