@@ -1,7 +1,47 @@
 {
-  "generated": "2026-12-17T19:46:16.346432Z",
-  "count": 1406,
+  "generated": "2026-12-17T23:39:02.564014Z",
+  "count": 1408,
   "incidents": [
+    {
+      "id": 2209,
+      "country": "United States",
+      "date": "2026-12-17",
+      "school": "Forks Elementary",
+      "city": "Forks",
+      "state": "Washington",
+      "sector": "K-12",
+      "type": "Bomb Threat",
+      "response": "Lockdown",
+      "outcome": "Confirmed hoax",
+      "cluster": "Forks Elementary bomb threat 2026-12-17",
+      "notes": "Forks Elementary Lockdown Lifted After Bomb Threat Deemed Unfounded",
+      "lat": 47.9502,
+      "lng": -124.3862,
+      "src": "Forks Forum",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdmc0VDNyeFZIUWNjQjBMTEhsdWpiRUtHbkdUM3FCYkdyMUtycnpoM21YUmk1TTYtRmNFcF9YbVp3aGZ1X2tYNDJWN0FFLXZTWkVBbHF0TXpJXzAwYXlVc1Z3S0RWdExPS0I3SjhUenNvYWVVVkV6bjhRajVOOThiQUMxUTJlWEp6NFNrdE52Tk5rME5kR0YxN2dzR25uS3MxOUZ6TFNSM1Q4UQ?oc=5",
+      "sources": 1,
+      "county": "Clallam County"
+    },
+    {
+      "id": 2208,
+      "country": "United States",
+      "date": "2026-12-17",
+      "school": "New Braunfels High School",
+      "city": "New Braunfels",
+      "state": "Texas",
+      "sector": "K-12",
+      "type": "Swatting / Active-Shooter Hoax",
+      "response": "Evacuation",
+      "outcome": "Confirmed hoax",
+      "cluster": "New Braunfels High School swatting 2026-12-17",
+      "notes": "New Braunfels High School evacuated after swatting call; all students safe",
+      "lat": 29.7028,
+      "lng": -98.1257,
+      "src": "KSAT",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeEctdnY2WTRvX3lqcEM5azFfUDk2cWdSYlJLc1ZHTllqeDdCN0NHU1dqNGNaVFZUOXVMejJIN283M3N4OTVFU1VhMGpyZjg1NUVud3RSWGRDeEwwXzFCY1NER1ZjcUxaOTZlcm1tUmpUVkVvWDJTRDV4bXBQbEROVXZ0bVJJeEczTlU2ZmtnYjR6bjBaOHNKZEZZUWUzaGJnMjBxcVR2bkRPT19tV2ttZURIUjU?oc=5",
+      "sources": 4,
+      "county": "Comal County"
+    },
     {
       "id": 2207,
       "country": "United Kingdom",
@@ -119,7 +159,7 @@
       "lng": -75.4013,
       "src": "CBS News",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbTZTRDJPWTBqMUtQSGdEU2ZGU0t5LVlSdE9GZlFSTHJibnVNeXRHT25CX3pEWlB0SG9FZ2hzVllfMTFFaWE1ZVRhbFVQRkFwS2c4ejRMaXR1dkd4MzFtcll0TnA5M2xQUUFzM3lfZG5FWkpDdmpoZzlnYWNlTHcySDhKNVRocjVFN0JzMTZnZXMwWGd4bXpCa0ZLbjFzdWZ6V3RB?oc=5",
-      "sources": 1,
+      "sources": 3,
       "county": null
     },
     {
@@ -179,7 +219,7 @@
       "lng": -68.6728,
       "src": "WMTW",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOajE0Y1lCZEdxa2Z0UWdPa1MzQkM0NFMycFRJcVUxQjQ3emZCU05zQUFJd1JpMHJzYWdqSk45U1hDZGVFQUZpMExFSXZ1eWtISWp0NzN5NXRjNXVHeTFtbFNGLWtaZzNtSkRCaGJMQkZlbE9Wa01jZDY4NkJhbHlHRTQtcGZJVkxsTzJPakx6bG5XU0FpTjVz?oc=5",
-      "sources": 45,
+      "sources": 56,
       "county": "Penobscot County"
     },
     {
@@ -28881,14 +28921,14 @@
     }
   },
   "last_run": {
-    "ingested": 123,
-    "skipped_seen": 79,
-    "recognized": 32,
-    "new": 6,
-    "updated": 0,
-    "rejected": 12,
+    "ingested": 120,
+    "skipped_seen": 86,
+    "recognized": 18,
+    "new": 2,
+    "updated": 1,
+    "rejected": 14,
     "errors": 0,
-    "attempted": 44,
+    "attempted": 34,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -28936,6 +28976,6 @@
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-17T19:46:16.325828Z"
+    "ran_at": "2026-12-17T23:39:02.544546Z"
   }
 }
