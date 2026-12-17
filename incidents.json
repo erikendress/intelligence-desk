@@ -1,7 +1,127 @@
 {
-  "generated": "2026-12-17T14:27:24.499032Z",
-  "count": 1400,
+  "generated": "2026-12-17T19:46:16.346432Z",
+  "count": 1406,
   "incidents": [
+    {
+      "id": 2207,
+      "country": "United Kingdom",
+      "date": "2026-12-17",
+      "school": "Luton Central Mosque",
+      "city": "Luton",
+      "state": "England",
+      "sector": "Worship",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Under investigation",
+      "cluster": "Luton Central Mosque bomb threat 2026-12-17",
+      "notes": "Luton Central Mosque evacuated after bomb threat email",
+      "lat": 51.8911,
+      "lng": -0.423,
+      "src": "Luton Today",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcS1JTklrdHByMS1TMS1kY1VYUDM5R0ctcm9rTzUxbVQ1UEphMUdKdzFNcW1wR2xBTkhkS1VoVl90UmwwVGE4SkhKbHJBd1BVT1RXckpPY3FBWjZIWDAta2F5MXN4UVF0UldyNnVCM08tU0tvWlJYcFJwc190SkZ5RFFwVkNvRENkODVRSTlFejBtM0x6N0ZiVG53WUQ?oc=5",
+      "sources": 1,
+      "county": "Luton"
+    },
+    {
+      "id": 2206,
+      "country": "United Kingdom",
+      "date": "2026-12-17",
+      "school": "Mosques in Scotland",
+      "city": null,
+      "state": "Scotland",
+      "sector": "Worship",
+      "type": "Bomb Threat",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Scottish mosques bomb threat emails Dec 2026",
+      "notes": "bomb threat emails sent to Scottish mosques",
+      "lat": 56.7861,
+      "lng": -4.1141,
+      "src": "STV News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS0d0TjdvV3ExNUhBM3AwMWttRDhiWHhkWlJQSWc0VXpNbjFTR19QM1V4VVljMWZVSWNkNzJyUTVfdjJJdVdIR3pRMF9udG9qazVBYktRSzJMdWRQOThJVlFoeUNRNjlNRk9reTlQa0J3Ulk0Wk04cEdiQTFrVmVrVVB0VnhTbHlST21pU2pSY0Z4RTFTNnlzQzl6R0J6ZHpMbGJGcTNIWFlwQQ?oc=5",
+      "sources": 1,
+      "county": null
+    },
+    {
+      "id": 2205,
+      "country": "United States",
+      "date": "2026-12-17",
+      "school": "Lehigh Valley International Airport",
+      "city": "Allentown",
+      "state": "Pennsylvania",
+      "sector": "Transit",
+      "type": "Suspicious Package / Mail",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "LVIA suspicious package 2026-12-17",
+      "notes": "Suspicious package sparks investigation at LVIA",
+      "lat": 40.6023,
+      "lng": -75.4716,
+      "src": "WFMZ.com",
+      "url": "https://news.google.com/rss/articles/CBMihwNBVV95cUxQTHlIZ1p1eXJ0ZnlJU2ZGeXJtYnJBOEdQTWtGNWZjcDY5WklndXlLTTItX284VWwwSFBIYUxpOFNIZkFfOEN0dmpIOGlwTmhYSmpybDVCSEdiUW9lVXZYYjk3cF9PcEdGWnJCcUkzN1h4U1daUU9JWVhialZHbkdBSUlNeG9CaW55NHllbFlpaXo0Q2JaamE3bGc0TUZobG56ZlpkXzk1dVNGMjhpTFFzRVpYZVR0ZU40Q25tTVRxeTF5VU1hbG5EMmtWZHl4Y3o0X1dSOGV6VDJORmtmVVZab0RXWWJlai04RkxPUVZCMklmUmR4cWQxOWE3U2tJU3FCQktiUlJJMjJ5Mlc0R3c1X0pkdjhqdmZQRV93LXV2cVRFU3FPV1FHY0xsLUVJQ25pM0Z2dktyQ0Z0WTNHQXFxSW1wRVNVNGF1Y29SMC0tX3NTYkZJQk5hcjZmNkplMEtYR19ZcjdlMnd5VEtRQVZFZ0ZJb3BHZ1pvQk5uM3BqdUpUM2FockFF?oc=5",
+      "sources": 1,
+      "county": "Lehigh County"
+    },
+    {
+      "id": 2204,
+      "country": "United States",
+      "date": "2026-12-17",
+      "school": "University of Maine",
+      "city": "Orono",
+      "state": "Maine",
+      "sector": "Higher Ed",
+      "type": "Suspicious Package / Mail",
+      "response": "Evacuation",
+      "outcome": "Under investigation",
+      "cluster": "UMaine suspicious device 2026-12-17",
+      "notes": "suspicious device found on UMaine campus",
+      "lat": 44.8836,
+      "lng": -68.6728,
+      "src": "Bangor Daily News",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNelo0RDJPUFMwckhGZEpwdGJpcXdfOHhDSHNOLUUxZ09qZTMxYTE5d2FSNUtLQ3ZKWnhNbElGYVZaOUdfQnRnV3VJU2FLaFk4V2lfQlVEZ1ZiOFVESElUVmxTMTNVQ0ZoeDZ4UHdxbmQwZWlfdU9la2U1cHIydC0tVnhpWmdyci1TS2lCMWJHU0tsU2dvN0J3blRmOGtVS0JNbVhTaHJn?oc=5",
+      "sources": 1,
+      "county": "Penobscot County"
+    },
+    {
+      "id": 2203,
+      "country": "United States",
+      "date": "2026-12-17",
+      "school": "Astec",
+      "city": "Chattanooga",
+      "state": "Tennessee",
+      "sector": "Workplace",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Under investigation",
+      "cluster": "Astec Chattanooga bomb threat 2026-12-17",
+      "notes": "Bomb threat at Astec in Chattanooga prompts emergency response; no injuries reported",
+      "lat": 35.0457,
+      "lng": -85.3095,
+      "src": "Local 3 News",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQSjNpWlJIYklENFpLRkxxQTBvU19qVHlkc3g5RE1nT013OVpzRUJ6cEtqa0o2ZndvWC1PSWJPc2h6dUw0WHFheHdzRmNlMy13SGhCMzRua0lnMnc5YTdvLURMeFM4Rkw1VDBNTFluclctNW9vVFUyU3Z6N3ZfalZjNzRUYWpTYzVnamQtdVJfUGszRUFiVWVBQldqQjNtLUVMZThTUWJpZ1J3bDQtRFNFTnQ5WnlYbmF4R1VHRFRIN0REdklSRW51WTVPSURHeXYzOXY5RDNtdlFjSHB5bkFhU2FqNmszazB6X0ZHTmMzUFRLX1RVVG1Zd28taGxoS0lp?oc=5",
+      "sources": 1,
+      "county": "Hamilton County"
+    },
+    {
+      "id": 2202,
+      "country": "United States",
+      "date": "2026-12-17",
+      "school": "Nemours Children's Hospital",
+      "city": null,
+      "state": "Delaware",
+      "sector": "Healthcare",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Confirmed hoax",
+      "cluster": "Nemours Children's Hospital bomb threat 2026-12-17",
+      "notes": "Nemours Children's Hospital in Delaware gets all-clear after bomb threat evacuation",
+      "lat": 38.692,
+      "lng": -75.4013,
+      "src": "CBS News",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbTZTRDJPWTBqMUtQSGdEU2ZGU0t5LVlSdE9GZlFSTHJibnVNeXRHT25CX3pEWlB0SG9FZ2hzVllfMTFFaWE1ZVRhbFVQRkFwS2c4ejRMaXR1dkd4MzFtcll0TnA5M2xQUUFzM3lfZG5FWkpDdmpoZzlnYWNlTHcySDhKNVRocjVFN0JzMTZnZXMwWGd4bXpCa0ZLbjFzdWZ6V3RB?oc=5",
+      "sources": 1,
+      "county": null
+    },
     {
       "id": 2201,
       "country": "United Kingdom",
@@ -59,7 +179,7 @@
       "lng": -68.6728,
       "src": "WMTW",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOajE0Y1lCZEdxa2Z0UWdPa1MzQkM0NFMycFRJcVUxQjQ3emZCU05zQUFJd1JpMHJzYWdqSk45U1hDZGVFQUZpMExFSXZ1eWtISWp0NzN5NXRjNXVHeTFtbFNGLWtaZzNtSkRCaGJMQkZlbE9Wa01jZDY4NkJhbHlHRTQtcGZJVkxsTzJPakx6bG5XU0FpTjVz?oc=5",
-      "sources": 19,
+      "sources": 45,
       "county": "Penobscot County"
     },
     {
@@ -28616,6 +28736,17 @@
         ]
       },
       {
+        "county": "Hamilton County",
+        "region": "New York",
+        "country": "United States",
+        "events": 3,
+        "dates": [
+          "2026-12-04",
+          "2026-12-07",
+          "2026-12-17"
+        ]
+      },
+      {
         "county": "New York",
         "region": "New York",
         "country": "United States",
@@ -28623,16 +28754,6 @@
         "dates": [
           "2026-12-04",
           "2026-12-06"
-        ]
-      },
-      {
-        "county": "Hamilton County",
-        "region": "New York",
-        "country": "United States",
-        "events": 2,
-        "dates": [
-          "2026-12-04",
-          "2026-12-07"
         ]
       },
       {
@@ -28760,14 +28881,14 @@
     }
   },
   "last_run": {
-    "ingested": 126,
-    "skipped_seen": 88,
-    "recognized": 22,
-    "new": 3,
+    "ingested": 123,
+    "skipped_seen": 79,
+    "recognized": 32,
+    "new": 6,
     "updated": 0,
-    "rejected": 16,
+    "rejected": 12,
     "errors": 0,
-    "attempted": 38,
+    "attempted": 44,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -28783,7 +28904,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 37
+        "items": 41
       },
       {
         "edition": "GB:en",
@@ -28797,7 +28918,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 37
+        "items": 41
       },
       {
         "edition": "CA:en",
@@ -28811,10 +28932,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 36
+        "items": 41
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-17T14:27:24.475356Z"
+    "ran_at": "2026-12-17T19:46:16.325828Z"
   }
 }
