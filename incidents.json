@@ -1,7 +1,27 @@
 {
-  "generated": "2026-12-17T23:39:02.564014Z",
-  "count": 1408,
+  "generated": "2026-12-18T05:19:13.365313Z",
+  "count": 1409,
   "incidents": [
+    {
+      "id": 2210,
+      "country": "United States",
+      "date": "2026-12-18",
+      "school": "East LA middle school",
+      "city": null,
+      "state": "California",
+      "sector": "K-12",
+      "type": "Weapon / Intruder",
+      "response": "Lockdown",
+      "outcome": "Under investigation",
+      "cluster": "East LA middle school lockdown 2026-12-18",
+      "notes": "Lockdown lifted at East LA middle school after social media claims of gun on campus",
+      "lat": 34.0537,
+      "lng": -118.2428,
+      "src": "NBC Los Angeles",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNb2djXy13LUhRa3p2Uk9VQnBBM0J0SS1Ob2JSaUxOeHpkLWJnZng5VU9PUjhyMC1ySUdtaXRBQnJWT0lIRFMyQUFQS0xGemNIbjA3bWRldHJkRzRBUm96ci1RTEJEbkljT0RiNW1WTmFKSmlrS1ZsbFN0a3pPMUxnZy0wajViZDTSAY8BQVVfeXFMUFlJMnNlZU9xVE1kU2NmaTF2S1A0SURzV2lNbXZUVlZFTGVmRlBZWWROX0VvVEJHQ1FMa0hKaEx1SVBNQngyeU5QMm54TGNBblR1MnBMLTJfQ1RIRElXejlyTE8wS25ScF9GMnFrQjVsdG1adDRHSElsUXZsUEx1VEdqZ2lZUHBJLVdkcEIyd0k?oc=5",
+      "sources": 1,
+      "county": "Los Angeles County"
+    },
     {
       "id": 2209,
       "country": "United States",
@@ -39,7 +59,7 @@
       "lng": -98.1257,
       "src": "KSAT",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeEctdnY2WTRvX3lqcEM5azFfUDk2cWdSYlJLc1ZHTllqeDdCN0NHU1dqNGNaVFZUOXVMejJIN283M3N4OTVFU1VhMGpyZjg1NUVud3RSWGRDeEwwXzFCY1NER1ZjcUxaOTZlcm1tUmpUVkVvWDJTRDV4bXBQbEROVXZ0bVJJeEczTlU2ZmtnYjR6bjBaOHNKZEZZUWUzaGJnMjBxcVR2bkRPT19tV2ttZURIUjU?oc=5",
-      "sources": 4,
+      "sources": 5,
       "county": "Comal County"
     },
     {
@@ -219,7 +239,7 @@
       "lng": -68.6728,
       "src": "WMTW",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOajE0Y1lCZEdxa2Z0UWdPa1MzQkM0NFMycFRJcVUxQjQ3emZCU05zQUFJd1JpMHJzYWdqSk45U1hDZGVFQUZpMExFSXZ1eWtISWp0NzN5NXRjNXVHeTFtbFNGLWtaZzNtSkRCaGJMQkZlbE9Wa01jZDY4NkJhbHlHRTQtcGZJVkxsTzJPakx6bG5XU0FpTjVz?oc=5",
-      "sources": 56,
+      "sources": 61,
       "county": "Penobscot County"
     },
     {
@@ -28716,7 +28736,7 @@
   ],
   "signals": {
     "version": "1",
-    "computed": "2026-12-17",
+    "computed": "2026-12-18",
     "definitions": {
       "repeat": "another hoax threat in the same county within the prior 7 days (~2x base rate; usually a local serial offender)",
       "wave": "same-day hoax threats in 3+ counties of one state (remote-caller sweep)",
@@ -28858,31 +28878,31 @@
     ],
     "headline": {
       "country": "United States",
-      "from": "2026-12-03",
-      "to": "2026-12-16",
+      "from": "2026-12-04",
+      "to": "2026-12-17",
       "days": 14,
       "hoax": {
-        "total": 89,
+        "total": 86,
         "bomb": 63,
-        "swatting": 26,
-        "schools": 57,
+        "swatting": 23,
+        "schools": 53,
         "by_sector": {
-          "K-12": 52,
-          "Government": 7,
+          "K-12": 47,
           "Retail": 6,
-          "Venue": 5,
+          "Government": 6,
+          "Higher Ed": 6,
           "Other": 5,
-          "Higher Ed": 5,
+          "Healthcare": 5,
+          "Venue": 4,
           "Worship": 4,
-          "Healthcare": 3,
-          "Transit": 2
+          "Transit": 2,
+          "Workplace": 1
         },
-        "states": 29,
-        "confirmed_hoax": 22,
+        "states": 28,
+        "confirmed_hoax": 25,
         "arrests": 2,
-        "under_investigation": 59,
+        "under_investigation": 54,
         "per_day": {
-          "2026-12-03": 10,
           "2026-12-04": 10,
           "2026-12-05": 3,
           "2026-12-06": 3,
@@ -28895,10 +28915,10 @@
           "2026-12-13": 5,
           "2026-12-14": 6,
           "2026-12-15": 5,
-          "2026-12-16": 6
+          "2026-12-16": 6,
+          "2026-12-17": 7
         },
         "per_day_schools": {
-          "2026-12-03": 8,
           "2026-12-04": 6,
           "2026-12-05": 0,
           "2026-12-06": 2,
@@ -28911,24 +28931,25 @@
           "2026-12-13": 1,
           "2026-12-14": 4,
           "2026-12-15": 4,
-          "2026-12-16": 4
+          "2026-12-16": 4,
+          "2026-12-17": 4
         }
       },
       "suspicious_mail": {
         "total": 12,
-        "government": 3
+        "government": 2
       }
     }
   },
   "last_run": {
-    "ingested": 120,
-    "skipped_seen": 86,
-    "recognized": 18,
-    "new": 2,
-    "updated": 1,
-    "rejected": 14,
+    "ingested": 127,
+    "skipped_seen": 106,
+    "recognized": 7,
+    "new": 1,
+    "updated": 0,
+    "rejected": 12,
     "errors": 0,
-    "attempted": 34,
+    "attempted": 21,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -28944,7 +28965,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 41
+        "items": 45
       },
       {
         "edition": "GB:en",
@@ -28958,7 +28979,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 41
+        "items": 45
       },
       {
         "edition": "CA:en",
@@ -28972,10 +28993,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 41
+        "items": 45
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-17T23:39:02.544546Z"
+    "ran_at": "2026-12-18T05:19:13.345810Z"
   }
 }
