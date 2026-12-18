@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T05:19:13.365313Z",
+  "generated": "2026-12-18T12:42:24.128767Z",
   "count": 1409,
   "incidents": [
     {
@@ -59,7 +59,7 @@
       "lng": -98.1257,
       "src": "KSAT",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeEctdnY2WTRvX3lqcEM5azFfUDk2cWdSYlJLc1ZHTllqeDdCN0NHU1dqNGNaVFZUOXVMejJIN283M3N4OTVFU1VhMGpyZjg1NUVud3RSWGRDeEwwXzFCY1NER1ZjcUxaOTZlcm1tUmpUVkVvWDJTRDV4bXBQbEROVXZ0bVJJeEczTlU2ZmtnYjR6bjBaOHNKZEZZUWUzaGJnMjBxcVR2bkRPT19tV2ttZURIUjU?oc=5",
-      "sources": 5,
+      "sources": 6,
       "county": "Comal County"
     },
     {
@@ -179,7 +179,7 @@
       "lng": -75.4013,
       "src": "CBS News",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbTZTRDJPWTBqMUtQSGdEU2ZGU0t5LVlSdE9GZlFSTHJibnVNeXRHT25CX3pEWlB0SG9FZ2hzVllfMTFFaWE1ZVRhbFVQRkFwS2c4ejRMaXR1dkd4MzFtcll0TnA5M2xQUUFzM3lfZG5FWkpDdmpoZzlnYWNlTHcySDhKNVRocjVFN0JzMTZnZXMwWGd4bXpCa0ZLbjFzdWZ6V3RB?oc=5",
-      "sources": 3,
+      "sources": 4,
       "county": null
     },
     {
@@ -219,7 +219,7 @@
       "lng": -72.902,
       "src": "WGME",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdkFRSzlib0dDWi1yX0dNVHNJZy1hTkJjeXZSQlhGelp2Qll2a0NWaVVQSzI4ZFdLcjRqWWZBQjRXX3FuMnhDaHFsZF91Q1RId245cVRDVkU2eDRseWxaM3RCMm95bjJ6aHg1Z21YRzNHd0l6M0REWndnMGdzZzdMMjlFOHZQR2xHSy13UUZac2hYd2VRZkc5NEVxdXBCVm1ld2Nxa1RwMWkzVUpfdERLWW1Ic3p2RDZDWnl5bmE5NDFmaERtRjNjU3hVdmpyakE?oc=5",
-      "sources": 1,
+      "sources": 2,
       "county": "South Central Connecticut Planning Region"
     },
     {
@@ -239,7 +239,7 @@
       "lng": -68.6728,
       "src": "WMTW",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOajE0Y1lCZEdxa2Z0UWdPa1MzQkM0NFMycFRJcVUxQjQ3emZCU05zQUFJd1JpMHJzYWdqSk45U1hDZGVFQUZpMExFSXZ1eWtISWp0NzN5NXRjNXVHeTFtbFNGLWtaZzNtSkRCaGJMQkZlbE9Wa01jZDY4NkJhbHlHRTQtcGZJVkxsTzJPakx6bG5XU0FpTjVz?oc=5",
-      "sources": 61,
+      "sources": 66,
       "county": "Penobscot County"
     },
     {
@@ -28942,14 +28942,14 @@
     }
   },
   "last_run": {
-    "ingested": 127,
-    "skipped_seen": 106,
-    "recognized": 7,
-    "new": 1,
+    "ingested": 137,
+    "skipped_seen": 113,
+    "recognized": 8,
+    "new": 0,
     "updated": 0,
-    "rejected": 12,
+    "rejected": 14,
     "errors": 0,
-    "attempted": 21,
+    "attempted": 24,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -28965,7 +28965,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 45
+        "items": 48
       },
       {
         "edition": "GB:en",
@@ -28979,7 +28979,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 45
+        "items": 48
       },
       {
         "edition": "CA:en",
@@ -28993,10 +28993,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 45
+        "items": 48
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-18T05:19:13.345810Z"
+    "ran_at": "2026-12-18T12:42:24.114325Z"
   }
 }
