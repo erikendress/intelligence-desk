@@ -1,7 +1,74 @@
 {
-  "generated": "2026-12-19T13:14:53.654583Z",
-  "count": 1421,
+  "generated": "2026-12-19T17:38:54.771508Z",
+  "count": 1424,
   "incidents": [
+    {
+      "id": 2225,
+      "country": "United Kingdom",
+      "date": "2026-12-19",
+      "school": "Asda",
+      "city": null,
+      "state": null,
+      "sector": "Retail",
+      "type": "Suspicious Package / Mail",
+      "response": "Evacuation",
+      "outcome": "Under investigation",
+      "cluster": "Asda_suspicious_package_2026-12-19",
+      "notes": "Asda supermarket in southern England evacuated after suspicious package found",
+      "lat": null,
+      "lng": null,
+      "src": "Yeni Safak English",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRTREbjZhLXRGTlNiUTNJSGNzYW5JZkN6TnhLaWtFYjRIdk1DeC1nMFhsa3BHeTVuZ2E3dkRNZl9tT2lxMUk2YW85RFc0RGhSLTJ5VkU2a0VqNmZrRjdlX2JOUFJiUzREajN0RVVWMU1qNl9wRXFtanA2N3ItTlJ2R2VmR2o0bVdQU2FCaWVCOUQtaVp2c05ZcFozaDFsQ0FMOXItRjFxXzcxdF9IclZ3M084OFp2QVhMT2c?oc=5",
+      "sources": 1,
+      "county": null
+    },
+    {
+      "id": 2224,
+      "country": "United States",
+      "date": "2026-12-19",
+      "school": "North Toledo apartment",
+      "city": "Toledo",
+      "state": "Ohio",
+      "sector": "Other",
+      "type": "Bomb Threat",
+      "response": null,
+      "outcome": "Arrest made",
+      "cluster": "SWAT_Toledo_bomb_threat_Dec2026",
+      "notes": "Man charged after SWAT response, bomb threat at north Toledo apartment",
+      "lat": 41.6529,
+      "lng": -83.5378,
+      "src": "WTOL",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOREo4MF9IT3dpZDFKODNic0ptM2JjZlU2d29naFU5SjdJMEdqVHNGb043dkpzRTNnYTRTMnRhV1JIYTRENUFRNWNYVUVLck1sQnJTeUhhMDg4emlpZXF2ZGF0RjFsaUYzdXVkWnpOelVHdkJ5bVpOd2hOU1lRSnZYamtNNE4yV0pnaFBwdWRZR1VXcXNqRHJ6ajF2cnBtZm1TUE56S3M4UjB5MVFqNTVMX2wtaFJwN0lOYTFjZElCQkx1TU1mWFBGWnJyNU1BSkpYNFdHY0F6aTZtaGhiZ204QmNNci1heGtZdV9yLVJNX0ZVNnR2OWFaTUdGbDVqdlhjVHVMcFJRSQ?oc=5",
+      "sources": 1,
+      "county": "Lucas County"
+    },
+    {
+      "id": 2223,
+      "country": "United States",
+      "date": "2026-12-19",
+      "school": "EOS Fitness",
+      "city": "Fort Myers",
+      "state": "Florida",
+      "sector": "Retail",
+      "type": "Swatting / Active-Shooter Hoax",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "EOS Fitness Fort Myers swatting 2026-12-19",
+      "notes": "Swatting call prompts police response at EOS Fitness in Fort Myers",
+      "lat": 26.6406,
+      "lng": -81.8723,
+      "src": "Gulf Coast News and Weather",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM3ZZOEN4ZWNyUlRCVGRKUWY0M2ZVbThHeEp0WUdRaTcwVUJheU5vY29xS1lCUW1KckJVd2FoV3FPTWdyYkphay1IZ2p2ZnkzS3dWRy1KUFVLdWRURXRSZ1RXUlJWZWF3aXVqN3NTb3U3bDYyZ0U1UUtEVEZ6RDFtSlVxUzFHTU15ck12SExtWXdYRnZpUWg5Nm9JYVpyVUpnYlpOT1FpdFNVVUM5alI4WQ?oc=5",
+      "sources": 1,
+      "county": "Lee County",
+      "signals": {
+        "repeat": {
+          "prior": 1,
+          "first": "2026-12-14",
+          "window_days": 7
+        }
+      }
+    },
     {
       "id": 2222,
       "country": "United Kingdom",
@@ -29037,6 +29104,16 @@
         ]
       },
       {
+        "county": "Lee County",
+        "region": "Alabama",
+        "country": "United States",
+        "events": 2,
+        "dates": [
+          "2026-12-14",
+          "2026-12-19"
+        ]
+      },
+      {
         "county": "Penobscot County",
         "region": "Maine",
         "country": "United States",
@@ -29122,14 +29199,14 @@
     }
   },
   "last_run": {
-    "ingested": 160,
-    "skipped_seen": 137,
-    "recognized": 8,
-    "new": 2,
+    "ingested": 151,
+    "skipped_seen": 138,
+    "recognized": 3,
+    "new": 3,
     "updated": 0,
-    "rejected": 14,
+    "rejected": 9,
     "errors": 0,
-    "attempted": 23,
+    "attempted": 13,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -29145,7 +29222,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 60
+        "items": 54
       },
       {
         "edition": "GB:en",
@@ -29159,7 +29236,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 2,
-        "items": 60
+        "items": 53
       },
       {
         "edition": "CA:en",
@@ -29172,11 +29249,11 @@
         "edition": "CA:en",
         "q": 1,
         "route": "direct",
-        "attempt": 1,
-        "items": 60
+        "attempt": 2,
+        "items": 54
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-19T13:14:53.633491Z"
+    "ran_at": "2026-12-19T17:38:54.754849Z"
   }
 }
