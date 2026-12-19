@@ -1,7 +1,47 @@
 {
-  "generated": "2026-12-19T21:15:50.890558Z",
-  "count": 1425,
+  "generated": "2026-12-19T23:54:07.049974Z",
+  "count": 1427,
   "incidents": [
+    {
+      "id": 2228,
+      "country": "United States",
+      "date": "2026-12-19",
+      "school": "Watertown Mall",
+      "city": "Watertown",
+      "state": "Massachusetts",
+      "sector": "Retail",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Under investigation",
+      "cluster": "Watertown Mall bomb threat 2026-12-19",
+      "notes": "Police respond to reported bomb threat at Watertown Mall",
+      "lat": 42.3653,
+      "lng": -71.1843,
+      "src": "WCVB",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVzBiRU1UVnJ5OVdtaGlrcjRIR3hGSTMzNVYxeDE0Ui1RQm9sYzd6Z2VOV095aFN4ZEZIN2dLWm44WnpuV1hWWWFIZGdFUE9WbEp0ZFRPcTI3RDhQTVNKX2VlX09HWTc4eVhDVWdvT3Z4N3d3elYzS1VzSjBxM0tTRG5NVFJZYWhT?oc=5",
+      "sources": 2,
+      "county": "Middlesex County"
+    },
+    {
+      "id": 2227,
+      "country": "United States",
+      "date": "2026-12-19",
+      "school": "Target",
+      "city": null,
+      "state": "Massachusetts",
+      "sector": "Retail",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Under investigation",
+      "cluster": "MA_Target_bomb_threat_20261219",
+      "notes": "Target temporarily evacuated after bomb threat",
+      "lat": 42.3789,
+      "lng": -72.0324,
+      "src": "CBS News",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWThraFRwRF91WGc1ZHRta09yS3NtaC04UWk1dzNyNV9CMEFHWDJIT0JIcGJvTkJFa3g1MWNKUUFUUU5ncW55djVpM3ByX1dnSGxFYTRqSEs2c2RzY25aN2lseUswUnAwaVhfQi0xSlpIUmdUbEtRMDBZLXVYMjJreTdYNkJpOFk4Nm9NODNOV3dnc1ZKVUVYY1hB?oc=5",
+      "sources": 1,
+      "county": null
+    },
     {
       "id": 2226,
       "country": "Canada",
@@ -131,7 +171,7 @@
       "signals": {
         "repeat": {
           "prior": 1,
-          "first": "2026-12-17",
+          "first": "2026-12-16",
           "window_days": 7
         }
       }
@@ -557,26 +597,6 @@
       "county": "South Central Connecticut Planning Region"
     },
     {
-      "id": 2199,
-      "country": "United States",
-      "date": "2026-12-17",
-      "school": "University of Maine Orono",
-      "city": "Orono",
-      "state": "Maine",
-      "sector": "Higher Ed",
-      "type": "Bomb Threat",
-      "response": "Closure",
-      "outcome": "Under investigation",
-      "cluster": "UMaine bomb threat Dec 2026",
-      "notes": "UMaine closes campus, postpones finals amid active bomb threat",
-      "lat": 44.8836,
-      "lng": -68.6728,
-      "src": "WMTW",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOajE0Y1lCZEdxa2Z0UWdPa1MzQkM0NFMycFRJcVUxQjQ3emZCU05zQUFJd1JpMHJzYWdqSk45U1hDZGVFQUZpMExFSXZ1eWtISWp0NzN5NXRjNXVHeTFtbFNGLWtaZzNtSkRCaGJMQkZlbE9Wa01jZDY4NkJhbHlHRTQtcGZJVkxsTzJPakx6bG5XU0FpTjVz?oc=5",
-      "sources": 72,
-      "county": "Penobscot County"
-    },
-    {
       "id": 2197,
       "country": "United States",
       "date": "2026-12-17",
@@ -622,6 +642,26 @@
       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOQXNoOXBQSGRXcjdVZ0xhbHdBd1k0aWRDQmhTSkFLRU1yaVc1MlhUOEt2R01kZG1JNFBYcWE4Q0V6T0ZVbHRBSXJnZkdKSXJLMFdnc3V6TzJVNHhJS25ER3pqZ2lYMWlvSWdhUEdfQXhTLWZCcUFjdzZvaFU1MGpSLVYwS0Y2SjJELTFmT0xRQnFha2UzalUyZjh2WlhuaGx2cGpWZnYtZ0otNWlhNmlhemtYLWc5QWpiNXBHYnV1WDVydEptc0laTzZEaGdRelN3b2ZrbDZ0WUV3MEotTU96U3h2WUI3N0FfeHVuYkhidVFyaWlMRFEtUjFPdzjSAYICQVVfeXFMT19fbTNiT3pkMkt2Z3hGN0F3RjZIOXZUSEpIZzRQVlpoZlVkMV9LUllTdWFHQWhGRHBINDl5M0hBOHVwWG1CNl9RRThuZW4tbktXTmxpR3VaS1JZYTdZRFVxMElLWVd5R053c1FBMm1Vamg2ckhpNnZ2Snp2LTMycVc3OEJGQ3BSbDdVd002dVMtS0hscmhIQkdLbGx3Z3hQZDlIU2s3eFUtb29Wcy1RNVI0NUtqaUFkYllxc3pkaV9RMVJ2Y0U3SFRPcmNaaDlfQlhJZDV2ZzQ2V0hxcDJnU01qemhGbEVtdnU0R25SdlI5bElsNTN4WGRNY2p4YUlsZnVB?oc=5",
       "sources": 2,
       "county": null
+    },
+    {
+      "id": 2199,
+      "country": "United States",
+      "date": "2026-12-16",
+      "school": "University of Maine Orono",
+      "city": "Orono",
+      "state": "Maine",
+      "sector": "Higher Ed",
+      "type": "Bomb Threat",
+      "response": "Closure",
+      "outcome": "Under investigation",
+      "cluster": "UMaine bomb threat Dec 2026",
+      "notes": "UMaine closes campus, postpones finals amid active bomb threat",
+      "lat": 44.8836,
+      "lng": -68.6728,
+      "src": "WMTW",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOajE0Y1lCZEdxa2Z0UWdPa1MzQkM0NFMycFRJcVUxQjQ3emZCU05zQUFJd1JpMHJzYWdqSk45U1hDZGVFQUZpMExFSXZ1eWtISWp0NzN5NXRjNXVHeTFtbFNGLWtaZzNtSkRCaGJMQkZlbE9Wa01jZDY4NkJhbHlHRTQtcGZJVkxsTzJPakx6bG5XU0FpTjVz?oc=5",
+      "sources": 73,
+      "county": "Penobscot County"
     },
     {
       "id": 2198,
@@ -29134,12 +29174,22 @@
         ]
       },
       {
+        "county": "Middlesex County",
+        "region": "Massachusetts",
+        "country": "United States",
+        "events": 2,
+        "dates": [
+          "2026-12-09",
+          "2026-12-19"
+        ]
+      },
+      {
         "county": "Penobscot County",
         "region": "Maine",
         "country": "United States",
         "events": 2,
         "dates": [
-          "2026-12-17",
+          "2026-12-16",
           "2026-12-19"
         ]
       }
@@ -29191,8 +29241,8 @@
           "2026-12-13": 5,
           "2026-12-14": 6,
           "2026-12-15": 5,
-          "2026-12-16": 6,
-          "2026-12-17": 7,
+          "2026-12-16": 7,
+          "2026-12-17": 6,
           "2026-12-18": 4
         },
         "per_day_schools": {
@@ -29207,8 +29257,8 @@
           "2026-12-13": 1,
           "2026-12-14": 4,
           "2026-12-15": 4,
-          "2026-12-16": 4,
-          "2026-12-17": 4,
+          "2026-12-16": 5,
+          "2026-12-17": 3,
           "2026-12-18": 3
         }
       },
@@ -29220,13 +29270,13 @@
   },
   "last_run": {
     "ingested": 153,
-    "skipped_seen": 141,
-    "recognized": 1,
-    "new": 1,
+    "skipped_seen": 144,
+    "recognized": 4,
+    "new": 2,
     "updated": 0,
-    "rejected": 10,
+    "rejected": 5,
     "errors": 0,
-    "attempted": 12,
+    "attempted": 9,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -29242,7 +29292,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 56
+        "items": 57
       },
       {
         "edition": "GB:en",
@@ -29274,6 +29324,6 @@
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-19T21:15:50.869770Z"
+    "ran_at": "2026-12-19T23:54:07.028314Z"
   }
 }
