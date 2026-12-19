@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T01:17:00.806613Z",
+  "generated": "2026-12-19T06:19:19.768124Z",
   "count": 1419,
   "incidents": [
     {
@@ -119,7 +119,7 @@
       "lng": -72.5232,
       "src": "New Haven Register",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOenphMHVCektVbFFTZ1NoaEFRYjVvT25pSGZaekgzMXNyd21zemxhUnZac25pY1FUWDBEMDVDS2ctTjVWOUhNZlJsckVEc0hJcDNxQTNiU205MzUxQW1Cby0wY09sV0k3QUE1VXhsN0J0YUlxblZ4cGd2dWc4TGdJLU1fWnFDSFhsNW43Y2VxV2FEZHVxZHhJUVYxUzdITmlKclJ2VGh4X3VsbEZRcjhraQ?oc=5",
-      "sources": 2,
+      "sources": 4,
       "county": "Capitol Planning Region"
     },
     {
@@ -259,7 +259,7 @@
       "lng": -98.1257,
       "src": "KSAT",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeEctdnY2WTRvX3lqcEM5azFfUDk2cWdSYlJLc1ZHTllqeDdCN0NHU1dqNGNaVFZUOXVMejJIN283M3N4OTVFU1VhMGpyZjg1NUVud3RSWGRDeEwwXzFCY1NER1ZjcUxaOTZlcm1tUmpUVkVvWDJTRDV4bXBQbEROVXZ0bVJJeEczTlU2ZmtnYjR6bjBaOHNKZEZZUWUzaGJnMjBxcVR2bkRPT19tV2ttZURIUjU?oc=5",
-      "sources": 7,
+      "sources": 8,
       "county": "Comal County"
     },
     {
@@ -29065,12 +29065,12 @@
     }
   },
   "last_run": {
-    "ingested": 149,
-    "skipped_seen": 133,
-    "recognized": 7,
+    "ingested": 156,
+    "skipped_seen": 140,
+    "recognized": 3,
     "new": 0,
     "updated": 0,
-    "rejected": 8,
+    "rejected": 13,
     "errors": 0,
     "attempted": 16,
     "backfill": false,
@@ -29088,7 +29088,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 56
+        "items": 59
       },
       {
         "edition": "GB:en",
@@ -29102,7 +29102,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 57
+        "items": 60
       },
       {
         "edition": "CA:en",
@@ -29116,10 +29116,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 55
+        "items": 58
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-19T01:17:00.794947Z"
+    "ran_at": "2026-12-19T06:19:19.747615Z"
   }
 }
