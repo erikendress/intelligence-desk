@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T21:59:01.500098Z",
+  "generated": "2026-12-19T01:17:00.806613Z",
   "count": 1419,
   "incidents": [
     {
@@ -35,11 +35,11 @@
       "outcome": "Resolved \u2013 no cause found",
       "cluster": "Hoover High School North Canton 2026-12-18",
       "notes": "Lockdown lifted at Hoover High School in North Canton; threat unfounded",
-      "lat": null,
-      "lng": null,
+      "lat": 32.8753,
+      "lng": -111.9724,
       "src": "FOX Carolina News",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTmwzTXJqdTZmVkNxVXlLT19TQWs1OG5TbEFtRldTdUdaSmtPd096VDRaTkNWcWtBd1pCUUltM2V1QnM0YmRTVjlaWmpBS0k2RnVsU0VYdV94V256RjN2VFNhbjhvMThfQlRqb3l1RkQ2cUxhbnJRbmRXdnB3MVNXdmtCR2EzRnNZN0xSbmNpTHl2WlVpMVhjZV84TWhKV3lFM09Od3RDVVFTbm5IcHZ4ZnlZYUhlM3Y5aExaSlpKRjdNV1U?oc=5",
-      "sources": 1,
+      "sources": 2,
       "county": null
     },
     {
@@ -59,7 +59,7 @@
       "lng": -73.8786,
       "src": "News12 | Bronx",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOLThLdXdRMmxLX2RaN0U2aEllM1lwZTBzXzlCb29heENrdVhqQ2psUmU4NlRJVTJwVTlqS0ptWXBndzZPb2w0VWJaakEyUk41bGlCaDdXS2p3N2ZkaTJGUG5sUVpGOFlpUUlVRjY0d1VydEFLRFllNGNMTzZCUk5xYmNSUUlyQi11Y1RaYklab1V0TWZNX0VXWXVSQ184ZHk2UmlHMUNoM0pzbGtfWEZVOHJRbDIxNGdWZHl3clV5dTBac2NZSTBIV01fckR2QQ?oc=5",
-      "sources": 1,
+      "sources": 2,
       "county": "Bronx County"
     },
     {
@@ -99,7 +99,7 @@
       "lng": -72.5232,
       "src": "New Haven Register",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOenphMHVCektVbFFTZ1NoaEFRYjVvT25pSGZaekgzMXNyd21zemxhUnZac25pY1FUWDBEMDVDS2ctTjVWOUhNZlJsckVEc0hJcDNxQTNiU205MzUxQW1Cby0wY09sV0k3QUE1VXhsN0J0YUlxblZ4cGd2dWc4TGdJLU1fWnFDSFhsNW43Y2VxV2FEZHVxZHhJUVYxUzdITmlKclJ2VGh4X3VsbEZRcjhraQ?oc=5",
-      "sources": 1,
+      "sources": 2,
       "county": "Capitol Planning Region"
     },
     {
@@ -119,7 +119,7 @@
       "lng": -72.5232,
       "src": "New Haven Register",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOenphMHVCektVbFFTZ1NoaEFRYjVvT25pSGZaekgzMXNyd21zemxhUnZac25pY1FUWDBEMDVDS2ctTjVWOUhNZlJsckVEc0hJcDNxQTNiU205MzUxQW1Cby0wY09sV0k3QUE1VXhsN0J0YUlxblZ4cGd2dWc4TGdJLU1fWnFDSFhsNW43Y2VxV2FEZHVxZHhJUVYxUzdITmlKclJ2VGh4X3VsbEZRcjhraQ?oc=5",
-      "sources": 1,
+      "sources": 2,
       "county": "Capitol Planning Region"
     },
     {
@@ -187,7 +187,7 @@
       "country": "United States",
       "date": "2026-12-18",
       "school": "East LA middle school",
-      "city": null,
+      "city": "Los Angeles",
       "state": "California",
       "sector": "K-12",
       "type": "Weapon / Intruder",
@@ -199,7 +199,7 @@
       "lng": -118.2428,
       "src": "NBC Los Angeles",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNb2djXy13LUhRa3p2Uk9VQnBBM0J0SS1Ob2JSaUxOeHpkLWJnZng5VU9PUjhyMC1ySUdtaXRBQnJWT0lIRFMyQUFQS0xGemNIbjA3bWRldHJkRzRBUm96ci1RTEJEbkljT0RiNW1WTmFKSmlrS1ZsbFN0a3pPMUxnZy0wajViZDTSAY8BQVVfeXFMUFlJMnNlZU9xVE1kU2NmaTF2S1A0SURzV2lNbXZUVlZFTGVmRlBZWWROX0VvVEJHQ1FMa0hKaEx1SVBNQngyeU5QMm54TGNBblR1MnBMLTJfQ1RIRElXejlyTE8wS25ScF9GMnFrQjVsdG1adDRHSElsUXZsUEx1VEdqZ2lZUHBJLVdkcEIyd0k?oc=5",
-      "sources": 1,
+      "sources": 2,
       "county": "Los Angeles County"
     },
     {
@@ -439,7 +439,7 @@
       "lng": -68.6728,
       "src": "WMTW",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOajE0Y1lCZEdxa2Z0UWdPa1MzQkM0NFMycFRJcVUxQjQ3emZCU05zQUFJd1JpMHJzYWdqSk45U1hDZGVFQUZpMExFSXZ1eWtISWp0NzN5NXRjNXVHeTFtbFNGLWtaZzNtSkRCaGJMQkZlbE9Wa01jZDY4NkJhbHlHRTQtcGZJVkxsTzJPakx6bG5XU0FpTjVz?oc=5",
-      "sources": 70,
+      "sources": 72,
       "county": "Penobscot County"
     },
     {
@@ -10050,8 +10050,8 @@
       "county": "Wayne County",
       "signals": {
         "repeat": {
-          "prior": 2,
-          "first": "2026-11-03",
+          "prior": 1,
+          "first": "2026-11-04",
           "window_days": 7
         }
       }
@@ -10565,11 +10565,6 @@
       "sources": 1,
       "county": "Greater Manchester",
       "signals": {
-        "repeat": {
-          "prior": 1,
-          "first": "2026-11-03",
-          "window_days": 7
-        },
         "wave": {
           "key": "2026-11-05|United Kingdom|England",
           "counties": 3,
@@ -11089,14 +11084,7 @@
       "src": "Belleville News-Democrat",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5WUDh0UUEyWlRnMm1MSHV2RW0xdE1rNDJMS29JT3dXdXo3SEJ3WDg4WkpGMEhIcUswUml0R2t5TEdYLVd2RXlFLVJPUnBiOHNNb0I0WFRRLU9Cam01WVh6Y0dOeWtwQnotS1hIWWlTZTY2MW9ycjFV?oc=5",
       "sources": 1,
-      "county": "Saint Clair County",
-      "signals": {
-        "repeat": {
-          "prior": 1,
-          "first": "2026-11-03",
-          "window_days": 7
-        }
-      }
+      "county": "Saint Clair County"
     },
     {
       "id": 1686,
@@ -11116,14 +11104,7 @@
       "src": "ClickOnDetroit | WDIV Local 4",
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPaERRRUNJdFpiVl9QOExPZlVmMC1VQ3VJQmVobC1jLVVPcllpdmstd3lzTGZ3UndoUEwwNE4zX2NLaWw5TkhHRzVPRlY0VHdtaTNlUGhDLVhkNDBoQnJtamEzWVg1SnBEZDY3OG41SGpQQ1VNQVR3U0JQcmRJMjlteXpzTGFNOW9ZZGlsak8taEl5RXl6eEhsSjE2NzlfMHBLZzJRM24zS25DOC1vQ3BNNFZDc2VtSUlFWFJqRER0QzNndmlSSzNwQThoUGdZaHRzWkZFbWJrQ1JaNll3QzdmS1dIeDkyenl4U2c?oc=5",
       "sources": 1,
-      "county": "Wayne County",
-      "signals": {
-        "repeat": {
-          "prior": 1,
-          "first": "2026-11-03",
-          "window_days": 7
-        }
-      }
+      "county": "Wayne County"
     },
     {
       "id": 1687,
@@ -11203,14 +11184,7 @@
       "src": "The Village Reporter",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNTVjQTZqd05NTmZyUWt5YWFZUF9TU2JrR0NZTVE0RG1sSmVBQ1FwejlOU1IyMTRHNFVhTUoxMWF0RTFnYTlXT1F4dU1lWGY2NW9LcmJCSFRPMkk5MTlJLWp0NEFmeXpOb1VnOVdYcE83SWFFVzVUZnF4bE5IZnRPbVJMYXRMQU90bTJFMUQtYTdMNjVqUXBKS2lHU2t6c3dOZ19EUnRpUE9pR1RaOUE?oc=5",
       "sources": 1,
-      "county": "Defiance County",
-      "signals": {
-        "wave": {
-          "key": "2026-11-03|United States|Ohio",
-          "counties": 3,
-          "events": 4
-        }
-      }
+      "county": "Defiance County"
     },
     {
       "id": 1681,
@@ -11250,14 +11224,7 @@
       "src": "Toledo Blade",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeGlmRkczWmpjMmFQODh6NGRNVFVEdzBtNFhJOVVLVVdodE02NWtkQTlKVVlmUURUOUVXb21BUjY4SG1RdU1acjJQc1pHNlA1dmU1Z1hxaVNVcnlYNXlSanZ6LTNBOHJzU1BCLXhtalNudFZkNVFKaGd3WlUyRmhrUXJBdE9RTDFrN3hXTjRleWYxQVlxSlhjcDliaVd2T2tyT0k3cTZJVTFVMzdDNWVFdk5SYVpfVFIwRVV6Z1Z3WW1fR3c?oc=5",
       "sources": 1,
-      "county": "Lucas County",
-      "signals": {
-        "wave": {
-          "key": "2026-11-03|United States|Ohio",
-          "counties": 3,
-          "events": 4
-        }
-      }
+      "county": "Lucas County"
     },
     {
       "id": 1679,
@@ -11277,14 +11244,7 @@
       "src": "WFMJ",
       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQM09NNkRaandSM1JvZnczVXJuLUwzc3lEQXpBWjZUcl9KZ3FNYUwxOTlHZ3BwWVJGMk9KcFFDdWZBUF9feG5EMC0xdWtRN2NhOUdNWUk3c3MweF9DVHM5TV95N25ackp3dDhtbGNoRTQyNURCcmx2SE01X1lnRElrSTZTR09qMTVodklxWGVKVDdldU9DcDJUNS1LY3o3R1ZESEoyMndQcEw3WEU1RmpzQjZSclpFRGZUZnFnUW1XWVk3ejdlVVA1T21SUmJoRkFrcGFKYlNXU0JyS0NMamtqWEtYZVVCX1VjWXhXZHRLYk5PY28?oc=5",
       "sources": 3,
-      "county": "Lucas County",
-      "signals": {
-        "wave": {
-          "key": "2026-11-03|United States|Ohio",
-          "counties": 3,
-          "events": 4
-        }
-      }
+      "county": "Lucas County"
     },
     {
       "id": 1678,
@@ -11464,14 +11424,7 @@
       "src": "Cleveland 19 News",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMHdoVlJIdjJVTzl2RTBqaGFkNDgtaVctak00em9YamFVNkRfWjFSV2lGRWFLXzRvZXl1NzBGUnFhNVRxNEk3NU15STVMa2hRX2U0TzN1eTA4UkRCazZxMTMweGx5YmJYM1NMX09Ud1JaN0pJTy1JMVlkTmVFUkxNOE05SDhVNWR2LUFycHR1andjcTFpZzFjT3RmaXBEVTZqeTI0M0M2bFhOWTg?oc=5",
       "sources": 24,
-      "county": "Cuyahoga County",
-      "signals": {
-        "wave": {
-          "key": "2026-11-03|United States|Ohio",
-          "counties": 3,
-          "events": 4
-        }
-      }
+      "county": "Cuyahoga County"
     },
     {
       "id": 1669,
@@ -28936,7 +28889,7 @@
   ],
   "signals": {
     "version": "1",
-    "computed": "2026-12-18",
+    "computed": "2026-12-19",
     "definitions": {
       "repeat": "another hoax threat in the same county within the prior 7 days (~2x base rate; usually a local serial offender)",
       "wave": "same-day hoax threats in 3+ counties of one state (remote-caller sweep)",
@@ -28950,14 +28903,6 @@
         "counties": 3,
         "events": 3,
         "key": "2026-12-10|United States|Ohio"
-      },
-      {
-        "date": "2026-12-04",
-        "country": "United States",
-        "region": "New York",
-        "counties": 3,
-        "events": 3,
-        "key": "2026-12-04|United States|New York"
       }
     ],
     "repeat_counties": [
@@ -28974,17 +28919,6 @@
         ]
       },
       {
-        "county": "Santa Clara County",
-        "region": "California",
-        "country": "United States",
-        "events": 3,
-        "dates": [
-          "2026-12-04",
-          "2026-12-06",
-          "2026-12-11"
-        ]
-      },
-      {
         "county": "Knox County",
         "region": "Tennessee",
         "country": "United States",
@@ -28996,37 +28930,6 @@
         ]
       },
       {
-        "county": "Hamilton County",
-        "region": "New York",
-        "country": "United States",
-        "events": 3,
-        "dates": [
-          "2026-12-04",
-          "2026-12-07",
-          "2026-12-17"
-        ]
-      },
-      {
-        "county": "New York",
-        "region": "New York",
-        "country": "United States",
-        "events": 2,
-        "dates": [
-          "2026-12-04",
-          "2026-12-06"
-        ]
-      },
-      {
-        "county": "Cook County",
-        "region": "Illinois",
-        "country": "United States",
-        "events": 2,
-        "dates": [
-          "2026-12-04",
-          "2026-12-09"
-        ]
-      },
-      {
         "county": "Los Angeles County",
         "region": "California",
         "country": "United States",
@@ -29034,6 +28937,16 @@
         "dates": [
           "2026-12-08",
           "2026-12-10"
+        ]
+      },
+      {
+        "county": "Santa Clara County",
+        "region": "California",
+        "country": "United States",
+        "events": 2,
+        "dates": [
+          "2026-12-06",
+          "2026-12-11"
         ]
       },
       {
@@ -29065,6 +28978,16 @@
           "2026-12-12",
           "2026-12-17"
         ]
+      },
+      {
+        "county": "Hamilton County",
+        "region": "New York",
+        "country": "United States",
+        "events": 2,
+        "dates": [
+          "2026-12-07",
+          "2026-12-17"
+        ]
       }
     ],
     "stacked_recent": [
@@ -29078,32 +29001,31 @@
     ],
     "headline": {
       "country": "United States",
-      "from": "2026-12-04",
-      "to": "2026-12-17",
+      "from": "2026-12-05",
+      "to": "2026-12-18",
       "days": 14,
       "hoax": {
-        "total": 86,
-        "bomb": 63,
+        "total": 80,
+        "bomb": 57,
         "swatting": 23,
-        "schools": 53,
+        "schools": 50,
         "by_sector": {
-          "K-12": 47,
-          "Retail": 6,
-          "Government": 6,
+          "K-12": 44,
+          "Healthcare": 6,
           "Higher Ed": 6,
-          "Other": 5,
-          "Healthcare": 5,
+          "Retail": 5,
           "Venue": 4,
+          "Government": 4,
           "Worship": 4,
+          "Other": 4,
           "Transit": 2,
           "Workplace": 1
         },
-        "states": 28,
-        "confirmed_hoax": 25,
+        "states": 27,
+        "confirmed_hoax": 23,
         "arrests": 2,
-        "under_investigation": 54,
+        "under_investigation": 49,
         "per_day": {
-          "2026-12-04": 10,
           "2026-12-05": 3,
           "2026-12-06": 3,
           "2026-12-07": 9,
@@ -29116,10 +29038,10 @@
           "2026-12-14": 6,
           "2026-12-15": 5,
           "2026-12-16": 6,
-          "2026-12-17": 7
+          "2026-12-17": 7,
+          "2026-12-18": 4
         },
         "per_day_schools": {
-          "2026-12-04": 6,
           "2026-12-05": 0,
           "2026-12-06": 2,
           "2026-12-07": 7,
@@ -29132,24 +29054,25 @@
           "2026-12-14": 4,
           "2026-12-15": 4,
           "2026-12-16": 4,
-          "2026-12-17": 4
+          "2026-12-17": 4,
+          "2026-12-18": 3
         }
       },
       "suspicious_mail": {
-        "total": 12,
+        "total": 11,
         "government": 2
       }
     }
   },
   "last_run": {
-    "ingested": 141,
-    "skipped_seen": 103,
-    "recognized": 13,
-    "new": 7,
+    "ingested": 149,
+    "skipped_seen": 133,
+    "recognized": 7,
+    "new": 0,
     "updated": 0,
-    "rejected": 22,
+    "rejected": 8,
     "errors": 0,
-    "attempted": 38,
+    "attempted": 16,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -29165,7 +29088,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 55
+        "items": 56
       },
       {
         "edition": "GB:en",
@@ -29179,7 +29102,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 55
+        "items": 57
       },
       {
         "edition": "CA:en",
@@ -29193,10 +29116,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 54
+        "items": 55
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-18T21:59:01.475340Z"
+    "ran_at": "2026-12-19T01:17:00.794947Z"
   }
 }
