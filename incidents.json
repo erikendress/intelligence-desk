@@ -1,7 +1,54 @@
 {
-  "generated": "2026-12-19T06:19:19.768124Z",
-  "count": 1419,
+  "generated": "2026-12-19T13:14:53.654583Z",
+  "count": 1421,
   "incidents": [
+    {
+      "id": 2222,
+      "country": "United Kingdom",
+      "date": "2026-12-19",
+      "school": "Manchester Victoria",
+      "city": "Manchester",
+      "state": "England",
+      "sector": "Transit",
+      "type": "Credible Threat",
+      "response": "Lockout/Secure",
+      "outcome": "Under investigation",
+      "cluster": "Manchester Victoria station incident 2026-12-19",
+      "notes": "Huge police cordon in place around Manchester Victoria station as man dies",
+      "lat": null,
+      "lng": null,
+      "src": "Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQR1Ywc3ozVnVkdGtiT0E4Wjk0U0JjVmRpc0FxbTd3RjhwUEdVTVpYaFhFckF5blg3dGpUQjU1Z2ZwSV9aSC1yLUNzVF9XMWNHbXJqX25jMlNDaGpZajVkNnZQN0huRTNYM2NJV3N2NXRENmlkMDdkMHJjRjFJZUota3NPNU9lR1FwZjVta20tS1lWcWNxSGNjNWV2TW55YzhaMnp4TmtzbEZvUEhnT243Z0IyS0wwRHZVVG1SY2pjUkhQMkNaZWVfWWJCSTR1d3V2WWFTVk95d3NTRkRLeFE?oc=5",
+      "sources": 1,
+      "county": null
+    },
+    {
+      "id": 2221,
+      "country": "United States",
+      "date": "2026-12-19",
+      "school": "University of Maine",
+      "city": "Orono",
+      "state": "Maine",
+      "sector": "Higher Ed",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Under investigation",
+      "cluster": "University of Maine bomb threat Dec 2026",
+      "notes": "University of Maine students allowed back on campus after bomb threat",
+      "lat": 44.8836,
+      "lng": -68.6728,
+      "src": "foxbangor.com",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSm1UWEx2ZzNqaGdNMjZublpRQUtWRC13ZXVGRDlBWGNiZjQxbk9iQ2FOZ3BSM3hUZVUxSUlCRjRBTDlGNV9ySXZ4NnVNMERRbU9uTkZnMG1xemt0NjlaY2hfa2RicG94MlAtbU1nXzdDM09IYllTZU1UV0dLb0VWYjBTOWQ5WWxEa1RkMEhvYkdja3EyZG9IU3FqSW5Fb2NVTUNucGI1M2lKZk0xU3l2YUZfVnBscmljVDJ2aUVhZDl5VTU4aFpTZnhqSzR4ekJZSEZGVnMtOV91aU1SUE00WEI0UG8?oc=5",
+      "sources": 1,
+      "county": "Penobscot County",
+      "signals": {
+        "repeat": {
+          "prior": 1,
+          "first": "2026-12-17",
+          "window_days": 7
+        }
+      }
+    },
     {
       "id": 2220,
       "country": "United States",
@@ -39,7 +86,7 @@
       "lng": -111.9724,
       "src": "FOX Carolina News",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTmwzTXJqdTZmVkNxVXlLT19TQWs1OG5TbEFtRldTdUdaSmtPd096VDRaTkNWcWtBd1pCUUltM2V1QnM0YmRTVjlaWmpBS0k2RnVsU0VYdV94V256RjN2VFNhbjhvMThfQlRqb3l1RkQ2cUxhbnJRbmRXdnB3MVNXdmtCR2EzRnNZN0xSbmNpTHl2WlVpMVhjZV84TWhKV3lFM09Od3RDVVFTbm5IcHZ4ZnlZYUhlM3Y5aExaSlpKRjdNV1U?oc=5",
-      "sources": 2,
+      "sources": 3,
       "county": null
     },
     {
@@ -99,7 +146,7 @@
       "lng": -72.5232,
       "src": "New Haven Register",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOenphMHVCektVbFFTZ1NoaEFRYjVvT25pSGZaekgzMXNyd21zemxhUnZac25pY1FUWDBEMDVDS2ctTjVWOUhNZlJsckVEc0hJcDNxQTNiU205MzUxQW1Cby0wY09sV0k3QUE1VXhsN0J0YUlxblZ4cGd2dWc4TGdJLU1fWnFDSFhsNW43Y2VxV2FEZHVxZHhJUVYxUzdITmlKclJ2VGh4X3VsbEZRcjhraQ?oc=5",
-      "sources": 2,
+      "sources": 3,
       "county": "Capitol Planning Region"
     },
     {
@@ -119,7 +166,7 @@
       "lng": -72.5232,
       "src": "New Haven Register",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOenphMHVCektVbFFTZ1NoaEFRYjVvT25pSGZaekgzMXNyd21zemxhUnZac25pY1FUWDBEMDVDS2ctTjVWOUhNZlJsckVEc0hJcDNxQTNiU205MzUxQW1Cby0wY09sV0k3QUE1VXhsN0J0YUlxblZ4cGd2dWc4TGdJLU1fWnFDSFhsNW43Y2VxV2FEZHVxZHhJUVYxUzdITmlKclJ2VGh4X3VsbEZRcjhraQ?oc=5",
-      "sources": 4,
+      "sources": 5,
       "county": "Capitol Planning Region"
     },
     {
@@ -179,7 +226,7 @@
       "lng": -81.5185,
       "src": "Akron Beacon Journal",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQXFlazFnWDdmVkE0RDJlQ1pRRGlPTjhNaW14RmVuZWc5ZGtuVURjMldNeEpobmFUa3JFbWZpaUFhYm9XNnY2aldqRzRGblpjaVcwZ3VJNzNHTzNnUHpzejk4blFvZzFGb0xIQ3VSY1kxVTZDa1BMLXE1d05pN1F4aHdYNnJBVWtTS3FQeHJZOVA0RHlTcGJtU2N4LWNxRlNSYzdQYmxzMklYTTZiQzFpc010OXgxN2hCbnZFQUhJbC1Qb0JTaHZ4a3V3VW1kZ2o1NE5kcnUzSllrRGdFSnJXU1Roaw?oc=5",
-      "sources": 12,
+      "sources": 14,
       "county": "Summit County"
     },
     {
@@ -259,7 +306,7 @@
       "lng": -98.1257,
       "src": "KSAT",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeEctdnY2WTRvX3lqcEM5azFfUDk2cWdSYlJLc1ZHTllqeDdCN0NHU1dqNGNaVFZUOXVMejJIN283M3N4OTVFU1VhMGpyZjg1NUVud3RSWGRDeEwwXzFCY1NER1ZjcUxaOTZlcm1tUmpUVkVvWDJTRDV4bXBQbEROVXZ0bVJJeEczTlU2ZmtnYjR6bjBaOHNKZEZZUWUzaGJnMjBxcVR2bkRPT19tV2ttZURIUjU?oc=5",
-      "sources": 8,
+      "sources": 9,
       "county": "Comal County"
     },
     {
@@ -28988,6 +29035,16 @@
           "2026-12-07",
           "2026-12-17"
         ]
+      },
+      {
+        "county": "Penobscot County",
+        "region": "Maine",
+        "country": "United States",
+        "events": 2,
+        "dates": [
+          "2026-12-17",
+          "2026-12-19"
+        ]
       }
     ],
     "stacked_recent": [
@@ -29065,14 +29122,14 @@
     }
   },
   "last_run": {
-    "ingested": 156,
-    "skipped_seen": 140,
-    "recognized": 3,
-    "new": 0,
+    "ingested": 160,
+    "skipped_seen": 137,
+    "recognized": 8,
+    "new": 2,
     "updated": 0,
-    "rejected": 13,
+    "rejected": 14,
     "errors": 0,
-    "attempted": 16,
+    "attempted": 23,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -29088,7 +29145,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 59
+        "items": 60
       },
       {
         "edition": "GB:en",
@@ -29101,7 +29158,7 @@
         "edition": "GB:en",
         "q": 1,
         "route": "direct",
-        "attempt": 1,
+        "attempt": 2,
         "items": 60
       },
       {
@@ -29116,10 +29173,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 58
+        "items": 60
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-19T06:19:19.747615Z"
+    "ran_at": "2026-12-19T13:14:53.633491Z"
   }
 }
