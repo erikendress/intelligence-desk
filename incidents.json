@@ -1,7 +1,27 @@
 {
-  "generated": "2026-12-19T17:38:54.771508Z",
-  "count": 1424,
+  "generated": "2026-12-19T21:15:50.890558Z",
+  "count": 1425,
   "incidents": [
+    {
+      "id": 2226,
+      "country": "Canada",
+      "date": "2026-12-19",
+      "school": "Assiniboine Park",
+      "city": "Winnipeg",
+      "state": "Manitoba",
+      "sector": "Venue",
+      "type": "Bomb Threat",
+      "response": null,
+      "outcome": "Confirmed hoax",
+      "cluster": "Assiniboine Park bomb threat 2026-12-19",
+      "notes": "Bomb threat at Assiniboine Park determined unfounded: Winnipeg police",
+      "lat": 49.8955,
+      "lng": -97.1385,
+      "src": "CityNews Winnipeg",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNR0lucFJYZnBHWjRYM1hycUdtRGh5TmdrR21oQjhGTWpMaVhrX2xzZTI0SFpMMVZ3QlR4RGZTcUJ4R29UV2NmclZudDRNMm1OSzUyMUtZLUxVdHpNZXNuNnZWNzhZR1ViVmVnWUpkdnNzclAyYThaRGVPeHRlb2dBcFhZS3E1SXVxR21TVDdycHExRUNlanM0NTRwVS1YcS1ISHQzMFVfSDJUZThoZFE?oc=5",
+      "sources": 1,
+      "county": null
+    },
     {
       "id": 2225,
       "country": "United Kingdom",
@@ -29199,14 +29219,14 @@
     }
   },
   "last_run": {
-    "ingested": 151,
-    "skipped_seen": 138,
-    "recognized": 3,
-    "new": 3,
+    "ingested": 153,
+    "skipped_seen": 141,
+    "recognized": 1,
+    "new": 1,
     "updated": 0,
-    "rejected": 9,
+    "rejected": 10,
     "errors": 0,
-    "attempted": 13,
+    "attempted": 12,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -29222,7 +29242,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 54
+        "items": 56
       },
       {
         "edition": "GB:en",
@@ -29235,8 +29255,8 @@
         "edition": "GB:en",
         "q": 1,
         "route": "direct",
-        "attempt": 2,
-        "items": 53
+        "attempt": 1,
+        "items": 55
       },
       {
         "edition": "CA:en",
@@ -29249,11 +29269,11 @@
         "edition": "CA:en",
         "q": 1,
         "route": "direct",
-        "attempt": 2,
-        "items": 54
+        "attempt": 1,
+        "items": 57
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-19T17:38:54.754849Z"
+    "ran_at": "2026-12-19T21:15:50.869770Z"
   }
 }
