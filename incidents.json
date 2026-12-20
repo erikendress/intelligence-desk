@@ -1,7 +1,47 @@
 {
-  "generated": "2026-12-20T20:03:32.709797Z",
-  "count": 1430,
+  "generated": "2026-12-20T23:33:13.739707Z",
+  "count": 1433,
   "incidents": [
+    {
+      "id": 2233,
+      "country": "United States",
+      "date": "2026-12-20",
+      "school": "Hurricane Hotel",
+      "city": "Hurricane",
+      "state": "West Virginia",
+      "sector": "Other",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Under investigation",
+      "cluster": "Hurricane_Hotel_BombThreat_20261220",
+      "notes": "Hurricane hotel cleared after bomb threat call",
+      "lat": 38.4326,
+      "lng": -82.0201,
+      "src": "WOWK 13 News",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA1MDRaNHJ0dVpDY1lUUlhjUzMtOW9xVGdTNUgzMW9PUHR4RVFzU3JmQUxGUUtwZF9EMDFMNFM5cGRrSkxCRkdoYmlBRDFZWDE3NTJDdmN4aHFSeWdfX2pIZWJEajBuRHA5cDEwZ2lCVDFreTTSAXhBVV95cUxQb2hMLUZqZ2lKR3AyTm1BWjN4YnhNSzJJaDlOeG81aGtTYmV6R01pekZ3a25tYVBuWEVfX3B2U0hXUmVnRzdjWnhFd2I4ZkdibzRxdVRaM1lybEZJaEtJODM4YktCUVozM2d2SUFxaE1Jay1qVndoalY?oc=5",
+      "sources": 1,
+      "county": "Putnam County"
+    },
+    {
+      "id": 2232,
+      "country": "United States",
+      "date": "2026-12-20",
+      "school": "Planet Fitness",
+      "city": "Port Charlotte",
+      "state": "Florida",
+      "sector": "Retail",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Confirmed hoax",
+      "cluster": "Port Charlotte Planet Fitness bomb threat 2026-12-20",
+      "notes": "False bomb threat at Port Charlotte Planet Fitness",
+      "lat": 26.9824,
+      "lng": -82.1069,
+      "src": "Gulf Coast News and Weather",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNlhuNkpmT3pzcV96R25fbFVwMTFRNUhvQVVJNUN1VUVVb0tGTjNudVNoR1BaUjVIUnl4Nng5OVBLQnR3VXZKckhSaGctaHFicFNHUGNaS1cxTFBDQndiMzBnYWlfbHFNNmx4WlFWczd1S0NhMld4bU5aNDdCQzFiQnEwdENmbC1TWnMyalBEbXRuVDk3b3l5Q0VSSGg?oc=5",
+      "sources": 1,
+      "county": "Charlotte County"
+    },
     {
       "id": 2231,
       "country": "United States",
@@ -43,6 +83,26 @@
       "county": "Metro Vancouver Regional District"
     },
     {
+      "id": 2234,
+      "country": "United States",
+      "date": "2026-12-19",
+      "school": "Islamic Center of San Diego",
+      "city": "San Diego",
+      "state": "California",
+      "sector": "Worship",
+      "type": "Credible Threat",
+      "response": null,
+      "outcome": "Confirmed real",
+      "cluster": "Islamic Center of San Diego shooting 2026-12-19",
+      "notes": "3 adults killed in shooting at Islamic Center of San Diego; both suspects dead",
+      "lat": 32.7157,
+      "lng": -117.1638,
+      "src": "ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcDdiSmY4bkJ2aUt4QzRlOWEzYmJDX3hSMHRiT2xNSGQydlVJeEpHdlNrdFE1cVdyMlBVclc4VElMX1AzTmFOSG1mSDRuYnVZZFQtb3BrOHlGRkdTWkRoZXdlVFotSXpnZG5LNVNveEtzdmxwTGpPSnNvc29xLWFXa0VFdnAzTS1hY2tpc2RUa080MmZLR1QySTYtaWlqZ9IBowFBVV95cUxPVTRRN0E4VVR6WVZ3YW9ka1JCcFY3MU5hWHRaaENqTmFtVFN2MWg1ZE5EUkxIeUQxMUpoSGpkLTNKTHZsRTVoc2ZDVVdtWlhvTDQ3THcwdU1CRTY3YVVBX1kxY3IxeUZLNXhuLTFWUm1McFluX2prUkRrbWVWYnNHdzJEWnNaUlJkU3djRG9zd3hYa282dU4zaEt1WWQxMG1naU44?oc=5",
+      "sources": 1,
+      "county": "San Diego County"
+    },
+    {
       "id": 2228,
       "country": "United States",
       "date": "2026-12-19",
@@ -59,7 +119,7 @@
       "lng": -71.1843,
       "src": "WCVB",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVzBiRU1UVnJ5OVdtaGlrcjRIR3hGSTMzNVYxeDE0Ui1RQm9sYzd6Z2VOV095aFN4ZEZIN2dLWm44WnpuV1hWWWFIZGdFUE9WbEp0ZFRPcTI3RDhQTVNKX2VlX09HWTc4eVhDVWdvT3Z4N3d3elYzS1VzSjBxM0tTRG5NVFJZYWhT?oc=5",
-      "sources": 3,
+      "sources": 4,
       "county": "Middlesex County"
     },
     {
@@ -413,7 +473,7 @@
       "lng": -81.5185,
       "src": "Akron Beacon Journal",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQXFlazFnWDdmVkE0RDJlQ1pRRGlPTjhNaW14RmVuZWc5ZGtuVURjMldNeEpobmFUa3JFbWZpaUFhYm9XNnY2aldqRzRGblpjaVcwZ3VJNzNHTzNnUHpzejk4blFvZzFGb0xIQ3VSY1kxVTZDa1BMLXE1d05pN1F4aHdYNnJBVWtTS3FQeHJZOVA0RHlTcGJtU2N4LWNxRlNSYzdQYmxzMklYTTZiQzFpc010OXgxN2hCbnZFQUhJbC1Qb0JTaHZ4a3V3VW1kZ2o1NE5kcnUzSllrRGdFSnJXU1Roaw?oc=5",
-      "sources": 16,
+      "sources": 17,
       "county": "Summit County"
     },
     {
@@ -29316,14 +29376,14 @@
     }
   },
   "last_run": {
-    "ingested": 147,
-    "skipped_seen": 137,
-    "recognized": 0,
-    "new": 0,
+    "ingested": 140,
+    "skipped_seen": 127,
+    "recognized": 5,
+    "new": 3,
     "updated": 0,
-    "rejected": 9,
+    "rejected": 7,
     "errors": 0,
-    "attempted": 10,
+    "attempted": 13,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -29339,7 +29399,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 54
+        "items": 49
       },
       {
         "edition": "GB:en",
@@ -29353,7 +29413,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 55
+        "items": 48
       },
       {
         "edition": "CA:en",
@@ -29367,10 +29427,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 54
+        "items": 49
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-20T20:03:32.692999Z"
+    "ran_at": "2026-12-20T23:33:13.723351Z"
   }
 }
