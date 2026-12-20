@@ -1,7 +1,27 @@
 {
-  "generated": "2026-12-20T10:49:22.679724Z",
-  "count": 1429,
+  "generated": "2026-12-20T16:08:53.280632Z",
+  "count": 1430,
   "incidents": [
+    {
+      "id": 2231,
+      "country": "United States",
+      "date": "2026-12-20",
+      "school": "University of New Hampshire",
+      "city": "Durham",
+      "state": "New Hampshire",
+      "sector": "Higher Ed",
+      "type": "Credible Threat",
+      "response": "Shelter-in-place",
+      "outcome": "Arrest made",
+      "cluster": "Durham NH gunfire incident Dec 2026",
+      "notes": "Three college students charged after Durham gunfire prompts shelter-in-place order",
+      "lat": 43.1214,
+      "lng": -70.9177,
+      "src": "New Hampshire Union Leader",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeDhrcFp4MXJMMWcwUnZLQ2pGNW5aOTlVaWZGb084bXRIWWRxUGVFTUFzWjJyaFQ1YnlwTkxtWjlkZng0dXBuZnhYbGRiV1ozM0txZ3JsVDBZREhvUDFkWVR6Y1dXa1F1el84OFdpcU14dkZ3ZG44b0lYbTN5RnFObnl5OS1qd05EQ1VHSHEwSUJTcGdCUmJKSm1PWmtybkt1R2xGWERjVm4zaTdUY2VRbUo5U0g5T0FENTF3WjNIMk5yaXo5QlZ2eEpFbWJ6Zlpx?oc=5",
+      "sources": 1,
+      "county": "Strafford County"
+    },
     {
       "id": 2230,
       "country": "Canada",
@@ -273,7 +293,7 @@
       "lng": -73.8786,
       "src": "News12 | Bronx",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOLThLdXdRMmxLX2RaN0U2aEllM1lwZTBzXzlCb29heENrdVhqQ2psUmU4NlRJVTJwVTlqS0ptWXBndzZPb2w0VWJaakEyUk41bGlCaDdXS2p3N2ZkaTJGUG5sUVpGOFlpUUlVRjY0d1VydEFLRFllNGNMTzZCUk5xYmNSUUlyQi11Y1RaYklab1V0TWZNX0VXWXVSQ184ZHk2UmlHMUNoM0pzbGtfWEZVOHJRbDIxNGdWZHl3clV5dTBac2NZSTBIV01fckR2QQ?oc=5",
-      "sources": 2,
+      "sources": 3,
       "county": "Bronx County"
     },
     {
@@ -29296,14 +29316,14 @@
     }
   },
   "last_run": {
-    "ingested": 148,
-    "skipped_seen": 137,
-    "recognized": 1,
-    "new": 0,
+    "ingested": 154,
+    "skipped_seen": 146,
+    "recognized": 2,
+    "new": 1,
     "updated": 0,
-    "rejected": 10,
+    "rejected": 6,
     "errors": 0,
-    "attempted": 11,
+    "attempted": 8,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -29319,7 +29339,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 56
+        "items": 57
       },
       {
         "edition": "GB:en",
@@ -29333,7 +29353,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 55
+        "items": 57
       },
       {
         "edition": "CA:en",
@@ -29347,10 +29367,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 56
+        "items": 57
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-20T10:49:22.659477Z"
+    "ran_at": "2026-12-20T16:08:53.266929Z"
   }
 }
