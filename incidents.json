@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T04:57:10.102797Z",
+  "generated": "2026-12-20T10:49:22.679724Z",
   "count": 1429,
   "incidents": [
     {
@@ -39,7 +39,7 @@
       "lng": -71.1843,
       "src": "WCVB",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVzBiRU1UVnJ5OVdtaGlrcjRIR3hGSTMzNVYxeDE0Ui1RQm9sYzd6Z2VOV095aFN4ZEZIN2dLWm44WnpuV1hWWWFIZGdFUE9WbEp0ZFRPcTI3RDhQTVNKX2VlX09HWTc4eVhDVWdvT3Z4N3d3elYzS1VzSjBxM0tTRG5NVFJZYWhT?oc=5",
-      "sources": 2,
+      "sources": 3,
       "county": "Middlesex County"
     },
     {
@@ -29296,14 +29296,14 @@
     }
   },
   "last_run": {
-    "ingested": 154,
-    "skipped_seen": 146,
-    "recognized": 4,
-    "new": 2,
+    "ingested": 148,
+    "skipped_seen": 137,
+    "recognized": 1,
+    "new": 0,
     "updated": 0,
-    "rejected": 4,
+    "rejected": 10,
     "errors": 0,
-    "attempted": 8,
+    "attempted": 11,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -29319,7 +29319,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 57
+        "items": 56
       },
       {
         "edition": "GB:en",
@@ -29333,7 +29333,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 57
+        "items": 55
       },
       {
         "edition": "CA:en",
@@ -29347,10 +29347,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 57
+        "items": 56
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-20T04:57:10.089967Z"
+    "ran_at": "2026-12-20T10:49:22.659477Z"
   }
 }
