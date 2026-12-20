@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T16:08:53.280632Z",
+  "generated": "2026-12-20T20:03:32.709797Z",
   "count": 1430,
   "incidents": [
     {
@@ -29316,14 +29316,14 @@
     }
   },
   "last_run": {
-    "ingested": 154,
-    "skipped_seen": 146,
-    "recognized": 2,
-    "new": 1,
+    "ingested": 147,
+    "skipped_seen": 137,
+    "recognized": 0,
+    "new": 0,
     "updated": 0,
-    "rejected": 6,
+    "rejected": 9,
     "errors": 0,
-    "attempted": 8,
+    "attempted": 10,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -29339,7 +29339,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 57
+        "items": 54
       },
       {
         "edition": "GB:en",
@@ -29353,7 +29353,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 57
+        "items": 55
       },
       {
         "edition": "CA:en",
@@ -29367,10 +29367,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 57
+        "items": 54
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-20T16:08:53.266929Z"
+    "ran_at": "2026-12-20T20:03:32.692999Z"
   }
 }
