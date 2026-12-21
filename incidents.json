@@ -1,7 +1,121 @@
 {
-  "generated": "2026-12-21T15:14:05.531012Z",
-  "count": 1440,
+  "generated": "2026-12-21T22:39:30.631566Z",
+  "count": 1450,
   "incidents": [
+    {
+      "id": 2251,
+      "country": "United States",
+      "date": "2026-12-21",
+      "school": "Hartsfield-Jackson Atlanta International Airport",
+      "city": "Atlanta",
+      "state": "Georgia",
+      "sector": "Transit",
+      "type": "Suspicious Package / Mail",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Atlanta airport unattended baggage 2026-12-21",
+      "notes": "Unattended roller bag at airport baggage carousel, Atlanta GA",
+      "lat": 33.7545,
+      "lng": -84.3898,
+      "src": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMENkZ195ZzE1QzVDc0ZaWWlOV3dDN3FfakU3TFFlUHhEV2VGVklYTmxVd1dfVFRfaGJBZjlqdTNId2RCYU5xRmtKSURCamVVc2ZRbEo4NkxEYzl5XzRqRlJHUHc4NXFTemt6OG94U1A1c3cwbkhXVExGMVhDSThVNFNSeUYtbnlLNGZVTzh0WF93a2VkSUtaUElGQ1lWaVNLbGZQTlNNQnZYVXQ0c0FRczd1cXA2dG91b2RRbXJNdWY?oc=5",
+      "sources": 2,
+      "county": "Fulton County"
+    },
+    {
+      "id": 2247,
+      "country": "United States",
+      "date": "2026-12-21",
+      "school": "Harry Reid International Airport",
+      "city": "Las Vegas",
+      "state": "Nevada",
+      "sector": "Transit",
+      "type": "Suspicious Package / Mail",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "LAS_unattended_bag_20261221",
+      "notes": "Unattended bag reported at airport lower level, Las Vegas NV",
+      "lat": 36.1674,
+      "lng": -115.1484,
+      "src": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONU1vVU9IbU93T0MyT1NSOFdMem9pMmVLMlh2X2FyUkg4RzVTajJqTnI0Ynl0bTFsdEo1MWNmbzBzTFdfSDJQTXFiUGMySWRuSW05YjdTbTJXMWRmV1R0QmdteW1UMWhRSmlZUEFrMm5yaE9USUJ3VmdUcHdKQVBweTJmTjFfaEZmdkFsc2Fpc1hhS1VWYVN1U05NRGpoTkxJZ1VGOHd1aF9sX0VKUTB1WmU3ODEySlVNeVNkcGtB?oc=5",
+      "sources": 1,
+      "county": "Clark County"
+    },
+    {
+      "id": 2244,
+      "country": "United States",
+      "date": "2026-12-21",
+      "school": "Target",
+      "city": null,
+      "state": "Massachusetts",
+      "sector": "Retail",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Under investigation",
+      "cluster": "MA_Target_BombThreat_20261221",
+      "notes": "Target Temporarily Evacuated After Bomb Threat",
+      "lat": 42.3789,
+      "lng": -72.0324,
+      "src": "Patch",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNW9lZ0lqeDNxMUp1QU5va3dtMEFfcFdGRDRlT2xVRlRlVHdJemxBeEFWNDM2QkVQZEVNcUJWYjhKS0tmVHVfT0ZXMndmekgwTFFFa1R3WGNTSlR1MUhmQVAzM29vbGpUV3FzblhwaVAtTzNyb04zOXBaeXRZcWVwc0Vid1R1cjVibmxiWmpJWXRTUS1jdVBnVGc2SlhLNThiRVNJRnJBQW5kaDdBbm9YaGk0aVdtMTMt?oc=5",
+      "sources": 1,
+      "county": null
+    },
+    {
+      "id": 2243,
+      "country": "United States",
+      "date": "2026-12-21",
+      "school": "Amazon building",
+      "city": "Sioux Falls",
+      "state": "South Dakota",
+      "sector": "Workplace",
+      "type": "Bomb Threat",
+      "response": null,
+      "outcome": "Arrest made",
+      "cluster": "Sioux Falls Amazon bomb threat 2026-12-21",
+      "notes": "Sioux Falls man arrested for potential bomb threat near Amazon building",
+      "lat": 43.5476,
+      "lng": -96.7294,
+      "src": "KELOLAND.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUXNoWlJrdDBDdTZTU3l0Vlg4SUtZeE9GaFZRaEp2NVZwSVc2OUdoY1JzOGJVajlTeXhjVVBoS29xaUFuS01ZUW9JeU80MU9iUlhhWnJEZVJ1ajE5dzFvWjFRT3Z6WG9hdm10ampsNE04d01QLWdPcmkwaFpFZGpLR3p5VzI2WTJjcm5pVTZvdlVLbE1aZFo5MlJvelgwM0NsS3VjYUY3OTRLOXczNDJvVFE0d9IBuAFBVV95cUxNN1JMN002VFZGTC1YQy1USnFBc1BGNno5cDNEb3VPZ1BYS0R5QXZ2Y2VMWjFlSjhkMTd5R1BVVXVwSEZKY0Z5QWwtcW0zYVh6M0I3V2c3Qno1Y0QyWG4yajNmeEFOVFp1UHVpTmFONE56eGt0Z0xnU3RYR2FLcHFpT21oWUMwZzcxVFZYUmxBaTFIdVFqd0ROUVI1dXRuUDhjNkFndm1SMUVrMWdpTXNlREJDUTdhcldH?oc=5",
+      "sources": 1,
+      "county": "Minnehaha County",
+      "signals": {
+        "repeat": {
+          "prior": 1,
+          "first": "2026-12-19",
+          "window_days": 7
+        }
+      }
+    },
+    {
+      "id": 2242,
+      "country": "United States",
+      "date": "2026-12-21",
+      "school": "Sioux Falls business",
+      "city": "Sioux Falls",
+      "state": "South Dakota",
+      "sector": "Workplace",
+      "type": "Bomb Threat",
+      "response": null,
+      "outcome": "Arrest made",
+      "cluster": "Sioux Falls bomb threat Dec 2026",
+      "notes": "Man facing terroristic threat charge after bomb threat at Sioux Falls business",
+      "lat": 43.5476,
+      "lng": -96.7294,
+      "src": "Dakota News Now",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTFAyMGR0TF9NU0xTOXYtQVJuaUt3NGNFWmlWRXBnNkhhZU14VElVYjhydlg5TkVuTnZkNEZkOHNBVFVzd1BWWkk5c1NNLUhJXzlmeEZBbWZFOUg4NWdEbHU5aG43VzdudWRIYTFyWEpHdEphdWhNR1Q3MkNVVnFHZzZhQ0RYLUg3YkFLUFFGSGtIbUV1eGxTYVVoZ0FVOFFFd0FtV09YSHoySmVGdnhqTVY5bGVIb1hp?oc=5",
+      "sources": 1,
+      "county": "Minnehaha County",
+      "signals": {
+        "repeat": {
+          "prior": 1,
+          "first": "2026-12-19",
+          "window_days": 7
+        }
+      }
+    },
     {
       "id": 2238,
       "country": "United States",
@@ -70,24 +184,51 @@
       }
     },
     {
-      "id": 2240,
+      "id": 2248,
       "country": "United States",
       "date": "2026-12-20",
-      "school": "Palm Beach International Airport",
-      "city": "Miami",
+      "school": "Flagler Express",
+      "city": "West Palm Beach",
       "state": "Florida",
       "sector": "Transit",
       "type": "Suspicious Package / Mail",
       "response": null,
       "outcome": "Under investigation",
-      "cluster": "Miami airport unattended bag 2026-12-20",
-      "notes": "Unattended bag reported at airport curbside, Miami FL",
-      "lat": 25.7742,
-      "lng": -80.1936,
+      "cluster": "Flagler Express unattended bag 2026-12-20",
+      "notes": "Unattended bag reported near Flagler Express, West Palm Beach FL",
+      "lat": 26.7154,
+      "lng": -80.0533,
       "src": "NewsBreak: Local News & Alerts",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaFhERTFnR0ZKbUFUMXJLUjY3WGgxbXlldTNJYTdUNm0tdUI0Q2hVSW82N1pqSlIwR2N6aEdGWnE0ejNHRGlxRHpRMXB2WHQ3UmkxTy0yVG9vMHJPQUxJVFNCZkJhNVI1cUdWSVpDOG5vcXp2bzI4cUd2dG9qdWNFelEtLURnak9KYU55eWZQN0kxUnJpSmJnTXphTUZfaWpISkViakVnNG9fY2k5NWFkbWNXYVYtdw?oc=5",
-      "sources": 2,
-      "county": "Miami-Dade County"
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWkRfdVFIemo3UFRFZzItVFhMUnlJdG1SSk5XZkY0SW5senZ4dmYyTFd5LUltcHJ4SWhuRFFJRm01Tk1oSWt6dUlrR1pqTzJiTDZUeF9BcTBQQTVHckZsTnZjc29RTFFDcFY5UThJOElxZjBzX05xdW5aTndab1hUQ1pneDFWMmUtaXBhLUlvYnBvaXBQRDlNUmJEWGZiTXc4cVphYXp4a3VBa1NjaTNzSHFncC1BQ2VRTFNnd09JVVd2bTQ?oc=5",
+      "sources": 1,
+      "county": "Palm Beach County"
+    },
+    {
+      "id": 2245,
+      "country": "United States",
+      "date": "2026-12-20",
+      "school": "Boca High School",
+      "city": "Boca Raton",
+      "state": "Florida",
+      "sector": "K-12",
+      "type": "Bomb Threat",
+      "response": null,
+      "outcome": "Resolved \u2013 no cause found",
+      "cluster": "Boca High bomb threat 2026-12-20",
+      "notes": "Police respond to Boca High after bomb threat call, nothing suspicious found",
+      "lat": 26.3587,
+      "lng": -80.0831,
+      "src": "cw34.com",
+      "url": "https://news.google.com/rss/articles/CBMinANBVV95cUxPVnhoeGFURnJ0QTlRQVNHYWtCQTJFRjl6TnF0XzluMVZuLU4wZzkyc1RpWGRmbUdmVmJwYk1VQ2NTUTZhdTh2ZjROS09NeDd5VEhVdUFhSlpFcE9GaHFHMzBQdF9NUnFQNmFndXFFeVZMa211Z181dDNtakduU2dsc3R1ZF9fNldUU3gwM25DVTY2T24xTmwtYV9HWkh4M1d2MTVydVZYdE92VG9Qc041Nzc4aEg5S3VYSDc1eUVISHFhb0RiT1ltUklyRE1QZGY0LU5FZjdXVUxGTXhrTzdnMWFHaGJ0dWQ3THBPQWlvWFdhZGN5VTYzMFVLUzdfYVFkZ2MyWGZUSDFlSHpicUpxemhDeDJ4UjVYbHpQcE1TcHBKUm1pWEh6UmFOX3dVYUZQSXdmSFpFb01uWlU1LTNneFJFbWR6eDN4dzJYVERoX09UcXpLeER6Y3lQQzhsdXBIY1NkVVBQQnlCOG9MWXVlaWtqMVBnMGJ5b1VvMjViaXRvUlNQcnpKZG8xdnZNQW5rTE9iMTRpY1YzeE1N?oc=5",
+      "sources": 1,
+      "county": "Palm Beach County",
+      "signals": {
+        "repeat": {
+          "prior": 1,
+          "first": "2026-12-16",
+          "window_days": 7
+        }
+      }
     },
     {
       "id": 2236,
@@ -190,6 +331,46 @@
       "county": "Metro Vancouver Regional District"
     },
     {
+      "id": 2249,
+      "country": "United States",
+      "date": "2026-12-19",
+      "school": "Houston Airport",
+      "city": "Houston",
+      "state": "Texas",
+      "sector": "Transit",
+      "type": "Suspicious Package / Mail",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Houston airport unattended bag 2026-12-19",
+      "notes": "Unattended bag reported at airport terminal, Houston TX",
+      "lat": 29.7589,
+      "lng": -95.3677,
+      "src": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRy03ZXNrS1hKZlp1TE5hTURaaUNKTDNXS3pOVk5wNk1LTEdUb184RE5RaURZWTRINzJZZEo5X2c0SWUzOC02dG9GNHpXQklRRGhXOTNiM0pHV1pFeVg4QXBpaDR3TExoYnZhczhacXpsZkVUMlBlVjhia1BySnM5anB6ZWRjNWZJQkM4bW5ZdGlfNlhPMkt2clJITUxNSEpYeFQ1ZzV2UTNfaDFkQWdpLVpEWEk2LXN1?oc=5",
+      "sources": 1,
+      "county": "Harris County"
+    },
+    {
+      "id": 2246,
+      "country": "United States",
+      "date": "2026-12-19",
+      "school": "Foundation Park",
+      "city": "Sioux Falls",
+      "state": "South Dakota",
+      "sector": "Venue",
+      "type": "Bomb Threat",
+      "response": null,
+      "outcome": "Arrest made",
+      "cluster": "Foundation Park bomb threat, Sioux Falls, 2026-12-19",
+      "notes": "Sioux Falls man charged after making bomb threat at Foundation Park, police say",
+      "lat": 43.5476,
+      "lng": -96.7294,
+      "src": "Sioux Falls Live",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdnhWZi1veVU0dHMzekpCLTdYREFZNHRDZFpHUVVGOUhrMU1Db250N3p1b0hwcmllZFprai1jb1U3RHZRNjk0d1dKNE9UTHo5MFpJS016NXF6OU8wcjlCMWJ2MnFnVENkOThFY2IzTmtZNzNiaDJrSE44RURVRUNHQW9iMG52dTlVUjE4V1hyVEFIS014WVZJTm5KZS1GMEpoMGYtRjh6My1naE8tNEUyMHF4Q2xSdGx4Nlk1U1p4RDVDSTVU?oc=5",
+      "sources": 1,
+      "county": "Minnehaha County"
+    },
+    {
       "id": 2241,
       "country": "United States",
       "date": "2026-12-19",
@@ -206,8 +387,28 @@
       "lng": -84.3898,
       "src": "NewsBreak: Local News & Alerts",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOY2o2bTR1bERSbXkyTEV1U1NVOFlLNS03VURXRF8tXy1yanRjOENPb3FUU0JwVzNpbXl6V1NDTFZXbGhrdWNHcjF0VUtTSGZUTGtxeWJfdGpUUzBaU0k5VEkwblhiRm9QN3ZkQmFuTjFFVjVUbDlXdGdENzhJcWZGUW1PZjQ0SldoaHgxTlRzZlJReWt0LXJxYlQ3M3lUUHR0Ty1tZWRuTVNVa3lnRUpBRi0ydUs3aEhScldyRg?oc=5",
-      "sources": 1,
+      "sources": 4,
       "county": "Fulton County"
+    },
+    {
+      "id": 2240,
+      "country": "United States",
+      "date": "2026-12-19",
+      "school": "Palm Beach International Airport",
+      "city": "Miami",
+      "state": "Florida",
+      "sector": "Transit",
+      "type": "Suspicious Package / Mail",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Miami airport unattended bag 2026-12-20",
+      "notes": "Unattended bag reported at airport curbside, Miami FL",
+      "lat": 25.7742,
+      "lng": -80.1936,
+      "src": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaFhERTFnR0ZKbUFUMXJLUjY3WGgxbXlldTNJYTdUNm0tdUI0Q2hVSW82N1pqSlIwR2N6aEdGWnE0ejNHRGlxRHpRMXB2WHQ3UmkxTy0yVG9vMHJPQUxJVFNCZkJhNVI1cUdWSVpDOG5vcXp2bzI4cUd2dG9qdWNFelEtLURnak9KYU55eWZQN0kxUnJpSmJnTXphTUZfaWpISkViakVnNG9fY2k5NWFkbWNXYVYtdw?oc=5",
+      "sources": 8,
+      "county": "Miami-Dade County"
     },
     {
       "id": 2234,
@@ -402,6 +603,26 @@
           "window_days": 7
         }
       }
+    },
+    {
+      "id": 2250,
+      "country": "United States",
+      "date": "2026-12-18",
+      "school": "Gerald R. Ford International Airport",
+      "city": "Grand Rapids",
+      "state": "Michigan",
+      "sector": "Transit",
+      "type": "Suspicious Package / Mail",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Grand Rapids airport unattended backpack 2026-12-18",
+      "notes": "Unattended backpack reported at airport information area, Grand Rapids MI",
+      "lat": 42.9632,
+      "lng": -85.6679,
+      "src": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNFJWczBfcVJSVEFYM1UyVXN1MXNHai15bEJxdlJkN3RoM2xPVnh5cUF4X3UyWENTaE5VRm9IbGVGenNMNHFYajduemcxakhIRlFpU3lia0Z1ZXVfNzVGRGpTQVVmODYwaTBPTlJhUWZuUVlYUzlvWi1YbVVYWEFkeTFNUUhacnpjSFgtWXdsbGNCTW4yRXc3MGdqQ3NjbHo3b1pELVh4VXMtQUlnSUlxRjR4dFhlQ0wwWG9ncVpPc1JNLVFYT0xkTnUwaVU3Ukk?oc=5",
+      "sources": 1,
+      "county": "Kent County"
     },
     {
       "id": 2239,
@@ -29400,6 +29621,26 @@
         ]
       },
       {
+        "county": "Palm Beach County",
+        "region": "Florida",
+        "country": "United States",
+        "events": 2,
+        "dates": [
+          "2026-12-16",
+          "2026-12-20"
+        ]
+      },
+      {
+        "county": "Minnehaha County",
+        "region": "South Dakota",
+        "country": "United States",
+        "events": 2,
+        "dates": [
+          "2026-12-19",
+          "2026-12-21"
+        ]
+      },
+      {
         "county": "Capitol Planning Region",
         "region": "Connecticut",
         "country": "United States",
@@ -29425,25 +29666,25 @@
       "to": "2026-12-20",
       "days": 14,
       "hoax": {
-        "total": 83,
-        "bomb": 59,
+        "total": 85,
+        "bomb": 61,
         "swatting": 24,
-        "schools": 50,
+        "schools": 51,
         "by_sector": {
-          "K-12": 42,
+          "K-12": 43,
           "Retail": 9,
           "Higher Ed": 8,
           "Other": 6,
-          "Venue": 4,
+          "Venue": 5,
           "Government": 4,
           "Worship": 4,
           "Healthcare": 4,
           "Transit": 1,
           "Workplace": 1
         },
-        "states": 28,
+        "states": 29,
         "confirmed_hoax": 22,
-        "arrests": 3,
+        "arrests": 4,
         "under_investigation": 53,
         "per_day": {
           "2026-12-07": 9,
@@ -29458,8 +29699,8 @@
           "2026-12-16": 7,
           "2026-12-17": 6,
           "2026-12-18": 5,
-          "2026-12-19": 5,
-          "2026-12-20": 3
+          "2026-12-19": 6,
+          "2026-12-20": 4
         },
         "per_day_schools": {
           "2026-12-07": 7,
@@ -29475,24 +29716,24 @@
           "2026-12-17": 3,
           "2026-12-18": 3,
           "2026-12-19": 1,
-          "2026-12-20": 1
+          "2026-12-20": 2
         }
       },
       "suspicious_mail": {
-        "total": 12,
+        "total": 15,
         "government": 2
       }
     }
   },
   "last_run": {
-    "ingested": 137,
-    "skipped_seen": 107,
-    "recognized": 6,
-    "new": 5,
+    "ingested": 139,
+    "skipped_seen": 103,
+    "recognized": 20,
+    "new": 10,
     "updated": 0,
-    "rejected": 23,
+    "rejected": 15,
     "errors": 0,
-    "attempted": 30,
+    "attempted": 36,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -29508,7 +29749,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 51
+        "items": 54
       },
       {
         "edition": "GB:en",
@@ -29522,7 +29763,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 51
+        "items": 53
       },
       {
         "edition": "CA:en",
@@ -29536,10 +29777,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 50
+        "items": 53
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-21T15:14:05.514718Z"
+    "ran_at": "2026-12-21T22:39:30.612371Z"
   }
 }
