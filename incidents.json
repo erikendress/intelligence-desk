@@ -1,7 +1,54 @@
 {
-  "generated": "2026-12-20T23:33:13.739707Z",
-  "count": 1433,
+  "generated": "2026-12-21T05:37:32.318907Z",
+  "count": 1435,
   "incidents": [
+    {
+      "id": 2235,
+      "country": "United States",
+      "date": "2026-12-21",
+      "school": "American Legion",
+      "city": "Vernon",
+      "state": "Connecticut",
+      "sector": "Other",
+      "type": "Swatting / Active-Shooter Hoax",
+      "response": null,
+      "outcome": "Confirmed hoax",
+      "cluster": "Vernon American Legion active shooter report Dec 2026",
+      "notes": "Report of active shooter at American Legion in Vernon unsubstantiated",
+      "lat": 41.8383,
+      "lng": -72.4663,
+      "src": "WTNH.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNUJxR1gzSmxkSnNkbFlwTlkyR2s0Y2xaS0dZVWM0cERZZ2czMkNNOGNHWjY5Qk5QVTB0UnBlNERaSVYyQmFXWmExWnQ1cW9tTlBZQVlCRXFEV0FfeVV3ZTZCcjJ2LTVnelhYellnUTc4dnZxZG1maWgzcXJUVVhNT0RMOVVvV0FWLXBYU0F2RXUzQmRENWhYSXV5dUhOMWg2TkJUbFE4ell4bTIwYkUwaVFHVG84ZWvSAbwBQVVfeXFMT0xnTzBfSG80WGtkVG9HZkFaOUJlWnpveEt3MzF1QW9aYVVBVkdVblFfS0hKbUY5dV8wblZDemZ5S0RQRVk2dlJNTUFaRVFqSDRqTDQyS0h1dlI1a1ZaeDM5UUZFb1doOVV0Zks2TTNMZGNvUnQ2c2l5UFVmSE03RUliaDhYUXpKc1p3T01YTWE1MmQxcjd3a1dTa09jWVRtek5pTS1EUWpOWU54dTl5QXlSbWZObXF3YklZNnY?oc=5",
+      "sources": 1,
+      "county": "Capitol Planning Region",
+      "signals": {
+        "repeat": {
+          "prior": 1,
+          "first": "2026-12-18",
+          "window_days": 7
+        }
+      }
+    },
+    {
+      "id": 2236,
+      "country": "United States",
+      "date": "2026-12-20",
+      "school": "Columbia University",
+      "city": "New York",
+      "state": "New York",
+      "sector": "Higher Ed",
+      "type": "Bomb Threat",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Columbia University bomb threat 2026-12-20",
+      "notes": "Police respond to reported bomb threat at Columbia University",
+      "lat": 40.7127,
+      "lng": -74.006,
+      "src": "Global News",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTDVWREtkaEE5dVNGNk96SWtvdHBtZUk4RkVHbEFKV2tmaE16ODFNVnlsUkprRGdMWWVfQjNJSk5Rb0tOb2xQN0p2X1VsZ0JyNVE3ZVpqZ0M5RERMVDkybGYxTHRnSDZRMXVsa2pmMDlXS0tKRFMxZUZ3dnNVVjZDdEp3?oc=5",
+      "sources": 1,
+      "county": "New York"
+    },
     {
       "id": 2233,
       "country": "United States",
@@ -10796,14 +10843,7 @@
       "src": "London Now",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbWRfWDJRcTdZOTcyWlc0WDRuSHFqZmtlVkMzQk1oU2dPeWVIOXIxQ3N3MEtVRkVBOWUyMGVUTUFrclBWMFNzYWhnLVZvcGIxX1JqSXdtNGozZU43eEtxR1ZjbE9jSU50RkNUUl9CZjdqTmJNTW9qN2tCMnVJYXBVQ0FUWGdOQXpFRUp3c1FiOC1EdkVGWWZFdEw3S0NiMWdvNVZfcFV3Y3I4UQ?oc=5",
       "sources": 1,
-      "county": null,
-      "signals": {
-        "wave": {
-          "key": "2026-11-05|United Kingdom|England",
-          "counties": 3,
-          "events": 4
-        }
-      }
+      "county": null
     },
     {
       "id": 1714,
@@ -10843,14 +10883,7 @@
       "src": "Lancashire Telegraph",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcW9TdVlvM3pPeGpfQXBOYkFwSzRldzJncnczT3FsM19RdUVIMzVSQzFiX0JRMnNWaXNGVFNZYnVrQUVrSXg5QktxaGE1QjhnUy1ITzBHZ0RPQ0xCQkZkNVFwN0d4Ym1xZm10X2wtTEpoLXBZSnRnTkI5MDk0QzYwajRZNldDR0JIR2dKellxMTBvOFVEMjQ5bW5nM0NhM2MzR1lLQ3JpMkk?oc=5",
       "sources": 1,
-      "county": "Greater Manchester",
-      "signals": {
-        "wave": {
-          "key": "2026-11-05|United Kingdom|England",
-          "counties": 3,
-          "events": 4
-        }
-      }
+      "county": "Greater Manchester"
     },
     {
       "id": 1712,
@@ -10870,14 +10903,7 @@
       "src": "Colchester Gazette",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVk01dU9RSkdFbmVkYURkZDJBS2UyVVd4TEI1SGNYUTBWcXBJLXlIbjZURnRfVUc2YzBkaVZ1bWlpdGJQeGs1UkRNZE1aeklCX1lpbTVwaDcxX1haY1FYVjhSanVNa2t3aUZHNzI2SENNOHFvNnhaNjNVaGkySG54OTBsaUdVVkdqS29HUFo4MDViYkxrVURvemF2aGt2VEE?oc=5",
       "sources": 2,
-      "county": "Essex",
-      "signals": {
-        "wave": {
-          "key": "2026-11-05|United Kingdom|England",
-          "counties": 3,
-          "events": 4
-        }
-      }
+      "county": "Essex"
     },
     {
       "id": 1711,
@@ -10897,14 +10923,7 @@
       "src": "Rayo",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdGFuV0hKZ2NqWUtBLU02SDFFMHI0T3I3TWttMU9sbnpjdkszdWg3TmswMkFuUGtxZXhDb2NzdVJBTDF6bGlqUTdvVFJPSW9CNXZyQl9ZUVBGT25HQzFoRnVINldTX1hEZFAyWEhyYkE2eWx1d2cyQ3lyYnN5ckMzUnlGb3g0S2FnaEtETDZJNVBSSVRrWHhSaGZRelhzY3dBazlhRkRLQTFxYS1ROTFTVlJpZWlIUQ?oc=5",
       "sources": 3,
-      "county": "West Midlands",
-      "signals": {
-        "wave": {
-          "key": "2026-11-05|United Kingdom|England",
-          "counties": 3,
-          "events": 4
-        }
-      }
+      "county": "West Midlands"
     },
     {
       "id": 1710,
@@ -29169,7 +29188,7 @@
   ],
   "signals": {
     "version": "1",
-    "computed": "2026-12-20",
+    "computed": "2026-12-21",
     "definitions": {
       "repeat": "another hoax threat in the same county within the prior 7 days (~2x base rate; usually a local serial offender)",
       "wave": "same-day hoax threats in 3+ counties of one state (remote-caller sweep)",
@@ -29218,26 +29237,6 @@
         "dates": [
           "2026-12-08",
           "2026-12-10"
-        ]
-      },
-      {
-        "county": "Santa Clara County",
-        "region": "California",
-        "country": "United States",
-        "events": 2,
-        "dates": [
-          "2026-12-06",
-          "2026-12-11"
-        ]
-      },
-      {
-        "county": "South Central Connecticut Planning Region",
-        "region": "Connecticut",
-        "country": "United States",
-        "events": 2,
-        "dates": [
-          "2026-12-06",
-          "2026-12-14"
         ]
       },
       {
@@ -29299,6 +29298,16 @@
           "2026-12-16",
           "2026-12-19"
         ]
+      },
+      {
+        "county": "Capitol Planning Region",
+        "region": "Connecticut",
+        "country": "United States",
+        "events": 2,
+        "dates": [
+          "2026-12-18",
+          "2026-12-21"
+        ]
       }
     ],
     "stacked_recent": [
@@ -29312,32 +29321,31 @@
     ],
     "headline": {
       "country": "United States",
-      "from": "2026-12-06",
-      "to": "2026-12-19",
+      "from": "2026-12-07",
+      "to": "2026-12-20",
       "days": 14,
       "hoax": {
         "total": 83,
         "bomb": 59,
         "swatting": 24,
-        "schools": 51,
+        "schools": 50,
         "by_sector": {
-          "K-12": 44,
-          "Retail": 8,
-          "Higher Ed": 7,
-          "Other": 5,
+          "K-12": 42,
+          "Retail": 9,
+          "Higher Ed": 8,
+          "Other": 6,
           "Venue": 4,
           "Government": 4,
           "Worship": 4,
           "Healthcare": 4,
-          "Transit": 2,
+          "Transit": 1,
           "Workplace": 1
         },
-        "states": 27,
+        "states": 28,
         "confirmed_hoax": 22,
         "arrests": 3,
         "under_investigation": 53,
         "per_day": {
-          "2026-12-06": 3,
           "2026-12-07": 9,
           "2026-12-08": 6,
           "2026-12-09": 12,
@@ -29350,10 +29358,10 @@
           "2026-12-16": 7,
           "2026-12-17": 6,
           "2026-12-18": 5,
-          "2026-12-19": 5
+          "2026-12-19": 5,
+          "2026-12-20": 3
         },
         "per_day_schools": {
-          "2026-12-06": 2,
           "2026-12-07": 7,
           "2026-12-08": 4,
           "2026-12-09": 8,
@@ -29366,7 +29374,8 @@
           "2026-12-16": 5,
           "2026-12-17": 3,
           "2026-12-18": 3,
-          "2026-12-19": 1
+          "2026-12-19": 1,
+          "2026-12-20": 1
         }
       },
       "suspicious_mail": {
@@ -29376,14 +29385,14 @@
     }
   },
   "last_run": {
-    "ingested": 140,
-    "skipped_seen": 127,
-    "recognized": 5,
-    "new": 3,
+    "ingested": 134,
+    "skipped_seen": 123,
+    "recognized": 2,
+    "new": 2,
     "updated": 0,
-    "rejected": 7,
+    "rejected": 8,
     "errors": 0,
-    "attempted": 13,
+    "attempted": 11,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -29399,7 +29408,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 49
+        "items": 45
       },
       {
         "edition": "GB:en",
@@ -29413,7 +29422,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 48
+        "items": 44
       },
       {
         "edition": "CA:en",
@@ -29427,10 +29436,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 49
+        "items": 45
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-20T23:33:13.723351Z"
+    "ran_at": "2026-12-21T05:37:32.298860Z"
   }
 }
