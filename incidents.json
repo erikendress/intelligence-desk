@@ -1,7 +1,47 @@
 {
-  "generated": "2026-12-21T05:37:32.318907Z",
-  "count": 1435,
+  "generated": "2026-12-21T15:14:05.531012Z",
+  "count": 1440,
   "incidents": [
+    {
+      "id": 2238,
+      "country": "United States",
+      "date": "2026-12-21",
+      "school": "Valley Children's Hospital",
+      "city": null,
+      "state": null,
+      "sector": "Healthcare",
+      "type": "Credible Threat",
+      "response": "Lockdown",
+      "outcome": "Resolved \u2013 no cause found",
+      "cluster": "Valley Children's Hospital lockdown 2026-12-21",
+      "notes": "Lockdown lifted after no threat found at Valley Children's Hospital",
+      "lat": null,
+      "lng": null,
+      "src": "kmph.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQXzVQOHJRcDZLR3VySVVZZHFHSGJ6Sm9zbUxONnM5emJJU2YwWUZJOWlMYlZXanBCUEhSR0Mwd3FTNnRQbS01aVp6aHZiX2ppbE9fYlYxUUcya0dNMC1MV2JsVlBqbkMtbGtxVlJjNEsyeE1VMDhFSVQ5d2k5cVZ1Unl3UWp6Ri1ILVFIY19NSDctSkw4SkhpZnAwajdlc2dKdTBIUWo5TWdoampvNGl3?oc=5",
+      "sources": 1,
+      "county": null
+    },
+    {
+      "id": 2237,
+      "country": "United States",
+      "date": "2026-12-21",
+      "school": "Venue in Vernon",
+      "city": "Vernon",
+      "state": "Missouri",
+      "sector": "Venue",
+      "type": "Swatting / Active-Shooter Hoax",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Vernon swatting incident 2026-12-21",
+      "notes": "'Swatting' Call About 'Hostage Situation' Interrupts Birthday Party At Venue In Vernon",
+      "lat": null,
+      "lng": null,
+      "src": "Patch",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONzJId2ZRVmxlOUtNcTctN1ZTN0lvRjZISzExZFJ0YTFvdHBGVFlHVUV2RVRtSVctbDNYNjUzM3NMcUYwZXpyb2trb2dXMEU0U0JKRkpob1VSWGtMN3VWMXRoWE05dUZDbV94X3NyS3FUVmI4YWVwczFMZmt1RmdPNFg2QTdZV281RWdTd0pTSmhfVE1qYlJ4bTQ0YlpOQTNFbnNpdy1adUdNY0XSAcwBQVVfeXFMTWMwYmJ6c0paSFN3TXFPcTB1Z19uTVhfMVBZYVdwdHR6VHdVSEJBa0JKZnJRZkF3WGpKRmxPajBZTjNWSTJaZ3Y2aTcyUF85bXpneW80Z3NNVFY5QkgyOXAzaW4xSXdRdDhuODl5NTlEUk4tYzU0ZzIzc1BpZnpsUk1uMWZudlBWRU4zNmswN3lZT3VoTlA4UmxSbFU3bjUwWGUxLXd2OUsya1hVeFNUd3M1ckZDdjJOZHBTT09RYnZjcEdvQi13QmlsTDJU?oc=5",
+      "sources": 1,
+      "county": null
+    },
     {
       "id": 2235,
       "country": "United States",
@@ -28,6 +68,26 @@
           "window_days": 7
         }
       }
+    },
+    {
+      "id": 2240,
+      "country": "United States",
+      "date": "2026-12-20",
+      "school": "Palm Beach International Airport",
+      "city": "Miami",
+      "state": "Florida",
+      "sector": "Transit",
+      "type": "Suspicious Package / Mail",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Miami airport unattended bag 2026-12-20",
+      "notes": "Unattended bag reported at airport curbside, Miami FL",
+      "lat": 25.7742,
+      "lng": -80.1936,
+      "src": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaFhERTFnR0ZKbUFUMXJLUjY3WGgxbXlldTNJYTdUNm0tdUI0Q2hVSW82N1pqSlIwR2N6aEdGWnE0ejNHRGlxRHpRMXB2WHQ3UmkxTy0yVG9vMHJPQUxJVFNCZkJhNVI1cUdWSVpDOG5vcXp2bzI4cUd2dG9qdWNFelEtLURnak9KYU55eWZQN0kxUnJpSmJnTXphTUZfaWpISkViakVnNG9fY2k5NWFkbWNXYVYtdw?oc=5",
+      "sources": 2,
+      "county": "Miami-Dade County"
     },
     {
       "id": 2236,
@@ -128,6 +188,26 @@
       "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxPTjhISVF6VzRPTndGTm45bVJVdkZ6T1E2VXF6RVJ1cGVBR1BMMlBIMVdnV1NQQTFMLWh2LVZ0NERoa1c5ZXBXMzl4OFZWNG9MYVNEcGxwVGZna29yQmJOXzJzdURaZ0FPaUhVZE9lSW5GQTYyUEdpQzg5NnlUTVNwREdBaTd3a0QyT0p0STI5ekFtMGFqUVhJZl9TV2lwdV8zMFZ3THZYM1hUYzJfMzdaTS1mN1NZQzdjd1lHRjlnZHY0aTFFU0h3T0taR0JGQnBLM2R2VjZQaDRMVXNHMjN4cU05aGR0ZkJmcldWSm1pNnJNSUJiUHVCQXhQQkVGNFpVM0F2cEk0UVVWRjR6RmVIbHZXTUwySnl2ZUJYWmxGRy1xdHA2cDdsS1I4X2lUOHFIdUFKUnlFcXdrMEF5eUd0aXdra21Fa29namdEdWMxcFdRNWhUMnRKSGNoMmRrYXNVYmcwQVIxQWJoZi0xMXAtWWxYbE43OUpMeWk2Qkt6a19uYnFMUTZmaGVXUjQ0MTM5aHh1bnBmNFFoREhtS2N0eTZBcG9qa3p6a2tKRHVCTU9BSFFz?oc=5",
       "sources": 1,
       "county": "Metro Vancouver Regional District"
+    },
+    {
+      "id": 2241,
+      "country": "United States",
+      "date": "2026-12-19",
+      "school": "Hartsfield-Jackson Atlanta International Airport",
+      "city": "Atlanta",
+      "state": "Georgia",
+      "sector": "Transit",
+      "type": "Suspicious Package / Mail",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Atlanta airport unattended bag 2026-12-19",
+      "notes": "Unattended black bag reported on airport train, Atlanta GA",
+      "lat": 33.7545,
+      "lng": -84.3898,
+      "src": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOY2o2bTR1bERSbXkyTEV1U1NVOFlLNS03VURXRF8tXy1yanRjOENPb3FUU0JwVzNpbXl6V1NDTFZXbGhrdWNHcjF0VUtTSGZUTGtxeWJfdGpUUzBaU0k5VEkwblhiRm9QN3ZkQmFuTjFFVjVUbDlXdGdENzhJcWZGUW1PZjQ0SldoaHgxTlRzZlJReWt0LXJxYlQ3M3lUUHR0Ty1tZWRuTVNVa3lnRUpBRi0ydUs3aEhScldyRg?oc=5",
+      "sources": 1,
+      "county": "Fulton County"
     },
     {
       "id": 2234,
@@ -322,6 +402,26 @@
           "window_days": 7
         }
       }
+    },
+    {
+      "id": 2239,
+      "country": "United Kingdom",
+      "date": "2026-12-18",
+      "school": "Glasgow Irn-Bru Carnival",
+      "city": "Glasgow",
+      "state": "Scotland",
+      "sector": "Venue",
+      "type": "Credible Threat",
+      "response": "Evacuation",
+      "outcome": "Under investigation",
+      "cluster": "Glasgow Irn-Bru Carnival ride incident 2026-12-18",
+      "notes": "evacuated after 'number of people' injured on ride",
+      "lat": 55.8612,
+      "lng": -4.2502,
+      "src": "Daily Record",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcTcwZlJabXdkNWppQS1WN19CUjlVZGlETkFrUkNta25IZVE2b2g1UERkcnEzYlZ3SVJWQmtYV0VuNGc2djllTURYSlNrMmM0ZkFyWXNUUDBnczVmNTFncGpodnMyR28ycWs0X3cwa3JYUjgxYkRxdGRQVkFzdThRblBlQjUtRVpVTG5mNzNrMkhVQlpI0gGaAUFVX3lxTE13amhLUnhidjN5ZnllTEp4TWFmQkk0bG1ja1hWU1IxcXJ0SU4wZ1V5WE5FbTlIMmVxc1FNRHNSdkVZcFhCMXAwQkYwamJWaUdXQU1STnRKcW5JaksyNHZQSG0tM2NRelRYZDZTTG5lNHItRHljWG8xbmMwRUNZM0VjLXVLQ1htZDdNcFlpakJ1dVIta1NKYnRvZ1E?oc=5",
+      "sources": 1,
+      "county": "Glasgow City"
     },
     {
       "id": 2229,
@@ -29379,20 +29479,20 @@
         }
       },
       "suspicious_mail": {
-        "total": 10,
+        "total": 12,
         "government": 2
       }
     }
   },
   "last_run": {
-    "ingested": 134,
-    "skipped_seen": 123,
-    "recognized": 2,
-    "new": 2,
+    "ingested": 137,
+    "skipped_seen": 107,
+    "recognized": 6,
+    "new": 5,
     "updated": 0,
-    "rejected": 8,
+    "rejected": 23,
     "errors": 0,
-    "attempted": 11,
+    "attempted": 30,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -29408,7 +29508,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 45
+        "items": 51
       },
       {
         "edition": "GB:en",
@@ -29422,7 +29522,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 44
+        "items": 51
       },
       {
         "edition": "CA:en",
@@ -29436,10 +29536,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 45
+        "items": 50
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-21T05:37:32.298860Z"
+    "ran_at": "2026-12-21T15:14:05.514718Z"
   }
 }
