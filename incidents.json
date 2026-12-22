@@ -1,7 +1,87 @@
 {
-  "generated": "2026-12-22T11:37:46.167977Z",
-  "count": 1454,
+  "generated": "2026-12-22T19:18:49.052313Z",
+  "count": 1459,
   "incidents": [
+    {
+      "id": 2260,
+      "country": "United States",
+      "date": "2026-12-22",
+      "school": "Gerald R. Ford International Airport",
+      "city": "Grand Rapids",
+      "state": "Michigan",
+      "sector": "Transit",
+      "type": "Suspicious Package / Mail",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "GRR_unattended_bag_20261222",
+      "notes": "Unattended bag reported at airport security area, Grand Rapids MI",
+      "lat": 42.9632,
+      "lng": -85.6679,
+      "src": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQV0o0VU1nVVppZHBMaE54ZmVUb1hIVUVxZVZRalBCWGc0WlRSemk3eXZyQmVmaHdncGY2aE9sa0dxekRzdVlqdWhyVEFWLWlYejFybTVlTWE1LV9xTjZpbjR4aktRU2hFcDZ4RHlZOVhMTG53dWJNUUFGdTBjeEN2RkFwb3E0NkVldG1LdzRnVENBQ0swUjRXTXlQR09IcTZIMjVFaWdUQTgtVW1YWU1ZSlpBd09OT3VJcGhyYzdMRDBXZGYt?oc=5",
+      "sources": 1,
+      "county": "Kent County"
+    },
+    {
+      "id": 2259,
+      "country": "Canada",
+      "date": "2026-12-22",
+      "school": "Spruce Grove Tri Leisure Centre",
+      "city": "Spruce Grove",
+      "state": "Alberta",
+      "sector": "Venue",
+      "type": "Bomb Threat",
+      "response": "Closure",
+      "outcome": "Confirmed hoax",
+      "cluster": "Spruce Grove Tri Leisure Centre bomb threats",
+      "notes": "Second bomb threat at Spruce Grove Tri Leisure Centre deemed unfounded",
+      "lat": 53.5452,
+      "lng": -113.9035,
+      "src": "Yahoo News Canada",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4yTFF5X2I0T1lOeUUyeEU5OUxDZTBMNnUwcTl2ZHdDTkxVSVcxX1FJUFQxSU9uZ2tBYVhYQkVwdzdtakk3cGJldGxINDltQWg4dGItYnJzd0hNSnYyNU5tcjBfRjN0SWZ0MHBYWjlCOElIdkVpNVlKODIzU0c?oc=5",
+      "sources": 3,
+      "county": null
+    },
+    {
+      "id": 2257,
+      "country": "United States",
+      "date": "2026-12-22",
+      "school": "Jeffersonville AWS",
+      "city": "Jeffersonville",
+      "state": "Indiana",
+      "sector": "Workplace",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Resolved \u2013 no cause found",
+      "cluster": "Jeffersonville AWS bomb threat 2026-12-22",
+      "notes": "Crews clear Jeffersonville AWS site after bomb threat; bomb-detection teams find no viable threat",
+      "lat": null,
+      "lng": null,
+      "src": "Record Herald",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVlNCTmsxemxDMFcwLVhfMVZzMk82cGY2TVBMb2ZfbnkyODV1Q2ptVF9qODBHNV9vRllpQmJFMklMNTVodVUtNzRHRHZkNFRlX1JqYXhycmUzUTREVVp1SFRUU1FWS2Jrek9yMEZUOGhoLW5sc1U1b3F6UVJJM2tMU3I4ZnBmUms4TTJBTHZPLWRVLWItRXpNbmZrTzh2N3A2N3VtQ05qNHRJYUg1VWl4UzdEYU9mZDZkYmI3UEROVUpiNTh3NG9ZQ2ZCeXF4SGZORndn?oc=5",
+      "sources": 1,
+      "county": null
+    },
+    {
+      "id": 2256,
+      "country": "United States",
+      "date": "2026-12-22",
+      "school": "Kimberly Clark",
+      "city": null,
+      "state": null,
+      "sector": "Workplace",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Under investigation",
+      "cluster": "Kimberly Clark bomb threat 2026-12-22",
+      "notes": "Bomb threat causes evacuations at Kimberly Clark",
+      "lat": null,
+      "lng": null,
+      "src": "WRDW",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOb0Y5LWpnd3IwdVc3ZHpUVlNZTGY0dkFvX1JfN1NYNHlXTkJFbDhFckFVeEVNV2dhNVNjMVpmbmZlNHJ6YV85M0t2VWdramtYX2NtVFV4MHp6eW90ZWpiS3pNSXhMYnRsUDZaNkZXaXI4cXYweVlvdnpoS3BUVHRvVWlLeFrSAZgBQVVfeXFMUGRhVkdZNkxpbzRqYnpYN2dfM1U3MnFweTUzOFc0SlhtMnZDVDhKWDlSY3ZzNU02eG5penRad2htcF9xQWUtemNpQkd6SlJyZF9PQURNYVA3a3psNHNINF8zQ0ljNjdzbHptMzVGem5ndW9GVnBMZ0kwS3VQbWJVWnlrV2ozd0RESlJXUFE3LUFMZk4zYXFNNTU?oc=5",
+      "sources": 1,
+      "county": null
+    },
     {
       "id": 2255,
       "country": "United States",
@@ -21,6 +101,26 @@
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOERmSE9jakxBTkctekJTSmNvSFBYd2RGYUZFdl82MWdySkxidUFLaXA2SkNvTS1OS3NuZUNNOGVVNkZNM1c2VmpmRkZqZHZxQi1xYWRlTnd2dHRfWHNtRWtuMDViMXdqQWdpVmxmYW1rNWlvSnROWDdaeUZ0MHdlWWZOd3ZvTEhvUjdDRU8wUlpkZEZqX2V2TnRSOHZITExUMkhVWFZQUElTUEE2VWFkcEZhYk9vNjBUQ2c?oc=5",
       "sources": 1,
       "county": "Onondaga County"
+    },
+    {
+      "id": 2258,
+      "country": "United States",
+      "date": "2026-12-21",
+      "school": "Hurricane Hotel",
+      "city": null,
+      "state": null,
+      "sector": "Other",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Under investigation",
+      "cluster": "Hurricane_Hotel_bomb_threat_20261221",
+      "notes": "Hurricane hotel cleared after bomb threat call",
+      "lat": null,
+      "lng": null,
+      "src": "WOWK 13 News",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOXlyMlBmVkp3LTVPUGdyeVFveE04QlhDaW8ycXpCTkFMaElfWVh5aFltb3NwdGpGM0xzNmI0bFVvelJWUmt0bTJDeXYzRlMtMllHaFJNTU5VRWg1QWFZSWFpUXoxWFhDSjlTdEtZd2I4SFlMeHVGSFJEaU1INjY1S2E3dzFyMEZxMGNtRkh3?oc=5",
+      "sources": 1,
+      "county": null
     },
     {
       "id": 2253,
@@ -29708,15 +29808,15 @@
       "to": "2026-12-21",
       "days": 14,
       "hoax": {
-        "total": 81,
-        "bomb": 58,
+        "total": 82,
+        "bomb": 59,
         "swatting": 23,
         "schools": 45,
         "by_sector": {
           "K-12": 37,
           "Retail": 9,
           "Higher Ed": 8,
-          "Other": 7,
+          "Other": 8,
           "Venue": 5,
           "Government": 4,
           "Worship": 4,
@@ -29727,7 +29827,7 @@
         "states": 28,
         "confirmed_hoax": 19,
         "arrests": 5,
-        "under_investigation": 51,
+        "under_investigation": 52,
         "per_day": {
           "2026-12-08": 6,
           "2026-12-09": 12,
@@ -29742,7 +29842,7 @@
           "2026-12-18": 5,
           "2026-12-19": 6,
           "2026-12-20": 4,
-          "2026-12-21": 5
+          "2026-12-21": 6
         },
         "per_day_schools": {
           "2026-12-08": 4,
@@ -29768,61 +29868,61 @@
     }
   },
   "last_run": {
-    "ingested": 129,
-    "skipped_seen": 120,
-    "recognized": 1,
-    "new": 1,
+    "ingested": 127,
+    "skipped_seen": 99,
+    "recognized": 7,
+    "new": 5,
     "updated": 0,
-    "rejected": 8,
+    "rejected": 21,
     "errors": 0,
-    "attempted": 9,
+    "attempted": 28,
     "backfill": false,
     "gapfill": false,
     "routes": [
       {
         "edition": "US:en",
         "q": 0,
-        "route": "proxy",
-        "attempt": 9,
+        "route": "direct",
+        "attempt": 1,
         "items": 60
       },
       {
         "edition": "US:en",
         "q": 1,
-        "route": "proxy",
-        "attempt": 3,
-        "items": 48
+        "route": "direct",
+        "attempt": 1,
+        "items": 50
       },
       {
         "edition": "GB:en",
         "q": 0,
-        "route": "proxy",
-        "attempt": 5,
+        "route": "direct",
+        "attempt": 1,
         "items": 60
       },
       {
         "edition": "GB:en",
         "q": 1,
-        "route": "proxy",
-        "attempt": 3,
-        "items": 48
+        "route": "direct",
+        "attempt": 1,
+        "items": 50
       },
       {
         "edition": "CA:en",
         "q": 0,
-        "route": "proxy",
-        "attempt": 7,
+        "route": "direct",
+        "attempt": 1,
         "items": 60
       },
       {
         "edition": "CA:en",
         "q": 1,
-        "route": "proxy",
-        "attempt": 3,
-        "items": 48
+        "route": "direct",
+        "attempt": 1,
+        "items": 49
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-22T11:37:46.153763Z"
+    "ran_at": "2026-12-22T19:18:49.030126Z"
   }
 }
