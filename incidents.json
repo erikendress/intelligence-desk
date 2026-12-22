@@ -1,7 +1,27 @@
 {
-  "generated": "2026-12-22T03:56:04.635942Z",
-  "count": 1453,
+  "generated": "2026-12-22T11:37:46.167977Z",
+  "count": 1454,
   "incidents": [
+    {
+      "id": 2255,
+      "country": "United States",
+      "date": "2026-12-22",
+      "school": "Syracuse Hancock International Airport",
+      "city": "Syracuse",
+      "state": "New York",
+      "sector": "Transit",
+      "type": "Suspicious Package / Mail",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Syracuse_Hancock_unattended_bags_20261222",
+      "notes": "Unattended bags reported near airport restroom, Syracuse NY",
+      "lat": 43.0481,
+      "lng": -76.1474,
+      "src": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOERmSE9jakxBTkctekJTSmNvSFBYd2RGYUZFdl82MWdySkxidUFLaXA2SkNvTS1OS3NuZUNNOGVVNkZNM1c2VmpmRkZqZHZxQi1xYWRlTnd2dHRfWHNtRWtuMDViMXdqQWdpVmxmYW1rNWlvSnROWDdaeUZ0MHdlWWZOd3ZvTEhvUjdDRU8wUlpkZEZqX2V2TnRSOHZITExUMkhVWFZQUElTUEE2VWFkcEZhYk9vNjBUQ2c?oc=5",
+      "sources": 1,
+      "county": "Onondaga County"
+    },
     {
       "id": 2253,
       "country": "United States",
@@ -29748,61 +29768,61 @@
     }
   },
   "last_run": {
-    "ingested": 130,
-    "skipped_seen": 115,
-    "recognized": 4,
-    "new": 3,
+    "ingested": 129,
+    "skipped_seen": 120,
+    "recognized": 1,
+    "new": 1,
     "updated": 0,
-    "rejected": 10,
+    "rejected": 8,
     "errors": 0,
-    "attempted": 15,
+    "attempted": 9,
     "backfill": false,
     "gapfill": false,
     "routes": [
       {
         "edition": "US:en",
         "q": 0,
-        "route": "direct",
-        "attempt": 1,
+        "route": "proxy",
+        "attempt": 9,
         "items": 60
       },
       {
         "edition": "US:en",
         "q": 1,
-        "route": "direct",
-        "attempt": 1,
-        "items": 50
+        "route": "proxy",
+        "attempt": 3,
+        "items": 48
       },
       {
         "edition": "GB:en",
         "q": 0,
-        "route": "direct",
-        "attempt": 1,
+        "route": "proxy",
+        "attempt": 5,
         "items": 60
       },
       {
         "edition": "GB:en",
         "q": 1,
-        "route": "direct",
-        "attempt": 1,
-        "items": 49
+        "route": "proxy",
+        "attempt": 3,
+        "items": 48
       },
       {
         "edition": "CA:en",
         "q": 0,
-        "route": "direct",
-        "attempt": 1,
+        "route": "proxy",
+        "attempt": 7,
         "items": 60
       },
       {
         "edition": "CA:en",
         "q": 1,
-        "route": "direct",
-        "attempt": 1,
-        "items": 50
+        "route": "proxy",
+        "attempt": 3,
+        "items": 48
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-22T03:56:04.617125Z"
+    "ran_at": "2026-12-22T11:37:46.153763Z"
   }
 }
