@@ -1,7 +1,54 @@
 {
-  "generated": "2026-12-21T22:39:30.631566Z",
-  "count": 1450,
+  "generated": "2026-12-22T03:56:04.635942Z",
+  "count": 1453,
   "incidents": [
+    {
+      "id": 2253,
+      "country": "United States",
+      "date": "2026-12-21",
+      "school": "Windham High School",
+      "city": "Windham",
+      "state": "Connecticut",
+      "sector": "K-12",
+      "type": "Weapon / Intruder",
+      "response": "Shelter-in-place",
+      "outcome": "Resolved \u2013 no cause found",
+      "cluster": "Windham High School police investigation 2026-12-21",
+      "notes": "Police investigation near Windham High School ends peacefully, Windham schools lift shelter-in-place",
+      "lat": 41.6994,
+      "lng": -72.1578,
+      "src": "WFSB",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMWlqUmFQYlg3Q1dUNklLUHVQQ2pFZEpGQUZvWXZOdTkxa1FtS1pBTFpxelF4WnhLUnRZOTByVm5MaTNKTkhmRGtqUEV0cUlIR0N4NllWRVdvVUl6NlJEcnBuN0NyM2tuR2RXeHRBQ1JtVXU2dEwteGd6SXpBeFNVaW04ZEt5Q1pjZklySGFCb1lGamlDZFHSAaoBQVVfeXFMTzBNSmo2LXV2dHFMSnpSNVFhVHlhTEtlZFhubU52cWxvd2hxeTBfQXNta3VVanhZUmVnR0VGc29UUUY1QWhsRUFMMURMTFdrZGl2SEdWdUxWd0xBTk5OVm5yeUE3ZzlIOWV3X3ktQ1A1WjBkVGxnd3pzTVRyLS1MdXJCLUpKMkx1VFJjc0RkYXRxWEpXenptT2gxSkdKSllfRlJoendpOWFVTmc?oc=5",
+      "sources": 1,
+      "county": "Southeastern Connecticut Planning Region"
+    },
+    {
+      "id": 2252,
+      "country": "United States",
+      "date": "2026-12-21",
+      "school": "University of Maine",
+      "city": "Orono",
+      "state": "Maine",
+      "sector": "Higher Ed",
+      "type": "Bomb Threat",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "UMaine bomb threat Dec 2026",
+      "notes": "UMaine employee reportedly suspended following bomb threat",
+      "lat": 44.8836,
+      "lng": -68.6728,
+      "src": "The Portland Press Herald",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWGY4bXFRVkU5Y0tpQnV2SFFrSVhVTmx5VGZGeDFXTGxYM3pPbHdCWENYN053ejZLV0hKMGVSRngyT1VNMGZGNy1vQTgyZ1d3UzdOS1ZHYlU1VTNTSkF1dFNaN1Bwd1FNeUFhSHd6OC1PMTdhVGRsakh4MzRJQ3FKQjZVSlhUWGNzSXI2cGlXWVgyd2RONzNCczlUOHo3UUE?oc=5",
+      "sources": 1,
+      "county": "Penobscot County",
+      "signals": {
+        "repeat": {
+          "prior": 2,
+          "first": "2026-12-16",
+          "window_days": 7
+        }
+      }
+    },
     {
       "id": 2251,
       "country": "United States",
@@ -19,7 +66,7 @@
       "lng": -84.3898,
       "src": "NewsBreak: Local News & Alerts",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMENkZ195ZzE1QzVDc0ZaWWlOV3dDN3FfakU3TFFlUHhEV2VGVklYTmxVd1dfVFRfaGJBZjlqdTNId2RCYU5xRmtKSURCamVVc2ZRbEo4NkxEYzl5XzRqRlJHUHc4NXFTemt6OG94U1A1c3cwbkhXVExGMVhDSThVNFNSeUYtbnlLNGZVTzh0WF93a2VkSUtaUElGQ1lWaVNLbGZQTlNNQnZYVXQ0c0FRczd1cXA2dG91b2RRbXJNdWY?oc=5",
-      "sources": 2,
+      "sources": 3,
       "county": "Fulton County"
     },
     {
@@ -182,6 +229,26 @@
           "window_days": 7
         }
       }
+    },
+    {
+      "id": 2254,
+      "country": "United States",
+      "date": "2026-12-20",
+      "school": "John Glenn Columbus International Airport",
+      "city": "Columbus",
+      "state": "Ohio",
+      "sector": "Transit",
+      "type": "Suspicious Package / Mail",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Columbus airport baggage claim incident 2026-12-20",
+      "notes": "Unattended backpack in airport baggage claim restroom, Columbus OH",
+      "lat": 39.9623,
+      "lng": -83.0007,
+      "src": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQ1BBOFAxQXFSeXdkZXRDb0RPamUyMHVDYVdwcDdnT1BiUVMtR1g5cFYySktJRzU1NlNQNDM5T1BHeTFINzdJYVJJWGFoM0YzMWVoYXk4Uzk0OFNUZ1VqNmVFNFF6Y3BuS0QtNEIzQkJGcTFmRm05YVRELVphLU8tX1lQQW92dUY5aGxNUWdRdzlfSTMzU0xxVkFqXy1HMW9TMHpJZzlpU2VaUk1fTGNlSmt1WGdSZnQwYVYzdTdkb3JreXFHaXJZ?oc=5",
+      "sources": 1,
+      "county": "Franklin County"
     },
     {
       "id": 2248,
@@ -10729,14 +10796,7 @@
       "src": "Hoodline",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdm1XRmdsVnZFekNkb1ZkdGJtUWx6U0RyaFJpd3FGbE9LZlE1aEtSdVM5T3U1QWNMZHVjclZEOTdGUHhlSlRqZWlWNkxXWU44NUJIb0gyMUF4V2ZsX21zRWtfemhNTDlWQ3R3N2FsZUxHeXYyb2x4VnRoVWVubkItbGV6eHhheGIzaGdTQ0trTXFpcXEwc1ZmTEhra2JoTWROTEx5Ml9B?oc=5",
       "sources": 1,
-      "county": "San Bernardino County",
-      "signals": {
-        "repeat": {
-          "prior": 1,
-          "first": "2026-11-06",
-          "window_days": 7
-        }
-      }
+      "county": "San Bernardino County"
     },
     {
       "id": 1732,
@@ -10936,14 +10996,7 @@
       "src": "The Daily Item",
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdXFCb1NqWkhQZVF1eGgxS1N1LTF6TENaQW42aUtPczlKTGZFUXVhTDRCV1ljM0tsOERVUGVjcU5fdnd1MnJweEk1TGtiRFRTS0tET3hsS2Z6bDVpckc4TzdkaVdOdEFQMlFlNmZxY2hDS0hMd0huY3prUUxTZm45V080bFdQQ1NZRTBHOGRQRWtQTElHeWZ6OFVpVFEzd01VZ0pWbURyTmwyZWlNTjFNdjNVN3Q1VXhNdHFPTEtwM3JRMWQyQjVBeVZzaDRuam10Z3NWaVlKTmFud3FFaGo3TlNKZElqQXZKaVBfQVFqcmFwdw?oc=5",
       "sources": 1,
-      "county": null,
-      "signals": {
-        "wave": {
-          "key": "2026-11-06|United States|Pennsylvania",
-          "counties": 3,
-          "events": 4
-        }
-      }
+      "county": null
     },
     {
       "id": 1724,
@@ -10963,14 +11016,7 @@
       "src": "NorthcentralPA.com",
       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPMmwtVl9TTUd2THhBTzFkeTFBdEszcXBpUE01QmtTUXU1dGdPcEhkdmhsQWxYM2hVUTU5Z3R3eVJsU3Q4QjJVVW1XOGJsQ2g4b2FXREg1RGljS3ozdWE2Zl9IZjZYUXJSQl9YUXoxQkNRXzlIV1k5RGpObDVJQ1ByOWtUUzNDUWpNSGx1eFY1aXUtNVVmb1pSU0RlYUE2cm04Qy04SEtJbEItQ25yTmxSa3dkOFRTd2V1NzVtVllVaU9fblk2VlFaRXBSaXJYNjdfQ1BTZUVYY3I0YmhNbjcyRllnM0V0N05OZ2ZaTDJUX2FSZG16cGRN?oc=5",
       "sources": 1,
-      "county": "Union County",
-      "signals": {
-        "wave": {
-          "key": "2026-11-06|United States|Pennsylvania",
-          "counties": 3,
-          "events": 4
-        }
-      }
+      "county": "Union County"
     },
     {
       "id": 1723,
@@ -10990,14 +11036,7 @@
       "src": "NorthcentralPA.com",
       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPMmwtVl9TTUd2THhBTzFkeTFBdEszcXBpUE01QmtTUXU1dGdPcEhkdmhsQWxYM2hVUTU5Z3R3eVJsU3Q4QjJVVW1XOGJsQ2g4b2FXREg1RGljS3ozdWE2Zl9IZjZYUXJSQl9YUXoxQkNRXzlIV1k5RGpObDVJQ1ByOWtUUzNDUWpNSGx1eFY1aXUtNVVmb1pSU0RlYUE2cm04Qy04SEtJbEItQ25yTmxSa3dkOFRTd2V1NzVtVllVaU9fblk2VlFaRXBSaXJYNjdfQ1BTZUVYY3I0YmhNbjcyRllnM0V0N05OZ2ZaTDJUX2FSZG16cGRN?oc=5",
       "sources": 1,
-      "county": "Lycoming County",
-      "signals": {
-        "wave": {
-          "key": "2026-11-06|United States|Pennsylvania",
-          "counties": 3,
-          "events": 4
-        }
-      }
+      "county": "Lycoming County"
     },
     {
       "id": 1722,
@@ -11037,14 +11076,7 @@
       "src": "Centre Daily Times",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBmM0R5QVhCS0FWcjFrX216TGJWeVNNQTRzVjhlNGVkbUZOUFVaMjJFQ3N4MUZyeHFRWU56d01PRmpIaWRZMWlKaU1TTGZhdlZ6ZzF6c1Z1YlZCMWRLOERUTWRON2k1U3RrSmRIWkhBMTBNUTZ3Z1pCZkF30gF6QVVfeXFMT1hhajhQQUdsUEFuZ0kzRk03elR3aUdwZDBndkxEcVJfMGRyTzJReG1mVEZ2UnpNT3BybkFURXhUYkZ6UUVUUnpzTTBWSndwT3J3Zm5YbTE2RG1CaVlhLXFLdTZwTGFRdEtQRkYtbUNsLW91US13WThieEE?oc=5",
       "sources": 6,
-      "county": "Centre County",
-      "signals": {
-        "wave": {
-          "key": "2026-11-06|United States|Pennsylvania",
-          "counties": 3,
-          "events": 4
-        }
-      }
+      "county": "Centre County"
     },
     {
       "id": 1720,
@@ -29509,7 +29541,7 @@
   ],
   "signals": {
     "version": "1",
-    "computed": "2026-12-21",
+    "computed": "2026-12-22",
     "definitions": {
       "repeat": "another hoax threat in the same county within the prior 7 days (~2x base rate; usually a local serial offender)",
       "wave": "same-day hoax threats in 3+ counties of one state (remote-caller sweep)",
@@ -29530,9 +29562,8 @@
         "county": "Metro Vancouver Regional District",
         "region": "British Columbia",
         "country": "Canada",
-        "events": 5,
+        "events": 4,
         "dates": [
-          "2026-12-07",
           "2026-12-08",
           "2026-12-09",
           "2026-12-11",
@@ -29548,6 +29579,17 @@
           "2026-12-10",
           "2026-12-11",
           "2026-12-13"
+        ]
+      },
+      {
+        "county": "Penobscot County",
+        "region": "Maine",
+        "country": "United States",
+        "events": 3,
+        "dates": [
+          "2026-12-16",
+          "2026-12-19",
+          "2026-12-21"
         ]
       },
       {
@@ -29581,16 +29623,6 @@
         ]
       },
       {
-        "county": "Hamilton County",
-        "region": "New York",
-        "country": "United States",
-        "events": 2,
-        "dates": [
-          "2026-12-07",
-          "2026-12-17"
-        ]
-      },
-      {
         "county": "Lee County",
         "region": "Alabama",
         "country": "United States",
@@ -29607,16 +29639,6 @@
         "events": 2,
         "dates": [
           "2026-12-09",
-          "2026-12-19"
-        ]
-      },
-      {
-        "county": "Penobscot County",
-        "region": "Maine",
-        "country": "United States",
-        "events": 2,
-        "dates": [
-          "2026-12-16",
           "2026-12-19"
         ]
       },
@@ -29662,32 +29684,31 @@
     ],
     "headline": {
       "country": "United States",
-      "from": "2026-12-07",
-      "to": "2026-12-20",
+      "from": "2026-12-08",
+      "to": "2026-12-21",
       "days": 14,
       "hoax": {
-        "total": 85,
-        "bomb": 61,
-        "swatting": 24,
-        "schools": 51,
+        "total": 81,
+        "bomb": 58,
+        "swatting": 23,
+        "schools": 45,
         "by_sector": {
-          "K-12": 43,
+          "K-12": 37,
           "Retail": 9,
           "Higher Ed": 8,
-          "Other": 6,
+          "Other": 7,
           "Venue": 5,
           "Government": 4,
           "Worship": 4,
           "Healthcare": 4,
-          "Transit": 1,
-          "Workplace": 1
+          "Workplace": 2,
+          "Transit": 1
         },
-        "states": 29,
-        "confirmed_hoax": 22,
-        "arrests": 4,
-        "under_investigation": 53,
+        "states": 28,
+        "confirmed_hoax": 19,
+        "arrests": 5,
+        "under_investigation": 51,
         "per_day": {
-          "2026-12-07": 9,
           "2026-12-08": 6,
           "2026-12-09": 12,
           "2026-12-10": 6,
@@ -29700,10 +29721,10 @@
           "2026-12-17": 6,
           "2026-12-18": 5,
           "2026-12-19": 6,
-          "2026-12-20": 4
+          "2026-12-20": 4,
+          "2026-12-21": 5
         },
         "per_day_schools": {
-          "2026-12-07": 7,
           "2026-12-08": 4,
           "2026-12-09": 8,
           "2026-12-10": 4,
@@ -29716,24 +29737,25 @@
           "2026-12-17": 3,
           "2026-12-18": 3,
           "2026-12-19": 1,
-          "2026-12-20": 2
+          "2026-12-20": 2,
+          "2026-12-21": 1
         }
       },
       "suspicious_mail": {
-        "total": 15,
+        "total": 18,
         "government": 2
       }
     }
   },
   "last_run": {
-    "ingested": 139,
-    "skipped_seen": 103,
-    "recognized": 20,
-    "new": 10,
+    "ingested": 130,
+    "skipped_seen": 115,
+    "recognized": 4,
+    "new": 3,
     "updated": 0,
-    "rejected": 15,
+    "rejected": 10,
     "errors": 0,
-    "attempted": 36,
+    "attempted": 15,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -29749,7 +29771,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 54
+        "items": 50
       },
       {
         "edition": "GB:en",
@@ -29763,7 +29785,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 53
+        "items": 49
       },
       {
         "edition": "CA:en",
@@ -29777,10 +29799,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 53
+        "items": 50
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-21T22:39:30.612371Z"
+    "ran_at": "2026-12-22T03:56:04.617125Z"
   }
 }
