@@ -1,7 +1,47 @@
 {
-  "generated": "2026-12-23T14:53:50.432881Z",
-  "count": 1465,
+  "generated": "2026-12-23T20:41:02.463683Z",
+  "count": 1467,
   "incidents": [
+    {
+      "id": 2268,
+      "country": "United States",
+      "date": "2026-12-23",
+      "school": "Central Square High School",
+      "city": "Central Square",
+      "state": "New York",
+      "sector": "K-12",
+      "type": "Swatting / Active-Shooter Hoax",
+      "response": "Closure",
+      "outcome": "Under investigation",
+      "cluster": "Central Square swatting call 2026-12-23",
+      "notes": "School 'swatting call' closes down Central Square middle and high school",
+      "lat": 43.287,
+      "lng": -76.1464,
+      "src": "WSYR",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZmtkRm5qVEs5M1I5Tkt4YXRBYWlacXoya0IyMFh4UGo2ZWd2TG95XzZLVDdfMnlkN2RDelp1NmU5a1pvQUVDR2IzYWNjQzVJNHoyb3hHQTBrdHVRTElrd0poZ0FPRHFRMFg0aS02S3V2RGR4WTBCNHlISUFTamgwWdIBhgFBVV95cUxNaENUcFNyN1NqR1dObU9MZFhGWTU3OGtLdnJjRVlFTWp1X3ZMaTE0RGNMcG5uU0ZNYUI1TDNCbTFVQWFNSWhYMlpDSW9PV2pQOVZxemhiUk8yZXJaT3lrd1dMajc5ajB3bTBZRG8wYWpWaE1vWXhyMk90ak5GY3FObHpydTlpZw?oc=5",
+      "sources": 1,
+      "county": "Oswego County"
+    },
+    {
+      "id": 2267,
+      "country": "United States",
+      "date": "2026-12-23",
+      "school": "Central Square Middle School",
+      "city": "Central Square",
+      "state": "New York",
+      "sector": "K-12",
+      "type": "Swatting / Active-Shooter Hoax",
+      "response": "Closure",
+      "outcome": "Under investigation",
+      "cluster": "Central Square swatting call 2026-12-23",
+      "notes": "School 'swatting call' closes down Central Square middle and high school",
+      "lat": 43.287,
+      "lng": -76.1464,
+      "src": "WSYR",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZmtkRm5qVEs5M1I5Tkt4YXRBYWlacXoya0IyMFh4UGo2ZWd2TG95XzZLVDdfMnlkN2RDelp1NmU5a1pvQUVDR2IzYWNjQzVJNHoyb3hHQTBrdHVRTElrd0poZ0FPRHFRMFg0aS02S3V2RGR4WTBCNHlISUFTamgwWdIBhgFBVV95cUxNaENUcFNyN1NqR1dObU9MZFhGWTU3OGtLdnJjRVlFTWp1X3ZMaTE0RGNMcG5uU0ZNYUI1TDNCbTFVQWFNSWhYMlpDSW9PV2pQOVZxemhiUk8yZXJaT3lrd1dMajc5ajB3bTBZRG8wYWpWaE1vWXhyMk90ak5GY3FObHpydTlpZw?oc=5",
+      "sources": 1,
+      "county": "Oswego County"
+    },
     {
       "id": 2266,
       "country": "United States",
@@ -19,7 +59,7 @@
       "lng": -80.1936,
       "src": "NewsBreak: Local News & Alerts",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRmlYOGdSbEM2MUU0ZFQzb3pNNF9WMHFwMXUzcDlWLWtJSzdzeUxaV09QcU1GLUFERUplakFxWEFnR0s5YjZCby01TU1aNmFSUWtpc1Y2LWdZT2M0cUhnWkhmYk8yTU1pWWswVjc0TzN1b1lTS1hGZ1pOejZSQmhteFNFRjgwUE1ES1pvMWFUU1RVa2xaQXhTdnlwalRnbUdUZDRTS2R1OW5BUDE4UWM5SEpGZDlaU25n?oc=5",
-      "sources": 1,
+      "sources": 2,
       "county": "Miami-Dade County"
     },
     {
@@ -147,19 +187,19 @@
       "country": "United States",
       "date": "2026-12-22",
       "school": "Kimberly Clark",
-      "city": null,
-      "state": null,
+      "city": "Augusta",
+      "state": "Georgia",
       "sector": "Workplace",
       "type": "Bomb Threat",
       "response": "Evacuation",
       "outcome": "Under investigation",
       "cluster": "Kimberly Clark bomb threat 2026-12-22",
       "notes": "Bomb threat causes evacuations at Kimberly Clark",
-      "lat": null,
-      "lng": null,
+      "lat": 33.471,
+      "lng": -81.9748,
       "src": "WRDW",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOb0Y5LWpnd3IwdVc3ZHpUVlNZTGY0dkFvX1JfN1NYNHlXTkJFbDhFckFVeEVNV2dhNVNjMVpmbmZlNHJ6YV85M0t2VWdramtYX2NtVFV4MHp6eW90ZWpiS3pNSXhMYnRsUDZaNkZXaXI4cXYweVlvdnpoS3BUVHRvVWlLeFrSAZgBQVVfeXFMUGRhVkdZNkxpbzRqYnpYN2dfM1U3MnFweTUzOFc0SlhtMnZDVDhKWDlSY3ZzNU02eG5penRad2htcF9xQWUtemNpQkd6SlJyZF9PQURNYVA3a3psNHNINF8zQ0ljNjdzbHptMzVGem5ndW9GVnBMZ0kwS3VQbWJVWnlrV2ozd0RESlJXUFE3LUFMZk4zYXFNNTU?oc=5",
-      "sources": 1,
+      "sources": 2,
       "county": null
     },
     {
@@ -199,7 +239,7 @@
       "lng": -80.0533,
       "src": "NewsBreak: Local News & Alerts",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSWUyVGp6a3UtekJYMjFoTHAtUUJ5cVZRb0pwaGFPMy0zTENsM25CSlU2dVV3NHRibWlzM3B0c1NQaU5jdEdIbEtKM2RQMnVDMjRNektIZW8xb2U4VFFDai1RZl9KQjN0Zy1tVWRrYU8zcHlWMExZWjR1Mk1sbTJ5T1VlbEdpQlpFdmd4WVNMSHJtSTA0OFpOLVdSRVVNM2lUQkRSNjcwcGRQcXRqZWVwdVRzQzQ5WnFnMjZzblRIamNMM3N5dW9V?oc=5",
-      "sources": 2,
+      "sources": 4,
       "county": "Palm Beach County"
     },
     {
@@ -29933,7 +29973,7 @@
           "Government": 3,
           "Transit": 1
         },
-        "states": 28,
+        "states": 29,
         "confirmed_hoax": 19,
         "arrests": 5,
         "under_investigation": 48,
@@ -29977,14 +30017,14 @@
     }
   },
   "last_run": {
-    "ingested": 122,
+    "ingested": 127,
     "skipped_seen": 106,
-    "recognized": 1,
-    "new": 1,
+    "recognized": 6,
+    "new": 2,
     "updated": 0,
     "rejected": 15,
     "errors": 0,
-    "attempted": 16,
+    "attempted": 21,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -30000,7 +30040,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 46
+        "items": 45
       },
       {
         "edition": "GB:en",
@@ -30014,7 +30054,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 47
+        "items": 44
       },
       {
         "edition": "CA:en",
@@ -30028,10 +30068,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 46
+        "items": 44
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-23T14:53:50.410241Z"
+    "ran_at": "2026-12-23T20:41:02.442969Z"
   }
 }
