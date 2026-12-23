@@ -1,7 +1,27 @@
 {
-  "generated": "2026-12-23T07:14:03.141380Z",
-  "count": 1464,
+  "generated": "2026-12-23T14:53:50.432881Z",
+  "count": 1465,
   "incidents": [
+    {
+      "id": 2266,
+      "country": "United States",
+      "date": "2026-12-23",
+      "school": "Miami International Airport",
+      "city": "Miami",
+      "state": "Florida",
+      "sector": "Transit",
+      "type": "Suspicious Package / Mail",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Miami airport unattended suitcase 2026-12-23",
+      "notes": "Unattended suitcase reported at Miami airport",
+      "lat": 25.7742,
+      "lng": -80.1936,
+      "src": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRmlYOGdSbEM2MUU0ZFQzb3pNNF9WMHFwMXUzcDlWLWtJSzdzeUxaV09QcU1GLUFERUplakFxWEFnR0s5YjZCby01TU1aNmFSUWtpc1Y2LWdZT2M0cUhnWkhmYk8yTU1pWWswVjc0TzN1b1lTS1hGZ1pOejZSQmhteFNFRjgwUE1ES1pvMWFUU1RVa2xaQXhTdnlwalRnbUdUZDRTS2R1OW5BUDE4UWM5SEpGZDlaU25n?oc=5",
+      "sources": 1,
+      "county": "Miami-Dade County"
+    },
     {
       "id": 2265,
       "country": "Canada",
@@ -29957,14 +29977,14 @@
     }
   },
   "last_run": {
-    "ingested": 124,
-    "skipped_seen": 110,
-    "recognized": 2,
+    "ingested": 122,
+    "skipped_seen": 106,
+    "recognized": 1,
     "new": 1,
     "updated": 0,
-    "rejected": 12,
+    "rejected": 15,
     "errors": 0,
-    "attempted": 14,
+    "attempted": 16,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -29980,7 +30000,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 50
+        "items": 46
       },
       {
         "edition": "GB:en",
@@ -29994,7 +30014,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 49
+        "items": 47
       },
       {
         "edition": "CA:en",
@@ -30008,10 +30028,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 49
+        "items": 46
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-23T07:14:03.119774Z"
+    "ran_at": "2026-12-23T14:53:50.410241Z"
   }
 }
