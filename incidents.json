@@ -1,7 +1,47 @@
 {
-  "generated": "2026-12-22T19:18:49.052313Z",
-  "count": 1459,
+  "generated": "2026-12-23T00:28:47.094559Z",
+  "count": 1463,
   "incidents": [
+    {
+      "id": 2262,
+      "country": "United States",
+      "date": "2026-12-22",
+      "school": "207th Street subway station",
+      "city": "New York",
+      "state": "New York",
+      "sector": "Transit",
+      "type": "Suspicious Package / Mail",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "207th Street subway station suspicious bag 2026-12-22",
+      "notes": "Suspicious bag reported at 207th Street subway station",
+      "lat": 40.7127,
+      "lng": -74.006,
+      "src": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQODhRSmZ5dFBtZjJsQUZYeG4zV0hGUDdWcVZzdHRRQTZBM3dVTTF4eXYxMFVwM1hDd2dMaVlkb1U4amxiRDd1SGpUbXd6SE1hZHhCVUN2NUtKN2tYSGZYMEw4ZDhpcF9wNG9QMTRMdVU2eEsyYnMzTm1tZzVPaFpDYVh6NmN0WC05X29ONTM5VGpmRlo3d25LUGJ4MXlNVW40V2tlU2VLeHIyNThmNVF0QlZmRjNKT1pmVDU1a2JMY3lETHpFdkFR?oc=5",
+      "sources": 2,
+      "county": "New York"
+    },
+    {
+      "id": 2261,
+      "country": "United States",
+      "date": "2026-12-22",
+      "school": "New York Penn Station",
+      "city": "New York",
+      "state": "New York",
+      "sector": "Transit",
+      "type": "Suspicious Package / Mail",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Suspicious bags northbound platform NYC 2026-12-22",
+      "notes": "Suspicious bags left on northbound train platform",
+      "lat": 40.7127,
+      "lng": -74.006,
+      "src": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdTZBbFMtS2xVRy0yRUtIZS1UTHR5X0VLSXh3aV9RUmFUOHg5SXlJZDZ5Z0kzTThnV0llLThicWQ5RnRfS1QydjREdGZDbTNDdldzMHNDY1lMd0VlVXViVldpLWw0bURVNDVyV1phZ2JSZW13SWJJR1JUUnhFM1RQLUhGVTdiOUNocHVlSFRyVkFhOVY3aWF5X3ZhVTRMNFRoaFh4RWV6a1hmVnNpU3VVLWdNUk0xVjdQMmJmNTFKaEo?oc=5",
+      "sources": 1,
+      "county": "New York"
+    },
     {
       "id": 2260,
       "country": "United States",
@@ -39,7 +79,7 @@
       "lng": -113.9035,
       "src": "Yahoo News Canada",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4yTFF5X2I0T1lOeUUyeEU5OUxDZTBMNnUwcTl2ZHdDTkxVSVcxX1FJUFQxSU9uZ2tBYVhYQkVwdzdtakk3cGJldGxINDltQWg4dGItYnJzd0hNSnYyNU5tcjBfRjN0SWZ0MHBYWjlCOElIdkVpNVlKODIzU0c?oc=5",
-      "sources": 3,
+      "sources": 4,
       "county": null
     },
     {
@@ -103,6 +143,26 @@
       "county": "Onondaga County"
     },
     {
+      "id": 2263,
+      "country": "United States",
+      "date": "2026-12-21",
+      "school": "Palm Beach International Airport",
+      "city": "West Palm Beach",
+      "state": "Florida",
+      "sector": "Transit",
+      "type": "Suspicious Package / Mail",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "PBINT-2026-12-21-unattended-bag",
+      "notes": "Unattended bag investigated at airport terminal, West Palm Beach FL",
+      "lat": 26.7154,
+      "lng": -80.0533,
+      "src": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSWUyVGp6a3UtekJYMjFoTHAtUUJ5cVZRb0pwaGFPMy0zTENsM25CSlU2dVV3NHRibWlzM3B0c1NQaU5jdEdIbEtKM2RQMnVDMjRNektIZW8xb2U4VFFDai1RZl9KQjN0Zy1tVWRrYU8zcHlWMExZWjR1Mk1sbTJ5T1VlbEdpQlpFdmd4WVNMSHJtSTA0OFpOLVdSRVVNM2lUQkRSNjcwcGRQcXRqZWVwdVRzQzQ5WnFnMjZzblRIamNMM3N5dW9V?oc=5",
+      "sources": 1,
+      "county": "Palm Beach County"
+    },
+    {
       "id": 2258,
       "country": "United States",
       "date": "2026-12-21",
@@ -159,7 +219,7 @@
       "lng": -68.6728,
       "src": "The Portland Press Herald",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWGY4bXFRVkU5Y0tpQnV2SFFrSVhVTmx5VGZGeDFXTGxYM3pPbHdCWENYN053ejZLV0hKMGVSRngyT1VNMGZGNy1vQTgyZ1d3UzdOS1ZHYlU1VTNTSkF1dFNaN1Bwd1FNeUFhSHd6OC1PMTdhVGRsakh4MzRJQ3FKQjZVSlhUWGNzSXI2cGlXWVgyd2RONzNCczlUOHo3UUE?oc=5",
-      "sources": 1,
+      "sources": 2,
       "county": "Penobscot County",
       "signals": {
         "repeat": {
@@ -349,6 +409,26 @@
           "window_days": 7
         }
       }
+    },
+    {
+      "id": 2264,
+      "country": "United States",
+      "date": "2026-12-20",
+      "school": "Syracuse Hancock International Airport",
+      "city": "Syracuse",
+      "state": "New York",
+      "sector": "Transit",
+      "type": "Suspicious Package / Mail",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Syracuse airport unattended bags 2026-12-20",
+      "notes": "Unattended bags at airport ticket counter, Syracuse NY",
+      "lat": 43.0481,
+      "lng": -76.1474,
+      "src": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdGgyNUR3b1d4VXJTdlV6d29tU1NJQjZMLXZUSXZkRTI2bFVLdEpidHRxakppMG1ocWJCeUEyR3k4OGozYUpTazhmOGhiWjVqRnZZWGphSUo3VXhLRzlCdXd6amtqTGRnNG9TaVZJbjhCMTRVeVBEUjhUMndxbW9IQlVZUWNmdXFUR1NlWS1xSmNHUTVjMFMza05xcFVILXZIZ2p3M1pVUUtOeGpCMmRhZmoyaWpYT2ZjUjNZdVZJLXNjVnBfZjZ1UUJ3?oc=5",
+      "sources": 1,
+      "county": "Onondaga County"
     },
     {
       "id": 2254,
@@ -29661,7 +29741,7 @@
   ],
   "signals": {
     "version": "1",
-    "computed": "2026-12-22",
+    "computed": "2026-12-23",
     "definitions": {
       "repeat": "another hoax threat in the same county within the prior 7 days (~2x base rate; usually a local serial offender)",
       "wave": "same-day hoax threats in 3+ counties of one state (remote-caller sweep)",
@@ -29679,18 +29759,6 @@
     ],
     "repeat_counties": [
       {
-        "county": "Metro Vancouver Regional District",
-        "region": "British Columbia",
-        "country": "Canada",
-        "events": 4,
-        "dates": [
-          "2026-12-08",
-          "2026-12-09",
-          "2026-12-11",
-          "2026-12-20"
-        ]
-      },
-      {
         "county": "Knox County",
         "region": "Tennessee",
         "country": "United States",
@@ -29702,6 +29770,17 @@
         ]
       },
       {
+        "county": "Metro Vancouver Regional District",
+        "region": "British Columbia",
+        "country": "Canada",
+        "events": 3,
+        "dates": [
+          "2026-12-09",
+          "2026-12-11",
+          "2026-12-20"
+        ]
+      },
+      {
         "county": "Penobscot County",
         "region": "Maine",
         "country": "United States",
@@ -29710,16 +29789,6 @@
           "2026-12-16",
           "2026-12-19",
           "2026-12-21"
-        ]
-      },
-      {
-        "county": "Los Angeles County",
-        "region": "California",
-        "country": "United States",
-        "events": 2,
-        "dates": [
-          "2026-12-08",
-          "2026-12-10"
         ]
       },
       {
@@ -29804,32 +29873,31 @@
     ],
     "headline": {
       "country": "United States",
-      "from": "2026-12-08",
-      "to": "2026-12-21",
+      "from": "2026-12-09",
+      "to": "2026-12-22",
       "days": 14,
       "hoax": {
-        "total": 82,
-        "bomb": 59,
-        "swatting": 23,
-        "schools": 45,
+        "total": 78,
+        "bomb": 57,
+        "swatting": 21,
+        "schools": 41,
         "by_sector": {
-          "K-12": 37,
+          "K-12": 33,
           "Retail": 9,
           "Higher Ed": 8,
           "Other": 8,
-          "Venue": 5,
-          "Government": 4,
+          "Venue": 4,
           "Worship": 4,
           "Healthcare": 4,
-          "Workplace": 2,
+          "Workplace": 4,
+          "Government": 3,
           "Transit": 1
         },
         "states": 28,
         "confirmed_hoax": 19,
         "arrests": 5,
-        "under_investigation": 52,
+        "under_investigation": 48,
         "per_day": {
-          "2026-12-08": 6,
           "2026-12-09": 12,
           "2026-12-10": 6,
           "2026-12-11": 5,
@@ -29842,10 +29910,10 @@
           "2026-12-18": 5,
           "2026-12-19": 6,
           "2026-12-20": 4,
-          "2026-12-21": 6
+          "2026-12-21": 6,
+          "2026-12-22": 2
         },
         "per_day_schools": {
-          "2026-12-08": 4,
           "2026-12-09": 8,
           "2026-12-10": 4,
           "2026-12-11": 4,
@@ -29858,24 +29926,25 @@
           "2026-12-18": 3,
           "2026-12-19": 1,
           "2026-12-20": 2,
-          "2026-12-21": 1
+          "2026-12-21": 1,
+          "2026-12-22": 0
         }
       },
       "suspicious_mail": {
-        "total": 18,
+        "total": 23,
         "government": 2
       }
     }
   },
   "last_run": {
     "ingested": 127,
-    "skipped_seen": 99,
+    "skipped_seen": 111,
     "recognized": 7,
-    "new": 5,
+    "new": 4,
     "updated": 0,
-    "rejected": 21,
+    "rejected": 8,
     "errors": 0,
-    "attempted": 28,
+    "attempted": 16,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -29891,38 +29960,38 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 50
+        "items": 49
       },
       {
         "edition": "GB:en",
         "q": 0,
         "route": "direct",
-        "attempt": 1,
+        "attempt": 2,
         "items": 60
       },
       {
         "edition": "GB:en",
-        "q": 1,
-        "route": "direct",
-        "attempt": 1,
-        "items": 50
-      },
-      {
-        "edition": "CA:en",
-        "q": 0,
-        "route": "direct",
-        "attempt": 1,
-        "items": 60
-      },
-      {
-        "edition": "CA:en",
         "q": 1,
         "route": "direct",
         "attempt": 1,
         "items": 49
+      },
+      {
+        "edition": "CA:en",
+        "q": 0,
+        "route": "direct",
+        "attempt": 1,
+        "items": 60
+      },
+      {
+        "edition": "CA:en",
+        "q": 1,
+        "route": "direct",
+        "attempt": 2,
+        "items": 49
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-22T19:18:49.030126Z"
+    "ran_at": "2026-12-23T00:28:47.074995Z"
   }
 }
