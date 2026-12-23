@@ -1,7 +1,27 @@
 {
-  "generated": "2026-12-23T00:28:47.094559Z",
-  "count": 1463,
+  "generated": "2026-12-23T07:14:03.141380Z",
+  "count": 1464,
   "incidents": [
+    {
+      "id": 2265,
+      "country": "Canada",
+      "date": "2026-12-23",
+      "school": "Spruce Grove Recreation Centre",
+      "city": "Spruce Grove",
+      "state": "Alberta",
+      "sector": "Other",
+      "type": "Bomb Threat",
+      "response": "Lockdown",
+      "outcome": "Under investigation",
+      "cluster": "Spruce Grove rec centre bomb threat and lockdown",
+      "notes": "rec centre locked down day after bomb threat",
+      "lat": 53.5452,
+      "lng": -113.9035,
+      "src": "CTV News",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQV2VMa0V1YjZaQWxXNWxnN2lFWXJhd0FZYklWMTkyRVI4MW12LVhsUmhxZVg2TTJacGZmU1B0cFFQZXlUMFJjQVhxMmxWUlpTcXhScnhZYmQzbU93Qy1qT2JTWXVVaGJzTFpEUXFUQWpXOV9pd2l5d0ZqeS15ZkFFMFlETnByM2NMLUk0cl9RaDZMT3dMaEJ3ZHdkR2I5RXpTVXJpQzAtYk4ybUU?oc=5",
+      "sources": 1,
+      "county": null
+    },
     {
       "id": 2262,
       "country": "United States",
@@ -146,7 +166,7 @@
       "id": 2263,
       "country": "United States",
       "date": "2026-12-21",
-      "school": "Palm Beach International Airport",
+      "school": "Miami International Airport Terminal D",
       "city": "West Palm Beach",
       "state": "Florida",
       "sector": "Transit",
@@ -159,7 +179,7 @@
       "lng": -80.0533,
       "src": "NewsBreak: Local News & Alerts",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSWUyVGp6a3UtekJYMjFoTHAtUUJ5cVZRb0pwaGFPMy0zTENsM25CSlU2dVV3NHRibWlzM3B0c1NQaU5jdEdIbEtKM2RQMnVDMjRNektIZW8xb2U4VFFDai1RZl9KQjN0Zy1tVWRrYU8zcHlWMExZWjR1Mk1sbTJ5T1VlbEdpQlpFdmd4WVNMSHJtSTA0OFpOLVdSRVVNM2lUQkRSNjcwcGRQcXRqZWVwdVRzQzQ5WnFnMjZzblRIamNMM3N5dW9V?oc=5",
-      "sources": 1,
+      "sources": 2,
       "county": "Palm Beach County"
     },
     {
@@ -29937,14 +29957,14 @@
     }
   },
   "last_run": {
-    "ingested": 127,
-    "skipped_seen": 111,
-    "recognized": 7,
-    "new": 4,
+    "ingested": 124,
+    "skipped_seen": 110,
+    "recognized": 2,
+    "new": 1,
     "updated": 0,
-    "rejected": 8,
+    "rejected": 12,
     "errors": 0,
-    "attempted": 16,
+    "attempted": 14,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -29960,13 +29980,13 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 49
+        "items": 50
       },
       {
         "edition": "GB:en",
         "q": 0,
         "route": "direct",
-        "attempt": 2,
+        "attempt": 1,
         "items": 60
       },
       {
@@ -29987,11 +30007,11 @@
         "edition": "CA:en",
         "q": 1,
         "route": "direct",
-        "attempt": 2,
+        "attempt": 1,
         "items": 49
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-23T00:28:47.074995Z"
+    "ran_at": "2026-12-23T07:14:03.119774Z"
   }
 }
