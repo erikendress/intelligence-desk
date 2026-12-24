@@ -1,7 +1,27 @@
 {
-  "generated": "2026-12-24T16:29:30.649584Z",
-  "count": 1471,
+  "generated": "2026-12-24T21:59:10.935929Z",
+  "count": 1472,
   "incidents": [
+    {
+      "id": 2273,
+      "country": "United States",
+      "date": "2026-12-24",
+      "school": "CVS",
+      "city": "Sodus",
+      "state": "New York",
+      "sector": "Retail",
+      "type": "Bomb Threat",
+      "response": null,
+      "outcome": "Arrest made",
+      "cluster": "CVS Sodus NY bomb threat robbery 2026-12-24",
+      "notes": "Man charged with robbery after alleged bomb threat at CVS in Sodus",
+      "lat": 43.2359,
+      "lng": -77.0616,
+      "src": "13WHAM-TV",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNFZqaUdFTWxEeFpoUjNnaDU2OTY0WmhsanFhVlBWaVhYOTc1WmJYWmtmY3ZBNzlCb09ZWWtLdW1XelFnTzdacTBoUkRwRk5PLTQwM1d3eFlEREJEclBDak9xY0RQc2FJaXNUWDh0STBiVElFUEc4MWNpTWFpYmZkbklIQ2Z6cFVQZVR1TEJSU2w5RHFfU0RVdjY0TEliRlBQUVktTk1KM3VhVGVselpudXU0M21TQWRPT0Y2NFY0cU5oQms?oc=5",
+      "sources": 1,
+      "county": "Wayne County"
+    },
     {
       "id": 2272,
       "country": "United States",
@@ -79,7 +99,7 @@
       "lng": -76.128,
       "src": "Syracuse.com",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZ05uYlBZX3RVZHZ3VjdQcVdnamozV2pmYzQxSUgtbV9sekUtanVPV2VZTW9Mem5SZlhqdF9JdG5iS0FBelRvQVJ0QXBtNHUwQV9HNHR3ajA1cnBsZmYxNWhia2ZrSC0yUGd5M3F0TGRhRklkQjJLZXlsSFMtZ2JZdHk3UXdHOXQzdGt5dGxGdFg1WGh2NzFIWE53ODJ1bUFGVDlFN0FTWmRYc3dzaXhKQW8tdXZldjA?oc=5",
-      "sources": 4,
+      "sources": 5,
       "county": "Oswego County"
     },
     {
@@ -139,7 +159,7 @@
       "lng": -80.1936,
       "src": "NewsBreak: Local News & Alerts",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRmlYOGdSbEM2MUU0ZFQzb3pNNF9WMHFwMXUzcDlWLWtJSzdzeUxaV09QcU1GLUFERUplakFxWEFnR0s5YjZCby01TU1aNmFSUWtpc1Y2LWdZT2M0cUhnWkhmYk8yTU1pWWswVjc0TzN1b1lTS1hGZ1pOejZSQmhteFNFRjgwUE1ES1pvMWFUU1RVa2xaQXhTdnlwalRnbUdUZDRTS2R1OW5BUDE4UWM5SEpGZDlaU25n?oc=5",
-      "sources": 2,
+      "sources": 4,
       "county": "Miami-Dade County"
     },
     {
@@ -30061,14 +30081,14 @@
     }
   },
   "last_run": {
-    "ingested": 133,
-    "skipped_seen": 121,
-    "recognized": 1,
+    "ingested": 138,
+    "skipped_seen": 120,
+    "recognized": 4,
     "new": 1,
     "updated": 0,
-    "rejected": 10,
+    "rejected": 13,
     "errors": 0,
-    "attempted": 12,
+    "attempted": 18,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -30084,7 +30104,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 49
+        "items": 53
       },
       {
         "edition": "GB:en",
@@ -30098,7 +30118,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 49
+        "items": 52
       },
       {
         "edition": "CA:en",
@@ -30112,10 +30132,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 50
+        "items": 54
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-24T16:29:30.632788Z"
+    "ran_at": "2026-12-24T21:59:10.915912Z"
   }
 }
