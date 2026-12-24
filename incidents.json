@@ -1,7 +1,27 @@
 {
-  "generated": "2026-12-24T08:50:21.477253Z",
-  "count": 1470,
+  "generated": "2026-12-24T16:29:30.649584Z",
+  "count": 1471,
   "incidents": [
+    {
+      "id": 2272,
+      "country": "United States",
+      "date": "2026-12-24",
+      "school": "Hancock County Buildings",
+      "city": "Sneedville",
+      "state": "Tennessee",
+      "sector": "Government",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Arrest made",
+      "cluster": "Hancock County bomb threat 2026-12-24",
+      "notes": "Sneedville Man Arrested After Bomb Threat Shut Down Hancock County Buildings",
+      "lat": 36.5297,
+      "lng": -83.2175,
+      "src": "Hoodline",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcmNZeW1CTHFvY0lBREltRGxmdm9NSWFWeklBWTNGc21GTHlDNzh6UHlHM0Nka0Z1b3RTNHNFM0pCR2JXbGZwYnVCNkJpdkcxUE1fUFNpeUI2b1pudXVINjdDbkZOZXoxVEQyYUtnUDhfSWpKT1BCRjM1N2ROcjZQX19RdWlNdXo4ODc0dm5aX3ZkdGM0N0pfcVlWWW5LdXNoSmZMRHVTbUVjZw?oc=5",
+      "sources": 1,
+      "county": "Hancock County"
+    },
     {
       "id": 2270,
       "country": "United States",
@@ -30042,13 +30062,13 @@
   },
   "last_run": {
     "ingested": 133,
-    "skipped_seen": 117,
-    "recognized": 2,
-    "new": 0,
+    "skipped_seen": 121,
+    "recognized": 1,
+    "new": 1,
     "updated": 0,
-    "rejected": 13,
+    "rejected": 10,
     "errors": 0,
-    "attempted": 16,
+    "attempted": 12,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -30064,7 +30084,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 46
+        "items": 49
       },
       {
         "edition": "GB:en",
@@ -30078,7 +30098,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 47
+        "items": 49
       },
       {
         "edition": "CA:en",
@@ -30092,10 +30112,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 46
+        "items": 50
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-24T08:50:21.462207Z"
+    "ran_at": "2026-12-24T16:29:30.632788Z"
   }
 }
