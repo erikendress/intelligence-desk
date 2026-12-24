@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T01:28:59.948781Z",
+  "generated": "2026-12-24T08:50:21.477253Z",
   "count": 1470,
   "incidents": [
     {
@@ -19,7 +19,7 @@
       "lng": -84.1566,
       "src": "WLWT",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWGw2WmxNbnM2TzA5S3AzMGZacTRJQXpUN0VvbnJzeFZjSFFoTGlXYTcwVnlONTh6dld4OTJzbHBLd1JhdkItbjFEdUIxWno1QklhQS1UQUxFLUV3bXhIbVlyMTFfYWVvenNtWjRDUEU1TGJmSEZMbjVQUjBEZzg5ME9HZmdlNjBQNTAycWJCZ2tYOE83aEpRVjc1aHRIYjNZaTlZY3pyRmJhNWxlR2c?oc=5",
-      "sources": 2,
+      "sources": 3,
       "county": "Clermont County"
     },
     {
@@ -259,7 +259,7 @@
       "lng": -81.9748,
       "src": "WRDW",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOb0Y5LWpnd3IwdVc3ZHpUVlNZTGY0dkFvX1JfN1NYNHlXTkJFbDhFckFVeEVNV2dhNVNjMVpmbmZlNHJ6YV85M0t2VWdramtYX2NtVFV4MHp6eW90ZWpiS3pNSXhMYnRsUDZaNkZXaXI4cXYweVlvdnpoS3BUVHRvVWlLeFrSAZgBQVVfeXFMUGRhVkdZNkxpbzRqYnpYN2dfM1U3MnFweTUzOFc0SlhtMnZDVDhKWDlSY3ZzNU02eG5penRad2htcF9xQWUtemNpQkd6SlJyZF9PQURNYVA3a3psNHNINF8zQ0ljNjdzbHptMzVGem5ndW9GVnBMZ0kwS3VQbWJVWnlrV2ozd0RESlJXUFE3LUFMZk4zYXFNNTU?oc=5",
-      "sources": 3,
+      "sources": 4,
       "county": null
     },
     {
@@ -30042,13 +30042,13 @@
   },
   "last_run": {
     "ingested": 133,
-    "skipped_seen": 98,
-    "recognized": 11,
-    "new": 3,
-    "updated": 3,
-    "rejected": 23,
+    "skipped_seen": 117,
+    "recognized": 2,
+    "new": 0,
+    "updated": 0,
+    "rejected": 13,
     "errors": 0,
-    "attempted": 35,
+    "attempted": 16,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -30064,7 +30064,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 48
+        "items": 46
       },
       {
         "edition": "GB:en",
@@ -30092,10 +30092,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 48
+        "items": 46
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-24T01:28:59.927853Z"
+    "ran_at": "2026-12-24T08:50:21.462207Z"
   }
 }
