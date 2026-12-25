@@ -1,7 +1,67 @@
 {
-  "generated": "2026-12-24T21:59:10.935929Z",
-  "count": 1472,
+  "generated": "2026-12-25T02:34:13.748038Z",
+  "count": 1477,
   "incidents": [
+    {
+      "id": 2275,
+      "country": "United States",
+      "date": "2026-12-25",
+      "school": "Movie theater in Arden-Arcade",
+      "city": "Sacramento",
+      "state": "California",
+      "sector": "Venue",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Under investigation",
+      "cluster": "Sacramento-theater-bomb-threat-20261225",
+      "notes": "Bomb threat prompts evacuation at Sacramento movie theater",
+      "lat": 38.5811,
+      "lng": -121.4939,
+      "src": "ABC10",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcWxtcC03b1NTWjVYblU4c2dOclB4Z2d0T24wcnAyb1p4c0Y1YkV0Z1JsZ0hXWC12Z1NtMjdkNkNXMXZoNTNnOXZURFdXU2dCYjRCRUxteWthd0hZa3RlNlllNmstekgxNkxnTlpHUTJMdGhuaDVLbXMyNVN4ZWYxaVdBUWVCQWlHUmxobGEwS3hYMklCX0ZWMVJDZjJIQk5TTmdKYU5BOEV2NzNIWUVuRG1YMF9uV1lSWDRRc1pac3RoNFhrU0l3WXdTQnpfWTVJNVhuRU01Y0Y4c0VnbVRDT0ZxUVNRUQ?oc=5",
+      "sources": 2,
+      "county": "Sacramento County"
+    },
+    {
+      "id": 2274,
+      "country": "United States",
+      "date": "2026-12-25",
+      "school": "Cinemark Theater",
+      "city": "Arden-Arcade",
+      "state": "California",
+      "sector": "Venue",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Under investigation",
+      "cluster": "Cinemark_Arden-Arcade_20261225",
+      "notes": "Bomb threat prompts evacuations at Cinemark theater in Arden-Arcade",
+      "lat": 38.599,
+      "lng": -121.3829,
+      "src": "KCRA",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWDZqTEhwdGNDRGl1SkpfUFlxcjBXODNhU0QtNmF6cXRUd2lQckpaTzNlTmFJWU1vZHVLYVdNMVlVM3E3X3czMlZQMktQSDZOMWJEUjV4ZlhhRG5ITmEwU0FiS3JpZHd1N3JkTU9DQkFVUmhIZjFuOEFjMjJwazlVSTZHVE9RWEp1UEk1U19Fb2hvM3BFMGc?oc=5",
+      "sources": 1,
+      "county": "Sacramento County"
+    },
+    {
+      "id": 2276,
+      "country": "United States",
+      "date": "2026-12-24",
+      "school": "Davidson",
+      "city": "Davidson",
+      "state": "North Carolina",
+      "sector": "Other",
+      "type": "Weapon / Intruder",
+      "response": "Shelter-in-place",
+      "outcome": "Confirmed real",
+      "cluster": "Davidson barricaded situation 2026-12-24",
+      "notes": "Davidson lifts shelter in place after barricaded situation ends with suspect's death",
+      "lat": 35.7902,
+      "lng": -80.2115,
+      "src": "WBTV",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYjg5bl9ULWsxeGpnaGg1eDJ0aE42TE1jS2tCRVUwaUl4dmh5TU4wM0lzVWFDMVdJNVdpSDFka2NRWVZvaFlnR0h2RjRPYzF1azRTYXhPSzVXQTJnOU45Z2pQZE1pRjlaX2xoS21Rem9va2t3R1c1QmVBRFd3d05MOWlnbmhOMmhSZzV6bjQ4VlpXOEgwZXZKb2NYVU9zREVpSHdiVDd3R085UzR4RDMzQ1Q0QVdZTWJrOEtYZS1wZ1A?oc=5",
+      "sources": 1,
+      "county": "Davidson County"
+    },
     {
       "id": 2273,
       "country": "United States",
@@ -63,6 +123,46 @@
       "county": "Clermont County"
     },
     {
+      "id": 2278,
+      "country": "United States",
+      "date": "2026-12-23",
+      "school": "Austin-Bergstrom International Airport",
+      "city": "Austin",
+      "state": "Texas",
+      "sector": "Transit",
+      "type": "Suspicious Package / Mail",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Austin airport unattended bag 2026-12-24",
+      "notes": "Unattended bag reported at airport ticket counter, Austin TX",
+      "lat": 30.2649,
+      "lng": -97.7474,
+      "src": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdmphejZ2ZVZXTlZUbFNhYmFYaHhQTkJ1TUxCeDBTU2dJcnowTjM1Z2Eta0FQR0pkRXQxTUZlT2hlVHpDbFoySkNUYXN4UTNiaHNTQ1F0T0ltSE14ZjIyMkVZVktnbUhOVFBLNGsxMmRCNDZsbVR3M3JzSHhmSklrZk9tY2NoVTd4aFM0MEVXMTdXMUx3NmQ2Y0JJNFg4eVFuMklLSjZlcGZudW1PUjl5MFFibDBKc3lXOEE?oc=5",
+      "sources": 2,
+      "county": "Travis County"
+    },
+    {
+      "id": 2277,
+      "country": "United States",
+      "date": "2026-12-23",
+      "school": "Hartsfield-Jackson Atlanta International Airport",
+      "city": "Atlanta",
+      "state": "Georgia",
+      "sector": "Transit",
+      "type": "Suspicious Package / Mail",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Atlanta airport suspicious package 2026-12-23",
+      "notes": "Unattended green bag reported at airport gate, Atlanta GA",
+      "lat": 33.7545,
+      "lng": -84.3898,
+      "src": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeUtSdmtsOWliOTd0UnZiQV9GSEZfYlc1cXA0azZiNDJxUTdRSHRwTUZkQmRXaDVscncweXVtZno3dUZVekIwU0RBN0U1ZVZzdlFpVElRTjkwVWQ4MExwYnlESGNlQndzbFpGTzhITEI0eE1xQ0RLMWxQUHFzRkxJQ1RXZlNGcE5RWVRDdXBIVWVKdEJSWExYT3JqdTY4ZjFOSEFEMUotSUpNamRPc3FCZENjbDNiN3hfU1lB?oc=5",
+      "sources": 1,
+      "county": "Fulton County"
+    },
+    {
       "id": 2271,
       "country": "United States",
       "date": "2026-12-23",
@@ -99,7 +199,7 @@
       "lng": -76.128,
       "src": "Syracuse.com",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZ05uYlBZX3RVZHZ3VjdQcVdnamozV2pmYzQxSUgtbV9sekUtanVPV2VZTW9Mem5SZlhqdF9JdG5iS0FBelRvQVJ0QXBtNHUwQV9HNHR3ajA1cnBsZmYxNWhia2ZrSC0yUGd5M3F0TGRhRklkQjJLZXlsSFMtZ2JZdHk3UXdHOXQzdGt5dGxGdFg1WGh2NzFIWE53ODJ1bUFGVDlFN0FTWmRYc3dzaXhKQW8tdXZldjA?oc=5",
-      "sources": 5,
+      "sources": 6,
       "county": "Oswego County"
     },
     {
@@ -146,7 +246,7 @@
       "id": 2266,
       "country": "United States",
       "date": "2026-12-23",
-      "school": "Miami International Airport",
+      "school": "Fort Lauderdale-Hollywood International Airport",
       "city": "Miami",
       "state": "Florida",
       "sector": "Transit",
@@ -159,7 +259,7 @@
       "lng": -80.1936,
       "src": "NewsBreak: Local News & Alerts",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRmlYOGdSbEM2MUU0ZFQzb3pNNF9WMHFwMXUzcDlWLWtJSzdzeUxaV09QcU1GLUFERUplakFxWEFnR0s5YjZCby01TU1aNmFSUWtpc1Y2LWdZT2M0cUhnWkhmYk8yTU1pWWswVjc0TzN1b1lTS1hGZ1pOejZSQmhteFNFRjgwUE1ES1pvMWFUU1RVa2xaQXhTdnlwalRnbUdUZDRTS2R1OW5BUDE4UWM5SEpGZDlaU25n?oc=5",
-      "sources": 4,
+      "sources": 7,
       "county": "Miami-Dade County"
     },
     {
@@ -239,7 +339,7 @@
       "lng": -85.6679,
       "src": "NewsBreak: Local News & Alerts",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQV0o0VU1nVVppZHBMaE54ZmVUb1hIVUVxZVZRalBCWGc0WlRSemk3eXZyQmVmaHdncGY2aE9sa0dxekRzdVlqdWhyVEFWLWlYejFybTVlTWE1LV9xTjZpbjR4aktRU2hFcDZ4RHlZOVhMTG53dWJNUUFGdTBjeEN2RkFwb3E0NkVldG1LdzRnVENBQ0swUjRXTXlQR09IcTZIMjVFaWdUQTgtVW1YWU1ZSlpBd09OT3VJcGhyYzdMRDBXZGYt?oc=5",
-      "sources": 1,
+      "sources": 2,
       "county": "Kent County"
     },
     {
@@ -426,7 +526,7 @@
       "lng": -84.3898,
       "src": "NewsBreak: Local News & Alerts",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMENkZ195ZzE1QzVDc0ZaWWlOV3dDN3FfakU3TFFlUHhEV2VGVklYTmxVd1dfVFRfaGJBZjlqdTNId2RCYU5xRmtKSURCamVVc2ZRbEo4NkxEYzl5XzRqRlJHUHc4NXFTemt6OG94U1A1c3cwbkhXVExGMVhDSThVNFNSeUYtbnlLNGZVTzh0WF93a2VkSUtaUElGQ1lWaVNLbGZQTlNNQnZYVXQ0c0FRczd1cXA2dG91b2RRbXJNdWY?oc=5",
-      "sources": 3,
+      "sources": 4,
       "county": "Fulton County"
     },
     {
@@ -10397,8 +10497,8 @@
       "county": "Rutherford County",
       "signals": {
         "repeat": {
-          "prior": 2,
-          "first": "2026-11-09",
+          "prior": 1,
+          "first": "2026-11-10",
           "window_days": 7
         }
       }
@@ -10501,14 +10601,7 @@
       "src": "Hindustan Times",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdTB0WnlWd0VQZFQ4UHZJX2pIbDVwS0ZJSFEzRERqRXBTR3ZGaEJqcUhZOXVEVDY4VjRxQzIwX3N0b2V5T0dVeTc0bUdJczZYTEFlNXVlVVpWOWhPa2ZBdEplZ2s5OUFRZHhLV3pjWm4yV2R3NS1FNjZNVUF2WVNfYUU2RzdIMXBaOW1QbXRpbDhSVUdHY1pkQlJGWVdWdjNhQVNDTmNJN1E0VG0xWUMyY1hSYi15S0JkMjRia1ItMVR4RXJiRmtXLU15cmgwaTI3WHd4LV9NTktTWXNsZVpVVjFjQVVfSmRGZlVkUtIB8gFBVV95cUxOZE9yUzdScHloYzJLaHI3bVZzd0xqUFI3dk11RnVPVW04ZjhtNWF3R3VwRWs4NGJncHdMOElpdkwxVVRXcXBJTzc1TldIMUthZHRJSGk1c0Nla2Q2Z2p6YTNpMzhYc1BSdHJuTjM2cDV3enNzZTBVc01jeUF6RTNBMC1RbVlsWDI3ZmJFcURRYmcweFo3TENaclhOb0w1Zk9NZ2hhaHVEWEFrdEhhZFFhSmN4ZXNhSHFCMzlyemtYc29vQkxjdk1PSzI2V3Fzd3oyVVpGa1R1OExSTjJGU2h1QnVPdktkRjdmVVdLYklrVWxRUQ?oc=5",
       "sources": 4,
-      "county": "Rutherford County",
-      "signals": {
-        "repeat": {
-          "prior": 1,
-          "first": "2026-11-09",
-          "window_days": 7
-        }
-      }
+      "county": "Rutherford County"
     },
     {
       "id": 1765,
@@ -10728,14 +10821,7 @@
       "src": "ABC7 WWSB",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdEFJU0tZVEVKdlpEOGpXMVNydXRfd2tZbkJFQXFzd3ZYZE5SemNKdDNBVEQybXJvc0dvQWNHZEFEcnZpNkl3ZkMyRlBOQ3lqc0FFX2hyZHBfbGNuS2VtNWpjVV8wUHJ0NV8tbU95NVdkZlR6NWhZZTRhQlBUd3lwS1BsNGdaX3I2TXc?oc=5",
       "sources": 1,
-      "county": "Sarasota County",
-      "signals": {
-        "wave": {
-          "key": "2026-11-09|United States|Florida",
-          "counties": 3,
-          "events": 3
-        }
-      }
+      "county": "Sarasota County"
     },
     {
       "id": 1755,
@@ -10855,14 +10941,7 @@
       "src": "Local 3 News",
       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPa1d4QzJFTkR3bC1oQnR2MFpqZWJYbHRVVk93LUNlWFdaOG4wRllkcmU3RmZFTkpIZmZiVkd4X1hvREQtWmFTbkZvb3A2RTdQNkxGV0lnOFhIc0V0ZnFzVTlicW5WR1Y0VEdjNDRKX3FfSi1US0tqWEtURHd4QzlCdEd6UFVmS21lNzAxWUhTbE1YNXBhYWZNdUlmZzRrXzM4OFN5RHpWdDFaZHFVSUozYlBVSzU2YkhkOTdDS0xMc0ZFdVMtbVpvX3V6WjRDbE9zVDFvMmJGWGNCMTBvalVsN0Judm9sR2tUZE9DRXhkLVB1RmM?oc=5",
       "sources": 4,
-      "county": "Miami-Dade County",
-      "signals": {
-        "wave": {
-          "key": "2026-11-09|United States|Florida",
-          "counties": 3,
-          "events": 3
-        }
-      }
+      "county": "Miami-Dade County"
     },
     {
       "id": 1748,
@@ -10882,14 +10961,7 @@
       "src": "WEAR-TV",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTXE0UkpaWG5LVUdxR0Nqd1lLTFVXeHhvZ0Z1cXpTMVVlVUUxZ0tGaE9ZN2JmbWtoS0twYWJrZ0xlaWx4OXdJY0FsTHJKQXdHRFpaRGVNTFFFbGduekM0WUUwMURTU29YTkJZdUNvUlR1WGNMVXV5OV9LLVQ2dFE0cmNLRklBbmZIV0FsbWctRVFkSkxCcmpUbDVFTXFlWGtVbUY5akRfUHZTNDBjUFJVMV8xTjk?oc=5",
       "sources": 1,
-      "county": "Escambia County",
-      "signals": {
-        "wave": {
-          "key": "2026-11-09|United States|Florida",
-          "counties": 3,
-          "events": 3
-        }
-      }
+      "county": "Escambia County"
     },
     {
       "id": 1747,
@@ -29914,34 +29986,14 @@
   ],
   "signals": {
     "version": "1",
-    "computed": "2026-12-24",
+    "computed": "2026-12-25",
     "definitions": {
       "repeat": "another hoax threat in the same county within the prior 7 days (~2x base rate; usually a local serial offender)",
       "wave": "same-day hoax threats in 3+ counties of one state (remote-caller sweep)",
       "stacked": "one call claiming both a bomb and an active shooter"
     },
-    "waves": [
-      {
-        "date": "2026-12-10",
-        "country": "United States",
-        "region": "Ohio",
-        "counties": 3,
-        "events": 3,
-        "key": "2026-12-10|United States|Ohio"
-      }
-    ],
+    "waves": [],
     "repeat_counties": [
-      {
-        "county": "Knox County",
-        "region": "Tennessee",
-        "country": "United States",
-        "events": 3,
-        "dates": [
-          "2026-12-10",
-          "2026-12-11",
-          "2026-12-13"
-        ]
-      },
       {
         "county": "Penobscot County",
         "region": "Maine",
@@ -29951,6 +30003,16 @@
           "2026-12-16",
           "2026-12-19",
           "2026-12-21"
+        ]
+      },
+      {
+        "county": "Knox County",
+        "region": "Tennessee",
+        "country": "United States",
+        "events": 2,
+        "dates": [
+          "2026-12-11",
+          "2026-12-13"
         ]
       },
       {
@@ -30017,32 +30079,30 @@
     "stacked_recent": [],
     "headline": {
       "country": "United States",
-      "from": "2026-12-10",
-      "to": "2026-12-23",
+      "from": "2026-12-11",
+      "to": "2026-12-24",
       "days": 14,
       "hoax": {
-        "total": 67,
-        "bomb": 51,
+        "total": 64,
+        "bomb": 48,
         "swatting": 16,
-        "schools": 34,
+        "schools": 30,
         "by_sector": {
-          "K-12": 27,
-          "Retail": 9,
+          "K-12": 23,
+          "Retail": 10,
           "Higher Ed": 7,
           "Other": 7,
           "Healthcare": 4,
           "Workplace": 4,
           "Venue": 3,
           "Worship": 3,
-          "Government": 2,
-          "Transit": 1
+          "Government": 3
         },
         "states": 27,
         "confirmed_hoax": 14,
-        "arrests": 6,
-        "under_investigation": 41,
+        "arrests": 8,
+        "under_investigation": 36,
         "per_day": {
-          "2026-12-10": 6,
           "2026-12-11": 5,
           "2026-12-12": 3,
           "2026-12-13": 5,
@@ -30055,10 +30115,10 @@
           "2026-12-20": 4,
           "2026-12-21": 6,
           "2026-12-22": 2,
-          "2026-12-23": 1
+          "2026-12-23": 1,
+          "2026-12-24": 3
         },
         "per_day_schools": {
-          "2026-12-10": 4,
           "2026-12-11": 4,
           "2026-12-12": 1,
           "2026-12-13": 1,
@@ -30071,24 +30131,25 @@
           "2026-12-20": 2,
           "2026-12-21": 1,
           "2026-12-22": 0,
-          "2026-12-23": 1
+          "2026-12-23": 1,
+          "2026-12-24": 0
         }
       },
       "suspicious_mail": {
-        "total": 23,
+        "total": 25,
         "government": 2
       }
     }
   },
   "last_run": {
-    "ingested": 138,
+    "ingested": 137,
     "skipped_seen": 120,
-    "recognized": 4,
-    "new": 1,
+    "recognized": 13,
+    "new": 5,
     "updated": 0,
-    "rejected": 13,
+    "rejected": 4,
     "errors": 0,
-    "attempted": 18,
+    "attempted": 17,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -30118,7 +30179,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 52
+        "items": 54
       },
       {
         "edition": "CA:en",
@@ -30136,6 +30197,6 @@
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-24T21:59:10.915912Z"
+    "ran_at": "2026-12-25T02:34:13.727807Z"
   }
 }
