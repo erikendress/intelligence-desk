@@ -1,7 +1,54 @@
 {
-  "generated": "2026-12-25T10:28:02.250295Z",
-  "count": 1477,
+  "generated": "2026-12-25T17:44:19.966234Z",
+  "count": 1480,
   "incidents": [
+    {
+      "id": 2281,
+      "country": "United States",
+      "date": "2026-12-25",
+      "school": "High Point Medical Center",
+      "city": "High Point",
+      "state": "North Carolina",
+      "sector": "Healthcare",
+      "type": "Credible Threat",
+      "response": "Lockdown",
+      "outcome": "Arrest made",
+      "cluster": "High Point Medical Center stabbing 2026-12-25",
+      "notes": "High Point Medical Center lockdown lifted after mother stabbed, son charged",
+      "lat": 35.9557,
+      "lng": -80.0053,
+      "src": "WXII",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYXJGV095N3hiY0JyZHA3eFRhbWszRXVsb19QaEpPSGtWck9UNmdNSXBHYXh6UmRhcm1pX0FpNE1adWk0dVRRNmx4Wm8xNTlITWxyeXd1QS12RFFCV05QWEJQbkJqLWV4eGdTUjA3YTk3dmxmLUw5Y1NGOGVBbzlFLVA5MU1SMm45eExKU3d3SmZsQk9odURTd0pyUDVoLTd6THlr?oc=5",
+      "sources": 1,
+      "county": "Guilford County"
+    },
+    {
+      "id": 2279,
+      "country": "United States",
+      "date": "2026-12-25",
+      "school": "TidalHealth in Salisbury",
+      "city": "Salisbury",
+      "state": "Maryland",
+      "sector": "Healthcare",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Under investigation",
+      "cluster": "TidalHealth Salisbury bomb threat 2026-12-25",
+      "notes": "TidalHealth in Salisbury resumes normal operations after Christmas morning bomb threat",
+      "lat": 38.366,
+      "lng": -75.601,
+      "src": "CoastTV",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOcHYxWE1JanZ5dHEzOUd2RWVBQU80cDMxUGFXX3g3RHB4eUY4X0Fjc3g4am9VMEFhdW5IZW5HZUJndF9CckFyQkhIYlZrM09IOWcyU0pGN2VUWVJPbE5vRDRUOTFZWGcwSTNnRmI1TVhGYnc5M1V1V1NRMkN2WkFhS3FlTHFGU2JKZTV1Snl0THNhM1g1VGw1RXM1QXF3QUwwQ2RRRXZyY1ROQU1KX0FnWDR0c24ycTBBZnFaLVJVZkVfcHJmamlXOGFScDBWQ3VLajNDcUVidnRFNk1aaS1nUE90U1dNS0J2SEtueFUweW5TNlo5UzVXQw?oc=5",
+      "sources": 1,
+      "county": "Wicomico County",
+      "signals": {
+        "repeat": {
+          "prior": 1,
+          "first": "2026-12-18",
+          "window_days": 7
+        }
+      }
+    },
     {
       "id": 2275,
       "country": "United States",
@@ -41,6 +88,26 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWDZqTEhwdGNDRGl1SkpfUFlxcjBXODNhU0QtNmF6cXRUd2lQckpaTzNlTmFJWU1vZHVLYVdNMVlVM3E3X3czMlZQMktQSDZOMWJEUjV4ZlhhRG5ITmEwU0FiS3JpZHd1N3JkTU9DQkFVUmhIZjFuOEFjMjJwazlVSTZHVE9RWEp1UEk1U19Fb2hvM3BFMGc?oc=5",
       "sources": 3,
       "county": "Sacramento County"
+    },
+    {
+      "id": 2280,
+      "country": "United States",
+      "date": "2026-12-24",
+      "school": "Groveport warehouse",
+      "city": "Groveport",
+      "state": "Ohio",
+      "sector": "Workplace",
+      "type": "Credible Threat",
+      "response": null,
+      "outcome": "Arrest made",
+      "cluster": "Groveport warehouse shooting 2026-12-24",
+      "notes": "Woman shot dead at work inside Groveport warehouse; suspect in custody",
+      "lat": 39.8522,
+      "lng": -82.8869,
+      "src": "WSYX",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOV2hPc1RJNGRkdGRRSGJNQ0p2TEJDckNPRFBNUGpsTUJDMlhHZDY4bkdtSmtnS2JMaWZQZV8wWnFOZm1WeHV2dXdDSUFXZ3d1bzJ1UGFzRU1HZXJtLWZmVFFLaHVtSzZKejU5eWQ1QXpsSk1qTVJKano5QU1IampKR1dqNURhWE9yS2VaU1FVd1QzVFl5OTRkWXNpMWpCV0JkaXM1THBISmNDdHJpVVF4amx3YWZzQWY1SmhFRi12NjJsZWwxRi1JX3VKbVMwQjh5X3Y5cWRxVm5fRW80WTJkNzYtYWhuWDhyUy1CNWI4SnVuU09fcDNNbnpndTRGXzQ?oc=5",
+      "sources": 1,
+      "county": "Franklin County"
     },
     {
       "id": 2276,
@@ -139,7 +206,7 @@
       "lng": -97.7474,
       "src": "NewsBreak: Local News & Alerts",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdmphejZ2ZVZXTlZUbFNhYmFYaHhQTkJ1TUxCeDBTU2dJcnowTjM1Z2Eta0FQR0pkRXQxTUZlT2hlVHpDbFoySkNUYXN4UTNiaHNTQ1F0T0ltSE14ZjIyMkVZVktnbUhOVFBLNGsxMmRCNDZsbVR3M3JzSHhmSklrZk9tY2NoVTd4aFM0MEVXMTdXMUx3NmQ2Y0JJNFg4eVFuMklLSjZlcGZudW1PUjl5MFFibDBKc3lXOEE?oc=5",
-      "sources": 2,
+      "sources": 3,
       "county": "Travis County"
     },
     {
@@ -259,7 +326,7 @@
       "lng": -80.1936,
       "src": "NewsBreak: Local News & Alerts",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRmlYOGdSbEM2MUU0ZFQzb3pNNF9WMHFwMXUzcDlWLWtJSzdzeUxaV09QcU1GLUFERUplakFxWEFnR0s5YjZCby01TU1aNmFSUWtpc1Y2LWdZT2M0cUhnWkhmYk8yTU1pWWswVjc0TzN1b1lTS1hGZ1pOejZSQmhteFNFRjgwUE1ES1pvMWFUU1RVa2xaQXhTdnlwalRnbUdUZDRTS2R1OW5BUDE4UWM5SEpGZDlaU25n?oc=5",
-      "sources": 8,
+      "sources": 9,
       "county": "Miami-Dade County"
     },
     {
@@ -30074,6 +30141,16 @@
           "2026-12-18",
           "2026-12-21"
         ]
+      },
+      {
+        "county": "Wicomico County",
+        "region": "Maryland",
+        "country": "United States",
+        "events": 2,
+        "dates": [
+          "2026-12-18",
+          "2026-12-25"
+        ]
       }
     ],
     "stacked_recent": [],
@@ -30142,14 +30219,14 @@
     }
   },
   "last_run": {
-    "ingested": 135,
-    "skipped_seen": 123,
-    "recognized": 6,
-    "new": 0,
+    "ingested": 133,
+    "skipped_seen": 117,
+    "recognized": 5,
+    "new": 3,
     "updated": 0,
-    "rejected": 5,
+    "rejected": 11,
     "errors": 0,
-    "attempted": 12,
+    "attempted": 16,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -30179,7 +30256,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 53
+        "items": 54
       },
       {
         "edition": "CA:en",
@@ -30197,6 +30274,6 @@
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-25T10:28:02.233332Z"
+    "ran_at": "2026-12-25T17:44:19.943603Z"
   }
 }
