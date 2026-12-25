@@ -1,7 +1,27 @@
 {
-  "generated": "2026-12-25T17:44:19.966234Z",
-  "count": 1480,
+  "generated": "2026-12-25T22:52:31.908556Z",
+  "count": 1481,
   "incidents": [
+    {
+      "id": 2282,
+      "country": "United States",
+      "date": "2026-12-25",
+      "school": "Miami Airport",
+      "city": "Miami",
+      "state": "Florida",
+      "sector": "Transit",
+      "type": "Suspicious Package / Mail",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Miami Airport unattended backpack 2026-12-25",
+      "notes": "Unattended backpack reported at airport lower level, Miami FL",
+      "lat": 25.7742,
+      "lng": -80.1936,
+      "src": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeG9zMDdFaHJOWEZmZ0pNem9td1lhSHloRzI2UWJ2SHZxc1VuQ2IyRUtZcF9iQWNPeVJoZW01S1pucF9xQzNIVDNYZFpkdXktNGNYQ2J5dElxaDR6OGdSc05xTW5KOHFRTnVFRy04Q3ZEWl9YeE51bGNJdHppTnpvVzA3bmg0NFJrS2lMOFIwcUE3LW82Zm8wNDRRMV9ncDBoU2tlSjJ0LWhsTWU3SEM3U0xxSEJMQTRsakMxZ1NwVjQ?oc=5",
+      "sources": 1,
+      "county": "Miami-Dade County"
+    },
     {
       "id": 2281,
       "country": "United States",
@@ -86,7 +106,7 @@
       "lng": -121.3829,
       "src": "KCRA",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWDZqTEhwdGNDRGl1SkpfUFlxcjBXODNhU0QtNmF6cXRUd2lQckpaTzNlTmFJWU1vZHVLYVdNMVlVM3E3X3czMlZQMktQSDZOMWJEUjV4ZlhhRG5ITmEwU0FiS3JpZHd1N3JkTU9DQkFVUmhIZjFuOEFjMjJwazlVSTZHVE9RWEp1UEk1U19Fb2hvM3BFMGc?oc=5",
-      "sources": 3,
+      "sources": 4,
       "county": "Sacramento County"
     },
     {
@@ -206,7 +226,7 @@
       "lng": -97.7474,
       "src": "NewsBreak: Local News & Alerts",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdmphejZ2ZVZXTlZUbFNhYmFYaHhQTkJ1TUxCeDBTU2dJcnowTjM1Z2Eta0FQR0pkRXQxTUZlT2hlVHpDbFoySkNUYXN4UTNiaHNTQ1F0T0ltSE14ZjIyMkVZVktnbUhOVFBLNGsxMmRCNDZsbVR3M3JzSHhmSklrZk9tY2NoVTd4aFM0MEVXMTdXMUx3NmQ2Y0JJNFg4eVFuMklLSjZlcGZudW1PUjl5MFFibDBKc3lXOEE?oc=5",
-      "sources": 3,
+      "sources": 4,
       "county": "Travis County"
     },
     {
@@ -326,7 +346,7 @@
       "lng": -80.1936,
       "src": "NewsBreak: Local News & Alerts",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRmlYOGdSbEM2MUU0ZFQzb3pNNF9WMHFwMXUzcDlWLWtJSzdzeUxaV09QcU1GLUFERUplakFxWEFnR0s5YjZCby01TU1aNmFSUWtpc1Y2LWdZT2M0cUhnWkhmYk8yTU1pWWswVjc0TzN1b1lTS1hGZ1pOejZSQmhteFNFRjgwUE1ES1pvMWFUU1RVa2xaQXhTdnlwalRnbUdUZDRTS2R1OW5BUDE4UWM5SEpGZDlaU25n?oc=5",
-      "sources": 9,
+      "sources": 11,
       "county": "Miami-Dade County"
     },
     {
@@ -30219,14 +30239,14 @@
     }
   },
   "last_run": {
-    "ingested": 133,
-    "skipped_seen": 117,
+    "ingested": 138,
+    "skipped_seen": 127,
     "recognized": 5,
-    "new": 3,
+    "new": 1,
     "updated": 0,
-    "rejected": 11,
+    "rejected": 6,
     "errors": 0,
-    "attempted": 16,
+    "attempted": 11,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -30242,7 +30262,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 53
+        "items": 56
       },
       {
         "edition": "GB:en",
@@ -30274,6 +30294,6 @@
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-25T17:44:19.943603Z"
+    "ran_at": "2026-12-25T22:52:31.890640Z"
   }
 }
