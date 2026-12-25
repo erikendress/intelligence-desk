@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T02:34:13.748038Z",
+  "generated": "2026-12-25T10:28:02.250295Z",
   "count": 1477,
   "incidents": [
     {
@@ -19,14 +19,14 @@
       "lng": -121.4939,
       "src": "ABC10",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcWxtcC03b1NTWjVYblU4c2dOclB4Z2d0T24wcnAyb1p4c0Y1YkV0Z1JsZ0hXWC12Z1NtMjdkNkNXMXZoNTNnOXZURFdXU2dCYjRCRUxteWthd0hZa3RlNlllNmstekgxNkxnTlpHUTJMdGhuaDVLbXMyNVN4ZWYxaVdBUWVCQWlHUmxobGEwS3hYMklCX0ZWMVJDZjJIQk5TTmdKYU5BOEV2NzNIWUVuRG1YMF9uV1lSWDRRc1pac3RoNFhrU0l3WXdTQnpfWTVJNVhuRU01Y0Y4c0VnbVRDT0ZxUVNRUQ?oc=5",
-      "sources": 2,
+      "sources": 3,
       "county": "Sacramento County"
     },
     {
       "id": 2274,
       "country": "United States",
       "date": "2026-12-25",
-      "school": "Cinemark Theater",
+      "school": "Cinemark theater in Arden-Arcade",
       "city": "Arden-Arcade",
       "state": "California",
       "sector": "Venue",
@@ -39,7 +39,7 @@
       "lng": -121.3829,
       "src": "KCRA",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWDZqTEhwdGNDRGl1SkpfUFlxcjBXODNhU0QtNmF6cXRUd2lQckpaTzNlTmFJWU1vZHVLYVdNMVlVM3E3X3czMlZQMktQSDZOMWJEUjV4ZlhhRG5ITmEwU0FiS3JpZHd1N3JkTU9DQkFVUmhIZjFuOEFjMjJwazlVSTZHVE9RWEp1UEk1U19Fb2hvM3BFMGc?oc=5",
-      "sources": 1,
+      "sources": 3,
       "county": "Sacramento County"
     },
     {
@@ -107,11 +107,11 @@
       "country": "United States",
       "date": "2026-12-24",
       "school": "Clermont County Courthouse",
-      "city": null,
+      "city": "Batavia",
       "state": "Ohio",
       "sector": "Government",
       "type": "Bomb Threat",
-      "response": null,
+      "response": "Evacuation",
       "outcome": "Arrest made",
       "cluster": "Clermont County Courthouse bomb threat 2026-12-24",
       "notes": "Man accused of making bomb threat to Clermont County Courthouse",
@@ -119,7 +119,7 @@
       "lng": -84.1566,
       "src": "WLWT",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWGw2WmxNbnM2TzA5S3AzMGZacTRJQXpUN0VvbnJzeFZjSFFoTGlXYTcwVnlONTh6dld4OTJzbHBLd1JhdkItbjFEdUIxWno1QklhQS1UQUxFLUV3bXhIbVlyMTFfYWVvenNtWjRDUEU1TGJmSEZMbjVQUjBEZzg5ME9HZmdlNjBQNTAycWJCZ2tYOE83aEpRVjc1aHRIYjNZaTlZY3pyRmJhNWxlR2c?oc=5",
-      "sources": 3,
+      "sources": 4,
       "county": "Clermont County"
     },
     {
@@ -159,7 +159,7 @@
       "lng": -84.3898,
       "src": "NewsBreak: Local News & Alerts",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeUtSdmtsOWliOTd0UnZiQV9GSEZfYlc1cXA0azZiNDJxUTdRSHRwTUZkQmRXaDVscncweXVtZno3dUZVekIwU0RBN0U1ZVZzdlFpVElRTjkwVWQ4MExwYnlESGNlQndzbFpGTzhITEI0eE1xQ0RLMWxQUHFzRkxJQ1RXZlNGcE5RWVRDdXBIVWVKdEJSWExYT3JqdTY4ZjFOSEFEMUotSUpNamRPc3FCZENjbDNiN3hfU1lB?oc=5",
-      "sources": 1,
+      "sources": 2,
       "county": "Fulton County"
     },
     {
@@ -259,7 +259,7 @@
       "lng": -80.1936,
       "src": "NewsBreak: Local News & Alerts",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRmlYOGdSbEM2MUU0ZFQzb3pNNF9WMHFwMXUzcDlWLWtJSzdzeUxaV09QcU1GLUFERUplakFxWEFnR0s5YjZCby01TU1aNmFSUWtpc1Y2LWdZT2M0cUhnWkhmYk8yTU1pWWswVjc0TzN1b1lTS1hGZ1pOejZSQmhteFNFRjgwUE1ES1pvMWFUU1RVa2xaQXhTdnlwalRnbUdUZDRTS2R1OW5BUDE4UWM5SEpGZDlaU25n?oc=5",
-      "sources": 7,
+      "sources": 8,
       "county": "Miami-Dade County"
     },
     {
@@ -30142,14 +30142,14 @@
     }
   },
   "last_run": {
-    "ingested": 137,
-    "skipped_seen": 120,
-    "recognized": 13,
-    "new": 5,
+    "ingested": 135,
+    "skipped_seen": 123,
+    "recognized": 6,
+    "new": 0,
     "updated": 0,
-    "rejected": 4,
+    "rejected": 5,
     "errors": 0,
-    "attempted": 17,
+    "attempted": 12,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -30179,7 +30179,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 54
+        "items": 53
       },
       {
         "edition": "CA:en",
@@ -30193,10 +30193,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 54
+        "items": 53
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-25T02:34:13.727807Z"
+    "ran_at": "2026-12-25T10:28:02.233332Z"
   }
 }
