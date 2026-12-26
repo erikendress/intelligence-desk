@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-25T22:52:31.908556Z",
-  "count": 1481,
+  "generated": "2026-12-26T02:58:39.638916Z",
+  "count": 1482,
   "incidents": [
     {
       "id": 2282,
       "country": "United States",
       "date": "2026-12-25",
-      "school": "Miami Airport",
+      "school": "Miami International Airport",
       "city": "Miami",
       "state": "Florida",
       "sector": "Transit",
@@ -19,7 +19,7 @@
       "lng": -80.1936,
       "src": "NewsBreak: Local News & Alerts",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeG9zMDdFaHJOWEZmZ0pNem9td1lhSHloRzI2UWJ2SHZxc1VuQ2IyRUtZcF9iQWNPeVJoZW01S1pucF9xQzNIVDNYZFpkdXktNGNYQ2J5dElxaDR6OGdSc05xTW5KOHFRTnVFRy04Q3ZEWl9YeE51bGNJdHppTnpvVzA3bmg0NFJrS2lMOFIwcUE3LW82Zm8wNDRRMV9ncDBoU2tlSjJ0LWhsTWU3SEM3U0xxSEJMQTRsakMxZ1NwVjQ?oc=5",
-      "sources": 1,
+      "sources": 3,
       "county": "Miami-Dade County"
     },
     {
@@ -108,6 +108,26 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWDZqTEhwdGNDRGl1SkpfUFlxcjBXODNhU0QtNmF6cXRUd2lQckpaTzNlTmFJWU1vZHVLYVdNMVlVM3E3X3czMlZQMktQSDZOMWJEUjV4ZlhhRG5ITmEwU0FiS3JpZHd1N3JkTU9DQkFVUmhIZjFuOEFjMjJwazlVSTZHVE9RWEp1UEk1U19Fb2hvM3BFMGc?oc=5",
       "sources": 4,
       "county": "Sacramento County"
+    },
+    {
+      "id": 2283,
+      "country": "United States",
+      "date": "2026-12-24",
+      "school": "Bravo checkpoint",
+      "city": "Columbus",
+      "state": "Ohio",
+      "sector": "Transit",
+      "type": "Suspicious Package / Mail",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Bravo checkpoint unattended bag 2026-12-24",
+      "notes": "Unattended bag found at Bravo checkpoint, Columbus OH",
+      "lat": 39.9623,
+      "lng": -83.0007,
+      "src": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUldDZlJzRWNwcjRlOGpvYVlmVEQ0TzlJLXVEbFZsQUVIY1RjUGxjUXVTTXFIa2ZLOXRpOTU0Yzh4UW93MTgyNUVvTTE1OTdCSDFaZEpUdFcyN3NlVlFVdllhS0pPZ0x1NUxoZnNndzg3blZhNWZtZV9ZOVhTZlNKVDRxU3llMF9WMXRuY0d1eHMwYkp1Z3pqZ0RQbWhwTkJMWmgwY1pNSlhHaW1YUV9uSjJwSXRFZw?oc=5",
+      "sources": 1,
+      "county": "Franklin County"
     },
     {
       "id": 2280,
@@ -10581,14 +10601,7 @@
       "src": "WSMV",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaFprUzRvWmtzZnlKMzA2NXRzM3NkWEpQWllhTzZnWDFacEZuNFpfUGJKWm0xZno4YnNNSmhfTmZnZFMzbk5ObGhfRW9rVzhRekhtektVdDlkVVNoSnJKMWJWNE1ySFZySnpQVzdFcUtIM3NSci1sd2hlZnhfSi04UDNha2w5SENiM21V?oc=5",
       "sources": 1,
-      "county": "Rutherford County",
-      "signals": {
-        "repeat": {
-          "prior": 1,
-          "first": "2026-11-10",
-          "window_days": 7
-        }
-      }
+      "county": "Rutherford County"
     },
     {
       "id": 1770,
@@ -30073,7 +30086,7 @@
   ],
   "signals": {
     "version": "1",
-    "computed": "2026-12-25",
+    "computed": "2026-12-26",
     "definitions": {
       "repeat": "another hoax threat in the same county within the prior 7 days (~2x base rate; usually a local serial offender)",
       "wave": "same-day hoax threats in 3+ counties of one state (remote-caller sweep)",
@@ -30090,16 +30103,6 @@
           "2026-12-16",
           "2026-12-19",
           "2026-12-21"
-        ]
-      },
-      {
-        "county": "Knox County",
-        "region": "Tennessee",
-        "country": "United States",
-        "events": 2,
-        "dates": [
-          "2026-12-11",
-          "2026-12-13"
         ]
       },
       {
@@ -30120,16 +30123,6 @@
         "dates": [
           "2026-12-14",
           "2026-12-19"
-        ]
-      },
-      {
-        "county": "Metro Vancouver Regional District",
-        "region": "British Columbia",
-        "country": "Canada",
-        "events": 2,
-        "dates": [
-          "2026-12-11",
-          "2026-12-20"
         ]
       },
       {
@@ -30176,31 +30169,30 @@
     "stacked_recent": [],
     "headline": {
       "country": "United States",
-      "from": "2026-12-11",
-      "to": "2026-12-24",
+      "from": "2026-12-12",
+      "to": "2026-12-25",
       "days": 14,
       "hoax": {
-        "total": 64,
-        "bomb": 48,
-        "swatting": 16,
-        "schools": 30,
+        "total": 62,
+        "bomb": 47,
+        "swatting": 15,
+        "schools": 26,
         "by_sector": {
-          "K-12": 23,
+          "K-12": 20,
           "Retail": 10,
-          "Higher Ed": 7,
           "Other": 7,
+          "Higher Ed": 6,
+          "Venue": 5,
           "Healthcare": 4,
           "Workplace": 4,
-          "Venue": 3,
           "Worship": 3,
           "Government": 3
         },
-        "states": 27,
-        "confirmed_hoax": 14,
+        "states": 26,
+        "confirmed_hoax": 13,
         "arrests": 8,
-        "under_investigation": 36,
+        "under_investigation": 35,
         "per_day": {
-          "2026-12-11": 5,
           "2026-12-12": 3,
           "2026-12-13": 5,
           "2026-12-14": 6,
@@ -30213,10 +30205,10 @@
           "2026-12-21": 6,
           "2026-12-22": 2,
           "2026-12-23": 1,
-          "2026-12-24": 3
+          "2026-12-24": 3,
+          "2026-12-25": 3
         },
         "per_day_schools": {
-          "2026-12-11": 4,
           "2026-12-12": 1,
           "2026-12-13": 1,
           "2026-12-14": 4,
@@ -30229,24 +30221,25 @@
           "2026-12-21": 1,
           "2026-12-22": 0,
           "2026-12-23": 1,
-          "2026-12-24": 0
+          "2026-12-24": 0,
+          "2026-12-25": 0
         }
       },
       "suspicious_mail": {
-        "total": 25,
+        "total": 27,
         "government": 2
       }
     }
   },
   "last_run": {
-    "ingested": 138,
-    "skipped_seen": 127,
-    "recognized": 5,
+    "ingested": 129,
+    "skipped_seen": 122,
+    "recognized": 3,
     "new": 1,
     "updated": 0,
-    "rejected": 6,
+    "rejected": 4,
     "errors": 0,
-    "attempted": 11,
+    "attempted": 7,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -30262,38 +30255,38 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 56
-      },
-      {
-        "edition": "GB:en",
-        "q": 0,
-        "route": "direct",
-        "attempt": 1,
-        "items": 60
-      },
-      {
-        "edition": "GB:en",
-        "q": 1,
-        "route": "direct",
-        "attempt": 1,
-        "items": 54
-      },
-      {
-        "edition": "CA:en",
-        "q": 0,
-        "route": "direct",
-        "attempt": 1,
-        "items": 60
-      },
-      {
-        "edition": "CA:en",
-        "q": 1,
-        "route": "direct",
-        "attempt": 1,
         "items": 53
+      },
+      {
+        "edition": "GB:en",
+        "q": 0,
+        "route": "direct",
+        "attempt": 1,
+        "items": 60
+      },
+      {
+        "edition": "GB:en",
+        "q": 1,
+        "route": "direct",
+        "attempt": 1,
+        "items": 52
+      },
+      {
+        "edition": "CA:en",
+        "q": 0,
+        "route": "direct",
+        "attempt": 1,
+        "items": 60
+      },
+      {
+        "edition": "CA:en",
+        "q": 1,
+        "route": "direct",
+        "attempt": 1,
+        "items": 51
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-25T22:52:31.890640Z"
+    "ran_at": "2026-12-26T02:58:39.625324Z"
   }
 }
