@@ -1,7 +1,67 @@
 {
-  "generated": "2026-12-26T02:58:39.638916Z",
-  "count": 1482,
+  "generated": "2026-12-26T09:55:23.547507Z",
+  "count": 1485,
   "incidents": [
+    {
+      "id": 2286,
+      "country": "United States",
+      "date": "2026-12-25",
+      "school": "7-Eleven",
+      "city": "Central Islip",
+      "state": "New York",
+      "sector": "Retail",
+      "type": "Suspicious Package / Mail",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "7-Eleven Central Islip suspicious bag 2026-12-25",
+      "notes": "Suspicious bag with white powder found at 7-Eleven, Central Islip NY",
+      "lat": 40.7807,
+      "lng": -73.1928,
+      "src": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZjlPX0hxWW5HSDFCUHpsWGVFQ0JJbElldmxleDVWT3RzaF81QVFYeUdoTmJPQjFweDEwZzZkZHUxRE1iek5VODQxNXY2aVJqZ0U3UzVNYVA5S1gzZjJ4VlhtX2w0bWgza1dzRDYyTXdqQjNYN0Y3QTJaZzdFcjRBanlRM1VlMUNtSlBVMjZLZUlrcGxPWjlYdVp3bERsWUdrSENDQXpEWHlUbmljOVdFMmdObVNreVp2N2FvcnlKZzVBTzQ?oc=5",
+      "sources": 1,
+      "county": "Suffolk County"
+    },
+    {
+      "id": 2285,
+      "country": "United States",
+      "date": "2026-12-25",
+      "school": "Hartsfield-Jackson Atlanta International Airport",
+      "city": "Atlanta",
+      "state": "Georgia",
+      "sector": "Transit",
+      "type": "Suspicious Package / Mail",
+      "response": null,
+      "outcome": "Resolved \u2013 no cause found",
+      "cluster": "Atlanta airport unattended backpack 2026-12-25",
+      "notes": "Unattended backpack reported at airport gate, Atlanta GA",
+      "lat": 33.7545,
+      "lng": -84.3898,
+      "src": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVEVpVlNwY0xhSnk2Q1JUa29hcFhZV0ZRanNvT0Z6ZThUUmhnX3BrR3p6SkVUT0llWmpsOHNNR2dhUGlfLWp5UkNTRUdxajUwWVgtdzJ1TVR2TDJubGxKaFllRXBqSFk4ajBVdFB3Z3AtMVg1VXFyNGlyQ3k4SXh6V1lsb0Ytc3VHMkZoVjVYWHhkdmgyT19qbkxPXzB4OVZDTjhwcU9VSWRla2JvV2lQcTNRdG5KZFFpWnc?oc=5",
+      "sources": 4,
+      "county": "Fulton County"
+    },
+    {
+      "id": 2284,
+      "country": "United States",
+      "date": "2026-12-25",
+      "school": "John Glenn Columbus International Airport",
+      "city": "Columbus",
+      "state": "Ohio",
+      "sector": "Transit",
+      "type": "Suspicious Package / Mail",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Columbus airport unattended stroller 2026-12-25",
+      "notes": "Unattended stroller reported at airport arrivals, Columbus OH",
+      "lat": 39.9623,
+      "lng": -83.0007,
+      "src": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTnEwWDVQZllzZmlzNm5Id2hOdG9DMzFOdWpSaWxFY0E2Uk9oNDR0NnQzR2t5MVkzYUpDcHlSQ3BLbHhsS1hDS0JQX1FjbElCTmNaa25jcTdfdWszc3ltUUF3anJfOHRjQ1I1ckJkM0VkZUc2MHlpNGRobU4ybWFYbUw2U0tPWkFQZWxjak9kdVZNWjhxRlRtQnl4RWNmdldfSmRMdUtKQVB4YWJDN1MwbnlOR1FmbE0yZzhSdHg5cWo?oc=5",
+      "sources": 2,
+      "county": "Franklin County"
+    },
     {
       "id": 2282,
       "country": "United States",
@@ -19,7 +79,7 @@
       "lng": -80.1936,
       "src": "NewsBreak: Local News & Alerts",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeG9zMDdFaHJOWEZmZ0pNem9td1lhSHloRzI2UWJ2SHZxc1VuQ2IyRUtZcF9iQWNPeVJoZW01S1pucF9xQzNIVDNYZFpkdXktNGNYQ2J5dElxaDR6OGdSc05xTW5KOHFRTnVFRy04Q3ZEWl9YeE51bGNJdHppTnpvVzA3bmg0NFJrS2lMOFIwcUE3LW82Zm8wNDRRMV9ncDBoU2tlSjJ0LWhsTWU3SEM3U0xxSEJMQTRsakMxZ1NwVjQ?oc=5",
-      "sources": 3,
+      "sources": 8,
       "county": "Miami-Dade County"
     },
     {
@@ -366,7 +426,7 @@
       "lng": -80.1936,
       "src": "NewsBreak: Local News & Alerts",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRmlYOGdSbEM2MUU0ZFQzb3pNNF9WMHFwMXUzcDlWLWtJSzdzeUxaV09QcU1GLUFERUplakFxWEFnR0s5YjZCby01TU1aNmFSUWtpc1Y2LWdZT2M0cUhnWkhmYk8yTU1pWWswVjc0TzN1b1lTS1hGZ1pOejZSQmhteFNFRjgwUE1ES1pvMWFUU1RVa2xaQXhTdnlwalRnbUdUZDRTS2R1OW5BUDE4UWM5SEpGZDlaU25n?oc=5",
-      "sources": 11,
+      "sources": 12,
       "county": "Miami-Dade County"
     },
     {
@@ -30226,20 +30286,20 @@
         }
       },
       "suspicious_mail": {
-        "total": 27,
+        "total": 30,
         "government": 2
       }
     }
   },
   "last_run": {
-    "ingested": 129,
-    "skipped_seen": 122,
-    "recognized": 3,
-    "new": 1,
-    "updated": 0,
-    "rejected": 4,
+    "ingested": 138,
+    "skipped_seen": 124,
+    "recognized": 13,
+    "new": 3,
+    "updated": 1,
+    "rejected": 1,
     "errors": 0,
-    "attempted": 7,
+    "attempted": 14,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -30255,7 +30315,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 53
+        "items": 56
       },
       {
         "edition": "GB:en",
@@ -30269,7 +30329,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 52
+        "items": 57
       },
       {
         "edition": "CA:en",
@@ -30283,10 +30343,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 51
+        "items": 56
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-26T02:58:39.625324Z"
+    "ran_at": "2026-12-26T09:55:23.527108Z"
   }
 }
