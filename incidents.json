@@ -1,7 +1,67 @@
 {
-  "generated": "2026-12-26T09:55:23.547507Z",
-  "count": 1485,
+  "generated": "2026-12-26T16:22:20.750019Z",
+  "count": 1488,
   "incidents": [
+    {
+      "id": 2289,
+      "country": "United States",
+      "date": "2026-12-26",
+      "school": "Philadelphia International Airport",
+      "city": "Philadelphia",
+      "state": "Pennsylvania",
+      "sector": "Transit",
+      "type": "Suspicious Package / Mail",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "PHL_unattended_suitcase_20261226",
+      "notes": "Unattended suitcase reported at airport baggage claim, Philadelphia PA",
+      "lat": 39.9527,
+      "lng": -75.1635,
+      "src": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeUFkN2U5NkREWXZmRElhXzZ5X2JyakZNUzNsaURaa0VkczRXZU1lMXMyeTZHcld6SThZeW1JSDBkcE9oenBQTEZjWENlanRhek9lVjNqWExLWmc4ajl4YmVIUVpKWGt4SzlfclJocGpUUHBxUndCVGNxTW5qX2ZZeUJiLWViNXBIWFV0U2huN1R5UU1mM3NRTDNtbEk0SzVPRmNqbUtMYmZmcldfMTAtVGxXak01d3U2bmo4dURaR2lTTnF0RngyLXhB?oc=5",
+      "sources": 1,
+      "county": "Philadelphia County"
+    },
+    {
+      "id": 2288,
+      "country": "United States",
+      "date": "2026-12-25",
+      "school": "Harry Reid International Airport",
+      "city": "Las Vegas",
+      "state": "Nevada",
+      "sector": "Transit",
+      "type": "Suspicious Package / Mail",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Las Vegas airport unattended pouch 2026-12-25",
+      "notes": "Unattended pouch reported at airport gate Charlie 9, Las Vegas NV",
+      "lat": 36.1674,
+      "lng": -115.1484,
+      "src": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYVdzRFBvVWJUeUhFMnY1ZWJNa0hFVTJLZ2MwRXhSV3dMdnh6d2szMjZpeVFnOEV4NXVoQVlQV20zS2F2UHIycFNnRVdsVENIYVlHRXVKOXpTbHQ1QnBYUnFrV2JpOHBmVnRuc01YQXpVcG1ISDBINmdwcW0wUEh1aEtGSmF4dGs4c2s5bUhWTDNwWDR5aWJ6b2plQUtlVWhRWEpnc3BGMWhlUV96Y3REWGhMdkRQenA2ZjN2U3ZVeFp4VGtS?oc=5",
+      "sources": 1,
+      "county": "Clark County"
+    },
+    {
+      "id": 2287,
+      "country": "United States",
+      "date": "2026-12-25",
+      "school": "Austin-Bergstrom International Airport",
+      "city": "Austin",
+      "state": "Texas",
+      "sector": "Transit",
+      "type": "Suspicious Package / Mail",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Austin airport unattended bag 2026-12-26",
+      "notes": "Unattended bag reported at airport baggage claim, Austin TX",
+      "lat": 30.2649,
+      "lng": -97.7474,
+      "src": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZjNqamE1eFlaMVl3R2EyUHVlQTFYUEhZT2hpZ1gzUzNvLVB0cFZIRGxBMUwtLXVBOGxJTVJqYTNPLU1BMm15cGNKWllIdHJQdUVNcU54dVdGVm1vMEVpUnZlXzlONFhLMVdIdmJBVWw2VGNZdVc0Y01aTk03d0tCNnp4NERvQTJUV25WaFI4YkJudmo5bTRoeF9DVFV3S3FQamhjOXhJdEZGNjlCRG9RaHJ0NnBtZDJO?oc=5",
+      "sources": 2,
+      "county": "Travis County"
+    },
     {
       "id": 2286,
       "country": "United States",
@@ -326,7 +386,7 @@
       "lng": -84.3898,
       "src": "NewsBreak: Local News & Alerts",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeUtSdmtsOWliOTd0UnZiQV9GSEZfYlc1cXA0azZiNDJxUTdRSHRwTUZkQmRXaDVscncweXVtZno3dUZVekIwU0RBN0U1ZVZzdlFpVElRTjkwVWQ4MExwYnlESGNlQndzbFpGTzhITEI0eE1xQ0RLMWxQUHFzRkxJQ1RXZlNGcE5RWVRDdXBIVWVKdEJSWExYT3JqdTY4ZjFOSEFEMUotSUpNamRPc3FCZENjbDNiN3hfU1lB?oc=5",
-      "sources": 2,
+      "sources": 4,
       "county": "Fulton County"
     },
     {
@@ -426,7 +486,7 @@
       "lng": -80.1936,
       "src": "NewsBreak: Local News & Alerts",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRmlYOGdSbEM2MUU0ZFQzb3pNNF9WMHFwMXUzcDlWLWtJSzdzeUxaV09QcU1GLUFERUplakFxWEFnR0s5YjZCby01TU1aNmFSUWtpc1Y2LWdZT2M0cUhnWkhmYk8yTU1pWWswVjc0TzN1b1lTS1hGZ1pOejZSQmhteFNFRjgwUE1ES1pvMWFUU1RVa2xaQXhTdnlwalRnbUdUZDRTS2R1OW5BUDE4UWM5SEpGZDlaU25n?oc=5",
-      "sources": 12,
+      "sources": 15,
       "county": "Miami-Dade County"
     },
     {
@@ -30286,20 +30346,20 @@
         }
       },
       "suspicious_mail": {
-        "total": 30,
+        "total": 32,
         "government": 2
       }
     }
   },
   "last_run": {
-    "ingested": 138,
-    "skipped_seen": 124,
-    "recognized": 13,
+    "ingested": 137,
+    "skipped_seen": 122,
+    "recognized": 9,
     "new": 3,
-    "updated": 1,
-    "rejected": 1,
+    "updated": 0,
+    "rejected": 6,
     "errors": 0,
-    "attempted": 14,
+    "attempted": 15,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -30329,7 +30389,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 57
+        "items": 56
       },
       {
         "edition": "CA:en",
@@ -30347,6 +30407,6 @@
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-26T09:55:23.527108Z"
+    "ran_at": "2026-12-26T16:22:20.728458Z"
   }
 }
