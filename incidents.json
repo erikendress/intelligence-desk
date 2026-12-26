@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-26T16:22:20.750019Z",
-  "count": 1488,
+  "generated": "2026-12-26T20:52:33.962995Z",
+  "count": 1489,
   "incidents": [
     {
       "id": 2289,
@@ -39,7 +39,7 @@
       "lng": -115.1484,
       "src": "NewsBreak: Local News & Alerts",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYVdzRFBvVWJUeUhFMnY1ZWJNa0hFVTJLZ2MwRXhSV3dMdnh6d2szMjZpeVFnOEV4NXVoQVlQV20zS2F2UHIycFNnRVdsVENIYVlHRXVKOXpTbHQ1QnBYUnFrV2JpOHBmVnRuc01YQXpVcG1ISDBINmdwcW0wUEh1aEtGSmF4dGs4c2s5bUhWTDNwWDR5aWJ6b2plQUtlVWhRWEpnc3BGMWhlUV96Y3REWGhMdkRQenA2ZjN2U3ZVeFp4VGtS?oc=5",
-      "sources": 1,
+      "sources": 2,
       "county": "Clark County"
     },
     {
@@ -59,7 +59,7 @@
       "lng": -97.7474,
       "src": "NewsBreak: Local News & Alerts",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZjNqamE1eFlaMVl3R2EyUHVlQTFYUEhZT2hpZ1gzUzNvLVB0cFZIRGxBMUwtLXVBOGxJTVJqYTNPLU1BMm15cGNKWllIdHJQdUVNcU54dVdGVm1vMEVpUnZlXzlONFhLMVdIdmJBVWw2VGNZdVc0Y01aTk03d0tCNnp4NERvQTJUV25WaFI4YkJudmo5bTRoeF9DVFV3S3FQamhjOXhJdEZGNjlCRG9RaHJ0NnBtZDJO?oc=5",
-      "sources": 2,
+      "sources": 3,
       "county": "Travis County"
     },
     {
@@ -139,7 +139,7 @@
       "lng": -80.1936,
       "src": "NewsBreak: Local News & Alerts",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeG9zMDdFaHJOWEZmZ0pNem9td1lhSHloRzI2UWJ2SHZxc1VuQ2IyRUtZcF9iQWNPeVJoZW01S1pucF9xQzNIVDNYZFpkdXktNGNYQ2J5dElxaDR6OGdSc05xTW5KOHFRTnVFRy04Q3ZEWl9YeE51bGNJdHppTnpvVzA3bmg0NFJrS2lMOFIwcUE3LW82Zm8wNDRRMV9ncDBoU2tlSjJ0LWhsTWU3SEM3U0xxSEJMQTRsakMxZ1NwVjQ?oc=5",
-      "sources": 8,
+      "sources": 10,
       "county": "Miami-Dade County"
     },
     {
@@ -228,6 +228,26 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWDZqTEhwdGNDRGl1SkpfUFlxcjBXODNhU0QtNmF6cXRUd2lQckpaTzNlTmFJWU1vZHVLYVdNMVlVM3E3X3czMlZQMktQSDZOMWJEUjV4ZlhhRG5ITmEwU0FiS3JpZHd1N3JkTU9DQkFVUmhIZjFuOEFjMjJwazlVSTZHVE9RWEp1UEk1U19Fb2hvM3BFMGc?oc=5",
       "sources": 4,
       "county": "Sacramento County"
+    },
+    {
+      "id": 2290,
+      "country": "United States",
+      "date": "2026-12-24",
+      "school": "Clearwater Airport",
+      "city": "Clearwater",
+      "state": "Florida",
+      "sector": "Transit",
+      "type": "Suspicious Package / Mail",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Clearwater Airport unattended backpack 2026-12-24",
+      "notes": "Unattended backpack reported at airport checkpoint, Clearwater FL",
+      "lat": 27.9659,
+      "lng": -82.8001,
+      "src": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZzVFSERLWnptenROYXZockxmRnc1WkhyQ2llcmgtM3BBTjBZZTVIOWxPVG50anFiZHJaM3VFREx3bWY0VTRjb1d4NzYxRDMwcm9ZMTVWMGdha2I3UWRJVEt2SXlhQjVabkxTTVJhb25RendQM1FlRXFiYWJSTTFQNHlpY3VnX3BtM0FIdkQ2R2lGTmRQZkd4dEJueFk2UTh5NnZiV0JSNmNZdjBVdS12Y28xOWtfWVpONlNheHhlTHR2V3c?oc=5",
+      "sources": 1,
+      "county": "Pinellas County"
     },
     {
       "id": 2283,
@@ -30346,20 +30366,20 @@
         }
       },
       "suspicious_mail": {
-        "total": 32,
+        "total": 33,
         "government": 2
       }
     }
   },
   "last_run": {
-    "ingested": 137,
-    "skipped_seen": 122,
-    "recognized": 9,
-    "new": 3,
+    "ingested": 131,
+    "skipped_seen": 123,
+    "recognized": 5,
+    "new": 1,
     "updated": 0,
-    "rejected": 6,
+    "rejected": 3,
     "errors": 0,
-    "attempted": 15,
+    "attempted": 8,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -30375,7 +30395,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 56
+        "items": 59
       },
       {
         "edition": "GB:en",
@@ -30389,7 +30409,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 56
+        "items": 59
       },
       {
         "edition": "CA:en",
@@ -30403,10 +30423,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 56
+        "items": 59
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-26T16:22:20.728458Z"
+    "ran_at": "2026-12-26T20:52:33.941344Z"
   }
 }
