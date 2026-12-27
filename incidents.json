@@ -1,7 +1,67 @@
 {
-  "generated": "2026-12-26T20:52:33.962995Z",
-  "count": 1489,
+  "generated": "2026-12-27T00:45:56.787621Z",
+  "count": 1494,
   "incidents": [
+    {
+      "id": 2293,
+      "country": "United States",
+      "date": "2026-12-27",
+      "school": "Polaris Mall",
+      "city": "Columbus",
+      "state": "Ohio",
+      "sector": "Retail",
+      "type": "Weapon / Intruder",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Polaris Mall Columbus OH 2026-12-27",
+      "notes": "Gunfire, Active Shooter Threat Reported",
+      "lat": 39.9623,
+      "lng": -83.0007,
+      "src": "Times Now",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQmVVbDhvbnpaUkVsOGdSVTUtMnRfLWxuMFRPSk1nMmFOUldaNXcyUm5UNW5zVXhJQjk2ZF94d3BVRGlZRndpVkNPczh2aWJmQm15a0poREt6LWxQSkFmOGV4c3JiU0hzMGhIY25nLWtKUTRMUjRjd3l2b3J1X3JsNGRtMGdTTmp0TFR3ZHdtSm5pdk5GYzAxbkRFaHJLZ2pkYVlCUDNfSTdDc2g1RVBxTTZvRG9VVzZGNmdSUnBXMEo3ZzJ2WnhHZzln0gHPAUFVX3lxTE82SVJmTG52WWFnR2YwNmRLUi1ZNGxxd1VoX0VGREhYa1dSLS1seXJhcjRYSXF4ZEN0dUVyS01Hd2pYdmtWS1dOb05wbWZvWExwbk9pQURzekoya0pMeGN3Z01vbXpGNkNHWlRtcVRDNTdrZktnSXJRX0pMSlV3RW5GekF4ZDMtOVYzUkNZaVp5SUxxUVVuYm14cERRVHo2SHlfWi1QZ2lGZzRRX0RSMHl3SGVHNzBzZTBJZVRRVHQxdkM3T1lGQVQ2aU9sczJVaw?oc=5",
+      "sources": 1,
+      "county": "Franklin County"
+    },
+    {
+      "id": 2292,
+      "country": "United States",
+      "date": "2026-12-26",
+      "school": "TJ Maxx",
+      "city": "Augusta",
+      "state": "Georgia",
+      "sector": "Retail",
+      "type": "Bomb Threat",
+      "response": "Lockout/Secure",
+      "outcome": "Under investigation",
+      "cluster": "TJ Maxx Augusta Mall bomb threat 2026-12-26",
+      "notes": "Police respond to bomb threat at TJ Maxx near Augusta Mall in Georgia; nearby businesses secured",
+      "lat": 33.471,
+      "lng": -81.9748,
+      "src": "Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOckotaGdZdnpfOC1CU3B1elE4TVdzdWdNX1VVTUMxbElqbWpueGdiVjNmSGFDUHl2cHE0c3hHUHpwbFFISDdoZVdKZUp2bnlFc3RaLWJkYXZLdkNsdF82bWdic0xPSjFyeFJWdjc5YVRLNmE4WklOMUh5Q3BZNHBuRWZjRzhWNXpob1ZzVFV3dkVZNHMyb3JrRVplRm5NLW8zSk5zV1RYeDZMQlJ2dE8xY0dscFBmUEdacHcySlJpa3JvY3lmZGR3Z0JyaExaTEMzaTlod25JZURrN28yeF9qNmhaR0ptX1k?oc=5",
+      "sources": 2,
+      "county": "Richmond County"
+    },
+    {
+      "id": 2291,
+      "country": "United States",
+      "date": "2026-12-26",
+      "school": "Walmart",
+      "city": "Bossier City",
+      "state": "Louisiana",
+      "sector": "Retail",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Under investigation",
+      "cluster": "Bossier City Walmart bomb threat 2026-12-26",
+      "notes": "Walmart in Bossier City being evacuated after bomb threat, police say",
+      "lat": 32.5159,
+      "lng": -93.7337,
+      "src": "KSLA",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMTJBR00zQkdWZDdSXzNQVHkybGhwQ2pkNHdmb0JlRGt6ZkJaTVo1VExIbHE1TEhMLVNWZFZnWEFvMWtOU1MtaUQ2VVpqZHk4TnlTQVRlZkV0dXB2VTdpbE5wbVFiNW90UXRjRUhPZEg5Tzk5LWQyM1BqcmFYSFRWcVpkYTU1clY1Y0hvbXNubUQwUExXSml3YU9paC1PMmvSAbMBQVVfeXFMTUdibkN2S0VIaXFHdzA0Wk4wRkx4MjJPRUJWWG84b25qQ1JpVmxPR3dtc1Y5WW1WTVdPWnNhZHJHYnFhbnJ3dUtWckhHZHZTaWZ5V21HZmVZXzBuMDktRnFhaEZsM29ibUxiMWV1ZEktOFM0ZFZZaGFKZkt1aDB3LXRSdFZTS1lCNzV5VWZRN0FkUkY3Wko2OWgyNEVkM3lPV1J5b2NVLWF0QnJ0VVhDbWpzS1U?oc=5",
+      "sources": 1,
+      "county": "Bossier Parish"
+    },
     {
       "id": 2289,
       "country": "United States",
@@ -39,7 +99,7 @@
       "lng": -115.1484,
       "src": "NewsBreak: Local News & Alerts",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYVdzRFBvVWJUeUhFMnY1ZWJNa0hFVTJLZ2MwRXhSV3dMdnh6d2szMjZpeVFnOEV4NXVoQVlQV20zS2F2UHIycFNnRVdsVENIYVlHRXVKOXpTbHQ1QnBYUnFrV2JpOHBmVnRuc01YQXpVcG1ISDBINmdwcW0wUEh1aEtGSmF4dGs4c2s5bUhWTDNwWDR5aWJ6b2plQUtlVWhRWEpnc3BGMWhlUV96Y3REWGhMdkRQenA2ZjN2U3ZVeFp4VGtS?oc=5",
-      "sources": 2,
+      "sources": 3,
       "county": "Clark County"
     },
     {
@@ -230,6 +290,46 @@
       "county": "Sacramento County"
     },
     {
+      "id": 2295,
+      "country": "United Kingdom",
+      "date": "2026-12-24",
+      "school": "Pontypridd Library",
+      "city": "Pontypridd",
+      "state": "Wales",
+      "sector": "Other",
+      "type": "Under investigation",
+      "response": "Lockout/Secure",
+      "outcome": "Under investigation",
+      "cluster": "Pontypridd_Library_20261224",
+      "notes": "Part of Pontypridd town centre cordoned off after Christmas Eve call to library",
+      "lat": 51.6001,
+      "lng": -3.3449,
+      "src": "Herald.Wales",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMU1aOGhMdGRvVlF6T0dxWHpEQUcyY2Iydml5MElKLXR1V0lOX1kzZjgxOFVOcFNMcDYwclVkcEpLVDMyREwzV0g3bkRmYl9EOVZMamJBb2Zabk5RTVFtZ2dJVjE0ckoyV284bU94dGdaVlBHeGtvbHNwLUEwd3A0Q051Q2NJbnRLdk1jVndsYXl6ODIwOXU3T0tnYlgyc2c?oc=5",
+      "sources": 2,
+      "county": "Rhondda Cynon Taf"
+    },
+    {
+      "id": 2294,
+      "country": "United States",
+      "date": "2026-12-24",
+      "school": "Kansas motel",
+      "city": null,
+      "state": "Kansas",
+      "sector": "Other",
+      "type": "Swatting / Active-Shooter Hoax",
+      "response": "Evacuation",
+      "outcome": "Confirmed hoax",
+      "cluster": "Kansas motel false active shooter report 2026-12-24",
+      "notes": "Police: False report of active shooter, victims at Kansas motel",
+      "lat": 38.2731,
+      "lng": -98.5822,
+      "src": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQR2FLWW0xSExSZjJMQnlIanpNUlVYVWtEQ0NXZV9kdXVFWWtLNmg3RC1uOXRLdm1MY3M4MTRaVUhFUVJGbXlJenhDUGNWUnNaY0VuVXdWenFsb3VCZ0kwcm5ELXhod1Jpd0RqdkxoNWJTcERMRGtJS3cwT0lFQ1hNcFV3bjVSLXFXNFlyUHhubEFuNkdncVAwRDluWV9KbTE2cFRFNXdGQ2xyOWxQLWFQTVM0UWZwb0VFNy1GY3pkUEg1dw?oc=5",
+      "sources": 1,
+      "county": null
+    },
+    {
       "id": 2290,
       "country": "United States",
       "date": "2026-12-24",
@@ -326,7 +426,7 @@
       "lng": -77.0616,
       "src": "13WHAM-TV",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNFZqaUdFTWxEeFpoUjNnaDU2OTY0WmhsanFhVlBWaVhYOTc1WmJYWmtmY3ZBNzlCb09ZWWtLdW1XelFnTzdacTBoUkRwRk5PLTQwM1d3eFlEREJEclBDak9xY0RQc2FJaXNUWDh0STBiVElFUEc4MWNpTWFpYmZkbklIQ2Z6cFVQZVR1TEJSU2w5RHFfU0RVdjY0TEliRlBQUVktTk1KM3VhVGVselpudXU0M21TQWRPT0Y2NFY0cU5oQms?oc=5",
-      "sources": 1,
+      "sources": 2,
       "county": "Wayne County"
     },
     {
@@ -366,7 +466,7 @@
       "lng": -84.1566,
       "src": "WLWT",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWGw2WmxNbnM2TzA5S3AzMGZacTRJQXpUN0VvbnJzeFZjSFFoTGlXYTcwVnlONTh6dld4OTJzbHBLd1JhdkItbjFEdUIxWno1QklhQS1UQUxFLUV3bXhIbVlyMTFfYWVvenNtWjRDUEU1TGJmSEZMbjVQUjBEZzg5ME9HZmdlNjBQNTAycWJCZ2tYOE83aEpRVjc1aHRIYjNZaTlZY3pyRmJhNWxlR2c?oc=5",
-      "sources": 4,
+      "sources": 5,
       "county": "Clermont County"
     },
     {
@@ -30226,7 +30326,7 @@
   ],
   "signals": {
     "version": "1",
-    "computed": "2026-12-26",
+    "computed": "2026-12-27",
     "definitions": {
       "repeat": "another hoax threat in the same county within the prior 7 days (~2x base rate; usually a local serial offender)",
       "wave": "same-day hoax threats in 3+ counties of one state (remote-caller sweep)",
@@ -30243,16 +30343,6 @@
           "2026-12-16",
           "2026-12-19",
           "2026-12-21"
-        ]
-      },
-      {
-        "county": "Milwaukee County",
-        "region": "Wisconsin",
-        "country": "United States",
-        "events": 2,
-        "dates": [
-          "2026-12-12",
-          "2026-12-17"
         ]
       },
       {
@@ -30309,31 +30399,30 @@
     "stacked_recent": [],
     "headline": {
       "country": "United States",
-      "from": "2026-12-12",
-      "to": "2026-12-25",
+      "from": "2026-12-13",
+      "to": "2026-12-26",
       "days": 14,
       "hoax": {
         "total": 62,
-        "bomb": 47,
-        "swatting": 15,
-        "schools": 26,
+        "bomb": 48,
+        "swatting": 14,
+        "schools": 25,
         "by_sector": {
           "K-12": 20,
-          "Retail": 10,
+          "Retail": 12,
           "Other": 7,
-          "Higher Ed": 6,
-          "Venue": 5,
+          "Higher Ed": 5,
           "Healthcare": 4,
           "Workplace": 4,
+          "Venue": 4,
           "Worship": 3,
           "Government": 3
         },
-        "states": 26,
-        "confirmed_hoax": 13,
+        "states": 28,
+        "confirmed_hoax": 12,
         "arrests": 8,
-        "under_investigation": 35,
+        "under_investigation": 36,
         "per_day": {
-          "2026-12-12": 3,
           "2026-12-13": 5,
           "2026-12-14": 6,
           "2026-12-15": 5,
@@ -30345,11 +30434,11 @@
           "2026-12-21": 6,
           "2026-12-22": 2,
           "2026-12-23": 1,
-          "2026-12-24": 3,
-          "2026-12-25": 3
+          "2026-12-24": 4,
+          "2026-12-25": 3,
+          "2026-12-26": 2
         },
         "per_day_schools": {
-          "2026-12-12": 1,
           "2026-12-13": 1,
           "2026-12-14": 4,
           "2026-12-15": 4,
@@ -30362,24 +30451,25 @@
           "2026-12-22": 0,
           "2026-12-23": 1,
           "2026-12-24": 0,
-          "2026-12-25": 0
+          "2026-12-25": 0,
+          "2026-12-26": 0
         }
       },
       "suspicious_mail": {
-        "total": 33,
-        "government": 2
+        "total": 32,
+        "government": 0
       }
     }
   },
   "last_run": {
-    "ingested": 131,
-    "skipped_seen": 123,
-    "recognized": 5,
-    "new": 1,
+    "ingested": 151,
+    "skipped_seen": 107,
+    "recognized": 10,
+    "new": 5,
     "updated": 0,
-    "rejected": 3,
+    "rejected": 34,
     "errors": 0,
-    "attempted": 8,
+    "attempted": 44,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -30423,10 +30513,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 59
+        "items": 49
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-26T20:52:33.941344Z"
+    "ran_at": "2026-12-27T00:45:56.765118Z"
   }
 }
