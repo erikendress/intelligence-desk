@@ -1,7 +1,87 @@
 {
-  "generated": "2026-12-27T00:45:56.787621Z",
-  "count": 1494,
+  "generated": "2026-12-27T07:12:26.120831Z",
+  "count": 1500,
   "incidents": [
+    {
+      "id": 2299,
+      "country": "United States",
+      "date": "2026-12-27",
+      "school": "Walmart",
+      "city": "Bossier City",
+      "state": "Louisiana",
+      "sector": "Retail",
+      "type": "Suspicious Package / Mail",
+      "response": "Evacuation",
+      "outcome": "Resolved \u2013 no cause found",
+      "cluster": "Bossier City Walmart evacuation 2026-12-27",
+      "notes": "No explosives found after Bossier City Walmart evacuation",
+      "lat": 32.5159,
+      "lng": -93.7337,
+      "src": "KTALnews.com",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNR21HREtySEpUdXJnTGNMYXpEaXZzU05xZllMSTZBbFNqRjdrWkRUX0s4WUFwbkpFVDZwckNJYVVncVZBWjNpaGZwOGhEUWFMM3pBdHhLMlc0MGhKWVlsWE1IYXZKRGs0a3lPLVJ4R0hsSmRNZ2tNMDhZM3A3cTA1bzNwaVZ4WTIxZU5tRdIBkgFBVV95cUxOUUp4d1VBOFc4dlJHcWdlWHFaQzFPQVRBSXB5ajBIOWo2MVJkLUlWdmZIY1RMWGU4X2lvT1Jkb2JRNEVGbGk0SFpBXzF5R3Z0eUhwQXFteDhkNkExTzNLbnZybUE3Q3hqMDJGR3Z4aS1zQUdPN0M2dlM5UElKQmhjaThQWmRVSXhNQ0lyY25YSHgyQQ?oc=5",
+      "sources": 1,
+      "county": "Bossier Parish"
+    },
+    {
+      "id": 2298,
+      "country": "United States",
+      "date": "2026-12-27",
+      "school": "American Dream",
+      "city": "East Rutherford",
+      "state": "New Jersey",
+      "sector": "Retail",
+      "type": "Swatting / Active-Shooter Hoax",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "American Dream active shooter calls 2026-12-27",
+      "notes": "Active shooter calls draw big police presence to American Dream",
+      "lat": 40.9678,
+      "lng": -74.0563,
+      "src": "Bergen Record",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVjNvc1NsZ0JTZ2tuVEJSWkFPQnIwRFBpbHFxSm1qYU1NbmhFY3VKUGlBYzNfRkRDWXRhMHluUy0wV2hKRmx4NjBacHByM3l5WjluelFJeC1odG5vOUVsRWtEYWR4eFZYT09wT3BoYlhHRW9WV1FjRHI4Nk5xbXluT3F6c0tlQ2ExeUgyWWpVTTRvWDhTSmkzLTRWeEp5T0tTYXk5ZTZjTFhRWlppMFh5M3RscmM0ejItYWc4NzVOQjZlMU1COU9kYVNNTEk?oc=5",
+      "sources": 3,
+      "county": "Bergen County"
+    },
+    {
+      "id": 2297,
+      "country": "United States",
+      "date": "2026-12-27",
+      "school": "Walmart",
+      "city": "Greensboro",
+      "state": "North Carolina",
+      "sector": "Retail",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Confirmed hoax",
+      "cluster": "Greensboro Walmart bomb threat 2026-12-27",
+      "notes": "Bomb threat prompts evacuation at Greensboro Walmart; police determine threat not credible",
+      "lat": 36.0726,
+      "lng": -79.792,
+      "src": "wfmynews2.com",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPVkhqbjQySTYyTFl6NFA5a09vTGstZktXbVJORER6WTctenZMYmVnQTNBbU1ZVWRRdHdVN0tkX0lSQ0VkVG5NVmFEbjFEdV9ydGRJUGc1NzZFSU9KYkNWYTFUc3U3anRya0E4SGt4cHVfZGcwVHJsQXg5TE5hSUcwNGFmT1BPaGxLeTVnbGdCOFQxeGVudDVnRUVHOS12UDNqUm1ucWotUFFNMGJ3bEdncGNtX3lMczI0Z3B0OExFcjJhMUY2VFc2c1JVNW9TSkVqeXAycml3THk4M1g2dzFyWXBka3FoZVFpSWoxSUhoUktjdFBsd0R3eU40VDFXYzhI?oc=5",
+      "sources": 1,
+      "county": "Guilford County"
+    },
+    {
+      "id": 2296,
+      "country": "United States",
+      "date": "2026-12-27",
+      "school": "Augusta Mall",
+      "city": "Augusta",
+      "state": "Georgia",
+      "sector": "Retail",
+      "type": "Credible Threat",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Augusta_2026-12-27_retail",
+      "notes": "fight at Augusta Mall spark police response",
+      "lat": 33.471,
+      "lng": -81.9748,
+      "src": "The State",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kMzljd0FMOGVGdFRnNm54eFhQUmYxR04ya0IzMVZCYnRIV0FoUlk5U05rRmkxcE1FRUM0RXNLa2R1OTVlWkM1b0dMU0lPYWtSQ0JZaEg1VjhQT19zUUgtcw?oc=5",
+      "sources": 1,
+      "county": "Richmond County"
+    },
     {
       "id": 2293,
       "country": "United States",
@@ -23,10 +103,50 @@
       "county": "Franklin County"
     },
     {
+      "id": 2301,
+      "country": "United States",
+      "date": "2026-12-26",
+      "school": "Albany International Airport",
+      "city": "Albany",
+      "state": "New York",
+      "sector": "Transit",
+      "type": "Suspicious Package / Mail",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Albany airport unattended bag 2026-12-26",
+      "notes": "Unattended bag reported at Albany airport concourse",
+      "lat": 42.6512,
+      "lng": -73.755,
+      "src": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeEFYa1AzQ1ZfZkpsTno5Q1VISzVnbklfRGpIZU1icE9lWjJSYV8tSkExQVFmc1lFLUFwbWE5WW9Tel9ZbGRpaURMdHlvVDE0TGZZN1dJNzg0RGE0a0daeGJjOEZkbWtSTkFsWmJqb3ZQLVYyZXl0T1RiWkNDcmRKWHRQNlVrRHVTLWYtTkpwOGlTc2JpZF9yNEkwdk5zcGJ5SGhwTWx2alZ1b3VVbUlrOGtsanVYMndrWkFCemwyVDdyZw?oc=5",
+      "sources": 1,
+      "county": "Albany County"
+    },
+    {
+      "id": 2300,
+      "country": "United States",
+      "date": "2026-12-26",
+      "school": "TJ Maxx on Wrightsboro Road",
+      "city": null,
+      "state": null,
+      "sector": "Retail",
+      "type": "Bomb Threat",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Wrightsboro Road TJ Maxx bomb threat 2026-12-26",
+      "notes": "Reported bomb threat brings deputies, bomb squad to Wrightsboro Road TJ Maxx",
+      "lat": null,
+      "lng": null,
+      "src": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTXFwSElYZGhYTDFJdmx0OWRtR2VycTgteE9UWFVrY2p3Mlh0X052YWNiWmdOQk42RVNDMDhaUWw0ZFVObjZmM2kwakNDSTQybHVsU3FuYWFDRG9Dcmp3NmFiOXcwaWoxZTJQdXZWWFBINjZ2MUk5OE1PbVZfemxHajNDcWpHSVNjczJCZmdFV0ZXTUZkVURjNzBXVGVaMzFEalpUMEd2TEZncVRSVm5sSjRnaXNtSE1EempaUWhfcllmLWllN3FR?oc=5",
+      "sources": 1,
+      "county": null
+    },
+    {
       "id": 2292,
       "country": "United States",
       "date": "2026-12-26",
-      "school": "TJ Maxx",
+      "school": "T.J. Maxx",
       "city": "Augusta",
       "state": "Georgia",
       "sector": "Retail",
@@ -39,7 +159,7 @@
       "lng": -81.9748,
       "src": "Hindustan Times",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOckotaGdZdnpfOC1CU3B1elE4TVdzdWdNX1VVTUMxbElqbWpueGdiVjNmSGFDUHl2cHE0c3hHUHpwbFFISDdoZVdKZUp2bnlFc3RaLWJkYXZLdkNsdF82bWdic0xPSjFyeFJWdjc5YVRLNmE4WklOMUh5Q3BZNHBuRWZjRzhWNXpob1ZzVFV3dkVZNHMyb3JrRVplRm5NLW8zSk5zV1RYeDZMQlJ2dE8xY0dscFBmUEdacHcySlJpa3JvY3lmZGR3Z0JyaExaTEMzaTlod25JZURrN28yeF9qNmhaR0ptX1k?oc=5",
-      "sources": 2,
+      "sources": 4,
       "county": "Richmond County"
     },
     {
@@ -52,14 +172,14 @@
       "sector": "Retail",
       "type": "Bomb Threat",
       "response": "Evacuation",
-      "outcome": "Under investigation",
+      "outcome": "Confirmed hoax",
       "cluster": "Bossier City Walmart bomb threat 2026-12-26",
       "notes": "Walmart in Bossier City being evacuated after bomb threat, police say",
       "lat": 32.5159,
       "lng": -93.7337,
       "src": "KSLA",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMTJBR00zQkdWZDdSXzNQVHkybGhwQ2pkNHdmb0JlRGt6ZkJaTVo1VExIbHE1TEhMLVNWZFZnWEFvMWtOU1MtaUQ2VVpqZHk4TnlTQVRlZkV0dXB2VTdpbE5wbVFiNW90UXRjRUhPZEg5Tzk5LWQyM1BqcmFYSFRWcVpkYTU1clY1Y0hvbXNubUQwUExXSml3YU9paC1PMmvSAbMBQVVfeXFMTUdibkN2S0VIaXFHdzA0Wk4wRkx4MjJPRUJWWG84b25qQ1JpVmxPR3dtc1Y5WW1WTVdPWnNhZHJHYnFhbnJ3dUtWckhHZHZTaWZ5V21HZmVZXzBuMDktRnFhaEZsM29ibUxiMWV1ZEktOFM0ZFZZaGFKZkt1aDB3LXRSdFZTS1lCNzV5VWZRN0FkUkY3Wko2OWgyNEVkM3lPV1J5b2NVLWF0QnJ0VVhDbWpzS1U?oc=5",
-      "sources": 1,
+      "sources": 3,
       "county": "Bossier Parish"
     },
     {
@@ -119,7 +239,7 @@
       "lng": -97.7474,
       "src": "NewsBreak: Local News & Alerts",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZjNqamE1eFlaMVl3R2EyUHVlQTFYUEhZT2hpZ1gzUzNvLVB0cFZIRGxBMUwtLXVBOGxJTVJqYTNPLU1BMm15cGNKWllIdHJQdUVNcU54dVdGVm1vMEVpUnZlXzlONFhLMVdIdmJBVWw2VGNZdVc0Y01aTk03d0tCNnp4NERvQTJUV25WaFI4YkJudmo5bTRoeF9DVFV3S3FQamhjOXhJdEZGNjlCRG9RaHJ0NnBtZDJO?oc=5",
-      "sources": 3,
+      "sources": 4,
       "county": "Travis County"
     },
     {
@@ -159,7 +279,7 @@
       "lng": -84.3898,
       "src": "NewsBreak: Local News & Alerts",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVEVpVlNwY0xhSnk2Q1JUa29hcFhZV0ZRanNvT0Z6ZThUUmhnX3BrR3p6SkVUT0llWmpsOHNNR2dhUGlfLWp5UkNTRUdxajUwWVgtdzJ1TVR2TDJubGxKaFllRXBqSFk4ajBVdFB3Z3AtMVg1VXFyNGlyQ3k4SXh6V1lsb0Ytc3VHMkZoVjVYWHhkdmgyT19qbkxPXzB4OVZDTjhwcU9VSWRla2JvV2lQcTNRdG5KZFFpWnc?oc=5",
-      "sources": 4,
+      "sources": 6,
       "county": "Fulton County"
     },
     {
@@ -30403,13 +30523,13 @@
       "to": "2026-12-26",
       "days": 14,
       "hoax": {
-        "total": 62,
-        "bomb": 48,
+        "total": 63,
+        "bomb": 49,
         "swatting": 14,
         "schools": 25,
         "by_sector": {
           "K-12": 20,
-          "Retail": 12,
+          "Retail": 13,
           "Other": 7,
           "Higher Ed": 5,
           "Healthcare": 4,
@@ -30419,7 +30539,7 @@
           "Government": 3
         },
         "states": 28,
-        "confirmed_hoax": 12,
+        "confirmed_hoax": 13,
         "arrests": 8,
         "under_investigation": 36,
         "per_day": {
@@ -30436,7 +30556,7 @@
           "2026-12-23": 1,
           "2026-12-24": 4,
           "2026-12-25": 3,
-          "2026-12-26": 2
+          "2026-12-26": 3
         },
         "per_day_schools": {
           "2026-12-13": 1,
@@ -30456,20 +30576,20 @@
         }
       },
       "suspicious_mail": {
-        "total": 32,
+        "total": 33,
         "government": 0
       }
     }
   },
   "last_run": {
-    "ingested": 151,
-    "skipped_seen": 107,
-    "recognized": 10,
-    "new": 5,
-    "updated": 0,
-    "rejected": 34,
+    "ingested": 131,
+    "skipped_seen": 109,
+    "recognized": 15,
+    "new": 6,
+    "updated": 1,
+    "rejected": 7,
     "errors": 0,
-    "attempted": 44,
+    "attempted": 22,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -30485,7 +30605,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 59
+        "items": 60
       },
       {
         "edition": "GB:en",
@@ -30499,7 +30619,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 59
+        "items": 60
       },
       {
         "edition": "CA:en",
@@ -30513,10 +30633,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 49
+        "items": 60
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-27T00:45:56.765118Z"
+    "ran_at": "2026-12-27T07:12:26.102243Z"
   }
 }
