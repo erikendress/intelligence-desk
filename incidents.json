@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-27T07:12:26.120831Z",
-  "count": 1500,
+  "generated": "2026-12-27T14:33:19.914929Z",
+  "count": 1501,
   "incidents": [
     {
       "id": 2299,
@@ -26,12 +26,12 @@
       "id": 2298,
       "country": "United States",
       "date": "2026-12-27",
-      "school": "American Dream",
+      "school": "American Dream Mall",
       "city": "East Rutherford",
       "state": "New Jersey",
       "sector": "Retail",
       "type": "Swatting / Active-Shooter Hoax",
-      "response": null,
+      "response": "Shelter-in-place",
       "outcome": "Under investigation",
       "cluster": "American Dream active shooter calls 2026-12-27",
       "notes": "Active shooter calls draw big police presence to American Dream",
@@ -39,7 +39,7 @@
       "lng": -74.0563,
       "src": "Bergen Record",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVjNvc1NsZ0JTZ2tuVEJSWkFPQnIwRFBpbHFxSm1qYU1NbmhFY3VKUGlBYzNfRkRDWXRhMHluUy0wV2hKRmx4NjBacHByM3l5WjluelFJeC1odG5vOUVsRWtEYWR4eFZYT09wT3BoYlhHRW9WV1FjRHI4Nk5xbXluT3F6c0tlQ2ExeUgyWWpVTTRvWDhTSmkzLTRWeEp5T0tTYXk5ZTZjTFhRWlppMFh5M3RscmM0ejItYWc4NzVOQjZlMU1COU9kYVNNTEk?oc=5",
-      "sources": 3,
+      "sources": 4,
       "county": "Bergen County"
     },
     {
@@ -79,7 +79,7 @@
       "lng": -81.9748,
       "src": "The State",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kMzljd0FMOGVGdFRnNm54eFhQUmYxR04ya0IzMVZCYnRIV0FoUlk5U05rRmkxcE1FRUM0RXNLa2R1OTVlWkM1b0dMU0lPYWtSQ0JZaEg1VjhQT19zUUgtcw?oc=5",
-      "sources": 1,
+      "sources": 2,
       "county": "Richmond County"
     },
     {
@@ -159,7 +159,7 @@
       "lng": -81.9748,
       "src": "Hindustan Times",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOckotaGdZdnpfOC1CU3B1elE4TVdzdWdNX1VVTUMxbElqbWpueGdiVjNmSGFDUHl2cHE0c3hHUHpwbFFISDdoZVdKZUp2bnlFc3RaLWJkYXZLdkNsdF82bWdic0xPSjFyeFJWdjc5YVRLNmE4WklOMUh5Q3BZNHBuRWZjRzhWNXpob1ZzVFV3dkVZNHMyb3JrRVplRm5NLW8zSk5zV1RYeDZMQlJ2dE8xY0dscFBmUEdacHcySlJpa3JvY3lmZGR3Z0JyaExaTEMzaTlod25JZURrN28yeF9qNmhaR0ptX1k?oc=5",
-      "sources": 4,
+      "sources": 7,
       "county": "Richmond County"
     },
     {
@@ -179,7 +179,7 @@
       "lng": -93.7337,
       "src": "KSLA",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMTJBR00zQkdWZDdSXzNQVHkybGhwQ2pkNHdmb0JlRGt6ZkJaTVo1VExIbHE1TEhMLVNWZFZnWEFvMWtOU1MtaUQ2VVpqZHk4TnlTQVRlZkV0dXB2VTdpbE5wbVFiNW90UXRjRUhPZEg5Tzk5LWQyM1BqcmFYSFRWcVpkYTU1clY1Y0hvbXNubUQwUExXSml3YU9paC1PMmvSAbMBQVVfeXFMTUdibkN2S0VIaXFHdzA0Wk4wRkx4MjJPRUJWWG84b25qQ1JpVmxPR3dtc1Y5WW1WTVdPWnNhZHJHYnFhbnJ3dUtWckhHZHZTaWZ5V21HZmVZXzBuMDktRnFhaEZsM29ibUxiMWV1ZEktOFM0ZFZZaGFKZkt1aDB3LXRSdFZTS1lCNzV5VWZRN0FkUkY3Wko2OWgyNEVkM3lPV1J5b2NVLWF0QnJ0VVhDbWpzS1U?oc=5",
-      "sources": 3,
+      "sources": 5,
       "county": "Bossier Parish"
     },
     {
@@ -201,6 +201,26 @@
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeUFkN2U5NkREWXZmRElhXzZ5X2JyakZNUzNsaURaa0VkczRXZU1lMXMyeTZHcld6SThZeW1JSDBkcE9oenBQTEZjWENlanRhek9lVjNqWExLWmc4ajl4YmVIUVpKWGt4SzlfclJocGpUUHBxUndCVGNxTW5qX2ZZeUJiLWViNXBIWFV0U2huN1R5UU1mM3NRTDNtbEk0SzVPRmNqbUtMYmZmcldfMTAtVGxXak01d3U2bmo4dURaR2lTTnF0RngyLXhB?oc=5",
       "sources": 1,
       "county": "Philadelphia County"
+    },
+    {
+      "id": 2302,
+      "country": "United States",
+      "date": "2026-12-25",
+      "school": "Cleveland Hopkins International Airport",
+      "city": "Cleveland",
+      "state": "Ohio",
+      "sector": "Transit",
+      "type": "Suspicious Package / Mail",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Cleveland Hopkins unattended bag 2026-12-25",
+      "notes": "Unattended bag report at airport terminal, Cleveland OH",
+      "lat": 41.4997,
+      "lng": -81.6937,
+      "src": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdVRXSEhUN0dKdUJWcHZqMm11X19SQUNrN2U2V21zWW1RTjBhWEt3cGVjVU1qdW50R0Z6SWV1OXYtTF9YNzhIakxSTUVnbU8yQTNacmNwQVo3Vlh5QlozSkdQTS1rZUZ3SkxPUk45cmlVYWdMcW1NMVBGMkFVRFhvMG4tYXhDMndKUzkyRmEtMGh4c2FCV2VwaXMyTkw3Qnk3YzA2QnR3VmhrcFZ6Ny1fc3RvS3lncWpy?oc=5",
+      "sources": 1,
+      "county": "Cuyahoga County"
     },
     {
       "id": 2288,
@@ -239,7 +259,7 @@
       "lng": -97.7474,
       "src": "NewsBreak: Local News & Alerts",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZjNqamE1eFlaMVl3R2EyUHVlQTFYUEhZT2hpZ1gzUzNvLVB0cFZIRGxBMUwtLXVBOGxJTVJqYTNPLU1BMm15cGNKWllIdHJQdUVNcU54dVdGVm1vMEVpUnZlXzlONFhLMVdIdmJBVWw2VGNZdVc0Y01aTk03d0tCNnp4NERvQTJUV25WaFI4YkJudmo5bTRoeF9DVFV3S3FQamhjOXhJdEZGNjlCRG9RaHJ0NnBtZDJO?oc=5",
-      "sources": 4,
+      "sources": 5,
       "county": "Travis County"
     },
     {
@@ -386,7 +406,7 @@
       "lng": -121.4939,
       "src": "ABC10",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcWxtcC03b1NTWjVYblU4c2dOclB4Z2d0T24wcnAyb1p4c0Y1YkV0Z1JsZ0hXWC12Z1NtMjdkNkNXMXZoNTNnOXZURFdXU2dCYjRCRUxteWthd0hZa3RlNlllNmstekgxNkxnTlpHUTJMdGhuaDVLbXMyNVN4ZWYxaVdBUWVCQWlHUmxobGEwS3hYMklCX0ZWMVJDZjJIQk5TTmdKYU5BOEV2NzNIWUVuRG1YMF9uV1lSWDRRc1pac3RoNFhrU0l3WXdTQnpfWTVJNVhuRU01Y0Y4c0VnbVRDT0ZxUVNRUQ?oc=5",
-      "sources": 3,
+      "sources": 4,
       "county": "Sacramento County"
     },
     {
@@ -30576,18 +30596,18 @@
         }
       },
       "suspicious_mail": {
-        "total": 33,
+        "total": 34,
         "government": 0
       }
     }
   },
   "last_run": {
-    "ingested": 131,
-    "skipped_seen": 109,
-    "recognized": 15,
-    "new": 6,
-    "updated": 1,
-    "rejected": 7,
+    "ingested": 129,
+    "skipped_seen": 107,
+    "recognized": 10,
+    "new": 1,
+    "updated": 0,
+    "rejected": 13,
     "errors": 0,
     "attempted": 22,
     "backfill": false,
@@ -30637,6 +30657,6 @@
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-27T07:12:26.102243Z"
+    "ran_at": "2026-12-27T14:33:19.893683Z"
   }
 }
