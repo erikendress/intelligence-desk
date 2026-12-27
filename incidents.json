@@ -1,7 +1,67 @@
 {
-  "generated": "2026-12-27T19:45:10.014247Z",
-  "count": 1502,
+  "generated": "2026-12-27T23:51:21.091271Z",
+  "count": 1506,
   "incidents": [
+    {
+      "id": 2307,
+      "country": "United States",
+      "date": "2026-12-27",
+      "school": "Indianapolis International Airport",
+      "city": "Indianapolis",
+      "state": "Indiana",
+      "sector": "Transit",
+      "type": "Suspicious Package / Mail",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Indianapolis airport suspicious suitcase 2026-12-27",
+      "notes": "Unattended suitcase reported at airport entrance, Indianapolis IN",
+      "lat": 39.7798,
+      "lng": -86.0932,
+      "src": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQV1RwVjVoOVJzSmtvc0ZqRnMwTW1SM3JFTEE0QzNwTl91a0pNV2ZEeEZ6SUF3cXhmcTk5MlhWQUNmX2lld0NrSEZfRmYwSHc5MERpQllpcmc5cWJETGFxVDVRS3RTQjJsUy1uWHhVNkxyVWFKUEFCakQyN21ER2RMd3gwN2kyNmJhOWtUb255akM5djZvU1hreDd1bkZZOThGeDUzczVzdHlFT0pVUFN1dVBtdWNkM1hNQm4tRHU2UHViYUI3Qnc?oc=5",
+      "sources": 1,
+      "county": "Marion County"
+    },
+    {
+      "id": 2305,
+      "country": "United States",
+      "date": "2026-12-27",
+      "school": "Miami International Airport",
+      "city": "Miami",
+      "state": "Florida",
+      "sector": "Transit",
+      "type": "Suspicious Package / Mail",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Miami airport abandoned bag 2026-12-27",
+      "notes": "Abandoned bag in Delta 5 airport seating area, Miami FL",
+      "lat": 25.7742,
+      "lng": -80.1936,
+      "src": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMmZQLVhRamVabDZ1S1dybkNyVWZqS0oyMmk2ZVJFTTBzMDFwRmFPdHA0Qy04Vkp5bWdSdzRpVFJaaWdPYVRPUzV2cUtiWnBIQzhtcEVFbFgyOXhXQlFSVEpzeUVaQmhHYW1XSFBpVndTZ01ldXZtMVBnT1dZY1o4ZHI5XzZzVllya0djZmxPeE1keGF0R3dnbDNkaUlCV1Z6VnFOak9NTEszS1Z0XzRvcUgyWTZvMFNx?oc=5",
+      "sources": 1,
+      "county": "Miami-Dade County"
+    },
+    {
+      "id": 2304,
+      "country": "United States",
+      "date": "2026-12-27",
+      "school": "Delta Flight (New York-bound)",
+      "city": null,
+      "state": "District of Columbia",
+      "sector": "Transit",
+      "type": "Bomb Threat",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Delta_bomb_threat_2026-12-27",
+      "notes": "New York-bound Delta Flight Suffers Bomb Threat",
+      "lat": 38.8939,
+      "lng": -77.0427,
+      "src": "The Aviation Hub",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSU1uTU1ZZFFjMXdvOG9OdlpDMkhuQkM5U1Nabm4zZTdkNkxQQ1dyRjU0RnBnUi1TeU9ydVZrUFlpQ19pUFJVRzhmaVZDWXZxSFd3aHlZOG5EWFRDWUl1ZmkxdG9MVmpveVRFdGtILXlpcHZJeTY1SllqcXRmUHNFOFZuOA?oc=5",
+      "sources": 1,
+      "county": null
+    },
     {
       "id": 2303,
       "country": "United States",
@@ -103,6 +163,26 @@
       "county": "Franklin County"
     },
     {
+      "id": 2306,
+      "country": "United States",
+      "date": "2026-12-26",
+      "school": "Syracuse Airport Bus Stop",
+      "city": "Syracuse",
+      "state": "New York",
+      "sector": "Transit",
+      "type": "Suspicious Package / Mail",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Syracuse_airport_bus_stop_unattended_basket_20261226",
+      "notes": "Unattended gift basket reported at airport bus stop, Syracuse NY",
+      "lat": 43.0481,
+      "lng": -76.1474,
+      "src": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd0JHSXdyczBrZGRFWFlNeDl3a3ZNT3VUbXFRNnlTMGxuTGJNM2NYblNZMzNlVHc2YThfV3VkMjQxZ3ZkMVBMSFotS3lUQ2lKRTVKWlNuVTNUaTA3RGM2MWdablB3N21ab2pyakN0R1QwdFJObVQ5N1IxaldjYldpdHpOcnU4TThnTDFmZ25SejVLYjcxUnpZaF9hOUdHNEI4bzJOSFJ2N2gwY01Pekd5eXJyNjVnMFhkQ255NE9IcUs?oc=5",
+      "sources": 1,
+      "county": "Onondaga County"
+    },
+    {
       "id": 2300,
       "country": "United States",
       "date": "2026-12-26",
@@ -139,7 +219,7 @@
       "lng": -79.792,
       "src": "wfmynews2.com",
       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPVkhqbjQySTYyTFl6NFA5a09vTGstZktXbVJORER6WTctenZMYmVnQTNBbU1ZVWRRdHdVN0tkX0lSQ0VkVG5NVmFEbjFEdV9ydGRJUGc1NzZFSU9KYkNWYTFUc3U3anRya0E4SGt4cHVfZGcwVHJsQXg5TE5hSUcwNGFmT1BPaGxLeTVnbGdCOFQxeGVudDVnRUVHOS12UDNqUm1ucWotUFFNMGJ3bEdncGNtX3lMczI0Z3B0OExFcjJhMUY2VFc2c1JVNW9TSkVqeXAycml3THk4M1g2dzFyWXBka3FoZVFpSWoxSUhoUktjdFBsd0R3eU40VDFXYzhI?oc=5",
-      "sources": 4,
+      "sources": 5,
       "county": "Guilford County"
     },
     {
@@ -239,7 +319,7 @@
       "lng": -73.755,
       "src": "NewsBreak: Local News & Alerts",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeEFYa1AzQ1ZfZkpsTno5Q1VISzVnbklfRGpIZU1icE9lWjJSYV8tSkExQVFmc1lFLUFwbWE5WW9Tel9ZbGRpaURMdHlvVDE0TGZZN1dJNzg0RGE0a0daeGJjOEZkbWtSTkFsWmJqb3ZQLVYyZXl0T1RiWkNDcmRKWHRQNlVrRHVTLWYtTkpwOGlTc2JpZF9yNEkwdk5zcGJ5SGhwTWx2alZ1b3VVbUlrOGtsanVYMndrWkFCemwyVDdyZw?oc=5",
-      "sources": 2,
+      "sources": 3,
       "county": "Albany County"
     },
     {
@@ -279,7 +359,7 @@
       "lng": -97.7474,
       "src": "NewsBreak: Local News & Alerts",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZjNqamE1eFlaMVl3R2EyUHVlQTFYUEhZT2hpZ1gzUzNvLVB0cFZIRGxBMUwtLXVBOGxJTVJqYTNPLU1BMm15cGNKWllIdHJQdUVNcU54dVdGVm1vMEVpUnZlXzlONFhLMVdIdmJBVWw2VGNZdVc0Y01aTk03d0tCNnp4NERvQTJUV25WaFI4YkJudmo5bTRoeF9DVFV3S3FQamhjOXhJdEZGNjlCRG9RaHJ0NnBtZDJO?oc=5",
-      "sources": 5,
+      "sources": 7,
       "county": "Travis County"
     },
     {
@@ -319,7 +399,7 @@
       "lng": -84.3898,
       "src": "NewsBreak: Local News & Alerts",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVEVpVlNwY0xhSnk2Q1JUa29hcFhZV0ZRanNvT0Z6ZThUUmhnX3BrR3p6SkVUT0llWmpsOHNNR2dhUGlfLWp5UkNTRUdxajUwWVgtdzJ1TVR2TDJubGxKaFllRXBqSFk4ajBVdFB3Z3AtMVg1VXFyNGlyQ3k4SXh6V1lsb0Ytc3VHMkZoVjVYWHhkdmgyT19qbkxPXzB4OVZDTjhwcU9VSWRla2JvV2lQcTNRdG5KZFFpWnc?oc=5",
-      "sources": 6,
+      "sources": 7,
       "county": "Fulton County"
     },
     {
@@ -30616,20 +30696,20 @@
         }
       },
       "suspicious_mail": {
-        "total": 34,
+        "total": 35,
         "government": 0
       }
     }
   },
   "last_run": {
-    "ingested": 126,
-    "skipped_seen": 109,
+    "ingested": 130,
+    "skipped_seen": 107,
     "recognized": 9,
-    "new": 1,
+    "new": 4,
     "updated": 0,
-    "rejected": 8,
+    "rejected": 14,
     "errors": 0,
-    "attempted": 17,
+    "attempted": 23,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -30645,7 +30725,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 60
+        "items": 59
       },
       {
         "edition": "GB:en",
@@ -30673,10 +30753,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 60
+        "items": 59
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-27T19:45:09.995602Z"
+    "ran_at": "2026-12-27T23:51:21.074247Z"
   }
 }
