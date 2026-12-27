@@ -1,7 +1,27 @@
 {
-  "generated": "2026-12-27T14:33:19.914929Z",
-  "count": 1501,
+  "generated": "2026-12-27T19:45:10.014247Z",
+  "count": 1502,
   "incidents": [
+    {
+      "id": 2303,
+      "country": "United States",
+      "date": "2026-12-27",
+      "school": "Hotel near Mitchell Airport",
+      "city": null,
+      "state": "Wisconsin",
+      "sector": "Other",
+      "type": "Swatting / Active-Shooter Hoax",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Mitchell Airport hotel active shooter report 2026-12-27",
+      "notes": "reported active shooter threat at hotel near Mitchell Airport",
+      "lat": 44.4309,
+      "lng": -89.6885,
+      "src": "WISN",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVm1oeFNNZWtKZ0hzbWhiSHd4Mll5VlN6eTZlLU1RbG1VUzQxeHJYTTVieDRuNkhXY2hodEZIVVY0UURlSWhHUTZQMG9QaFF5OVI4bUtSTU9aX3dnTVpRRDRtSEN2R25kSzg4NEpXNy1qUmJEQ25rZDJGT2hPRW9RZFFHWmJoVDk5LUs5UHRfWFNQcWdaV193MlducldUMzdCa25pTld2NGQwR2xrRG1vWUR2UXJ5dnhGZHF3dTJmWXlsU000SjBF?oc=5",
+      "sources": 2,
+      "county": null
+    },
     {
       "id": 2299,
       "country": "United States",
@@ -39,28 +59,8 @@
       "lng": -74.0563,
       "src": "Bergen Record",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVjNvc1NsZ0JTZ2tuVEJSWkFPQnIwRFBpbHFxSm1qYU1NbmhFY3VKUGlBYzNfRkRDWXRhMHluUy0wV2hKRmx4NjBacHByM3l5WjluelFJeC1odG5vOUVsRWtEYWR4eFZYT09wT3BoYlhHRW9WV1FjRHI4Nk5xbXluT3F6c0tlQ2ExeUgyWWpVTTRvWDhTSmkzLTRWeEp5T0tTYXk5ZTZjTFhRWlppMFh5M3RscmM0ejItYWc4NzVOQjZlMU1COU9kYVNNTEk?oc=5",
-      "sources": 4,
+      "sources": 5,
       "county": "Bergen County"
-    },
-    {
-      "id": 2297,
-      "country": "United States",
-      "date": "2026-12-27",
-      "school": "Walmart",
-      "city": "Greensboro",
-      "state": "North Carolina",
-      "sector": "Retail",
-      "type": "Bomb Threat",
-      "response": "Evacuation",
-      "outcome": "Confirmed hoax",
-      "cluster": "Greensboro Walmart bomb threat 2026-12-27",
-      "notes": "Bomb threat prompts evacuation at Greensboro Walmart; police determine threat not credible",
-      "lat": 36.0726,
-      "lng": -79.792,
-      "src": "wfmynews2.com",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPVkhqbjQySTYyTFl6NFA5a09vTGstZktXbVJORER6WTctenZMYmVnQTNBbU1ZVWRRdHdVN0tkX0lSQ0VkVG5NVmFEbjFEdV9ydGRJUGc1NzZFSU9KYkNWYTFUc3U3anRya0E4SGt4cHVfZGcwVHJsQXg5TE5hSUcwNGFmT1BPaGxLeTVnbGdCOFQxeGVudDVnRUVHOS12UDNqUm1ucWotUFFNMGJ3bEdncGNtX3lMczI0Z3B0OExFcjJhMUY2VFc2c1JVNW9TSkVqeXAycml3THk4M1g2dzFyWXBka3FoZVFpSWoxSUhoUktjdFBsd0R3eU40VDFXYzhI?oc=5",
-      "sources": 1,
-      "county": "Guilford County"
     },
     {
       "id": 2296,
@@ -103,26 +103,6 @@
       "county": "Franklin County"
     },
     {
-      "id": 2301,
-      "country": "United States",
-      "date": "2026-12-26",
-      "school": "Albany International Airport",
-      "city": "Albany",
-      "state": "New York",
-      "sector": "Transit",
-      "type": "Suspicious Package / Mail",
-      "response": null,
-      "outcome": "Under investigation",
-      "cluster": "Albany airport unattended bag 2026-12-26",
-      "notes": "Unattended bag reported at Albany airport concourse",
-      "lat": 42.6512,
-      "lng": -73.755,
-      "src": "NewsBreak: Local News & Alerts",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeEFYa1AzQ1ZfZkpsTno5Q1VISzVnbklfRGpIZU1icE9lWjJSYV8tSkExQVFmc1lFLUFwbWE5WW9Tel9ZbGRpaURMdHlvVDE0TGZZN1dJNzg0RGE0a0daeGJjOEZkbWtSTkFsWmJqb3ZQLVYyZXl0T1RiWkNDcmRKWHRQNlVrRHVTLWYtTkpwOGlTc2JpZF9yNEkwdk5zcGJ5SGhwTWx2alZ1b3VVbUlrOGtsanVYMndrWkFCemwyVDdyZw?oc=5",
-      "sources": 1,
-      "county": "Albany County"
-    },
-    {
       "id": 2300,
       "country": "United States",
       "date": "2026-12-26",
@@ -141,6 +121,26 @@
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTXFwSElYZGhYTDFJdmx0OWRtR2VycTgteE9UWFVrY2p3Mlh0X052YWNiWmdOQk42RVNDMDhaUWw0ZFVObjZmM2kwakNDSTQybHVsU3FuYWFDRG9Dcmp3NmFiOXcwaWoxZTJQdXZWWFBINjZ2MUk5OE1PbVZfemxHajNDcWpHSVNjczJCZmdFV0ZXTUZkVURjNzBXVGVaMzFEalpUMEd2TEZncVRSVm5sSjRnaXNtSE1EempaUWhfcllmLWllN3FR?oc=5",
       "sources": 1,
       "county": null
+    },
+    {
+      "id": 2297,
+      "country": "United States",
+      "date": "2026-12-26",
+      "school": "Walmart",
+      "city": "Greensboro",
+      "state": "North Carolina",
+      "sector": "Retail",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Confirmed hoax",
+      "cluster": "Greensboro Walmart bomb threat 2026-12-27",
+      "notes": "Bomb threat prompts evacuation at Greensboro Walmart; police determine threat not credible",
+      "lat": 36.0726,
+      "lng": -79.792,
+      "src": "wfmynews2.com",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPVkhqbjQySTYyTFl6NFA5a09vTGstZktXbVJORER6WTctenZMYmVnQTNBbU1ZVWRRdHdVN0tkX0lSQ0VkVG5NVmFEbjFEdV9ydGRJUGc1NzZFSU9KYkNWYTFUc3U3anRya0E4SGt4cHVfZGcwVHJsQXg5TE5hSUcwNGFmT1BPaGxLeTVnbGdCOFQxeGVudDVnRUVHOS12UDNqUm1ucWotUFFNMGJ3bEdncGNtX3lMczI0Z3B0OExFcjJhMUY2VFc2c1JVNW9TSkVqeXAycml3THk4M1g2dzFyWXBka3FoZVFpSWoxSUhoUktjdFBsd0R3eU40VDFXYzhI?oc=5",
+      "sources": 4,
+      "county": "Guilford County"
     },
     {
       "id": 2292,
@@ -166,7 +166,7 @@
       "id": 2291,
       "country": "United States",
       "date": "2026-12-26",
-      "school": "Walmart",
+      "school": "Walmart on Airline Drive",
       "city": "Bossier City",
       "state": "Louisiana",
       "sector": "Retail",
@@ -179,7 +179,7 @@
       "lng": -93.7337,
       "src": "KSLA",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMTJBR00zQkdWZDdSXzNQVHkybGhwQ2pkNHdmb0JlRGt6ZkJaTVo1VExIbHE1TEhMLVNWZFZnWEFvMWtOU1MtaUQ2VVpqZHk4TnlTQVRlZkV0dXB2VTdpbE5wbVFiNW90UXRjRUhPZEg5Tzk5LWQyM1BqcmFYSFRWcVpkYTU1clY1Y0hvbXNubUQwUExXSml3YU9paC1PMmvSAbMBQVVfeXFMTUdibkN2S0VIaXFHdzA0Wk4wRkx4MjJPRUJWWG84b25qQ1JpVmxPR3dtc1Y5WW1WTVdPWnNhZHJHYnFhbnJ3dUtWckhHZHZTaWZ5V21HZmVZXzBuMDktRnFhaEZsM29ibUxiMWV1ZEktOFM0ZFZZaGFKZkt1aDB3LXRSdFZTS1lCNzV5VWZRN0FkUkY3Wko2OWgyNEVkM3lPV1J5b2NVLWF0QnJ0VVhDbWpzS1U?oc=5",
-      "sources": 5,
+      "sources": 6,
       "county": "Bossier Parish"
     },
     {
@@ -221,6 +221,26 @@
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdVRXSEhUN0dKdUJWcHZqMm11X19SQUNrN2U2V21zWW1RTjBhWEt3cGVjVU1qdW50R0Z6SWV1OXYtTF9YNzhIakxSTUVnbU8yQTNacmNwQVo3Vlh5QlozSkdQTS1rZUZ3SkxPUk45cmlVYWdMcW1NMVBGMkFVRFhvMG4tYXhDMndKUzkyRmEtMGh4c2FCV2VwaXMyTkw3Qnk3YzA2QnR3VmhrcFZ6Ny1fc3RvS3lncWpy?oc=5",
       "sources": 1,
       "county": "Cuyahoga County"
+    },
+    {
+      "id": 2301,
+      "country": "United States",
+      "date": "2026-12-25",
+      "school": "Syracuse Hancock International Airport",
+      "city": "Albany",
+      "state": "New York",
+      "sector": "Transit",
+      "type": "Suspicious Package / Mail",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Albany airport unattended bag 2026-12-26",
+      "notes": "Unattended bag reported at Albany airport concourse",
+      "lat": 42.6512,
+      "lng": -73.755,
+      "src": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeEFYa1AzQ1ZfZkpsTno5Q1VISzVnbklfRGpIZU1icE9lWjJSYV8tSkExQVFmc1lFLUFwbWE5WW9Tel9ZbGRpaURMdHlvVDE0TGZZN1dJNzg0RGE0a0daeGJjOEZkbWtSTkFsWmJqb3ZQLVYyZXl0T1RiWkNDcmRKWHRQNlVrRHVTLWYtTkpwOGlTc2JpZF9yNEkwdk5zcGJ5SGhwTWx2alZ1b3VVbUlrOGtsanVYMndrWkFCemwyVDdyZw?oc=5",
+      "sources": 2,
+      "county": "Albany County"
     },
     {
       "id": 2288,
@@ -339,7 +359,7 @@
       "lng": -80.1936,
       "src": "NewsBreak: Local News & Alerts",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeG9zMDdFaHJOWEZmZ0pNem9td1lhSHloRzI2UWJ2SHZxc1VuQ2IyRUtZcF9iQWNPeVJoZW01S1pucF9xQzNIVDNYZFpkdXktNGNYQ2J5dElxaDR6OGdSc05xTW5KOHFRTnVFRy04Q3ZEWl9YeE51bGNJdHppTnpvVzA3bmg0NFJrS2lMOFIwcUE3LW82Zm8wNDRRMV9ncDBoU2tlSjJ0LWhsTWU3SEM3U0xxSEJMQTRsakMxZ1NwVjQ?oc=5",
-      "sources": 10,
+      "sources": 11,
       "county": "Miami-Dade County"
     },
     {
@@ -30543,13 +30563,13 @@
       "to": "2026-12-26",
       "days": 14,
       "hoax": {
-        "total": 63,
-        "bomb": 49,
+        "total": 64,
+        "bomb": 50,
         "swatting": 14,
         "schools": 25,
         "by_sector": {
           "K-12": 20,
-          "Retail": 13,
+          "Retail": 14,
           "Other": 7,
           "Higher Ed": 5,
           "Healthcare": 4,
@@ -30559,7 +30579,7 @@
           "Government": 3
         },
         "states": 28,
-        "confirmed_hoax": 13,
+        "confirmed_hoax": 14,
         "arrests": 8,
         "under_investigation": 36,
         "per_day": {
@@ -30576,7 +30596,7 @@
           "2026-12-23": 1,
           "2026-12-24": 4,
           "2026-12-25": 3,
-          "2026-12-26": 3
+          "2026-12-26": 4
         },
         "per_day_schools": {
           "2026-12-13": 1,
@@ -30602,14 +30622,14 @@
     }
   },
   "last_run": {
-    "ingested": 129,
-    "skipped_seen": 107,
-    "recognized": 10,
+    "ingested": 126,
+    "skipped_seen": 109,
+    "recognized": 9,
     "new": 1,
     "updated": 0,
-    "rejected": 13,
+    "rejected": 8,
     "errors": 0,
-    "attempted": 22,
+    "attempted": 17,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -30657,6 +30677,6 @@
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-27T14:33:19.893683Z"
+    "ran_at": "2026-12-27T19:45:09.995602Z"
   }
 }
