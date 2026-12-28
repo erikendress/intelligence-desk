@@ -1,7 +1,87 @@
 {
-  "generated": "2026-12-27T23:51:21.091271Z",
-  "count": 1506,
+  "generated": "2026-12-28T06:25:15.939867Z",
+  "count": 1510,
   "incidents": [
+    {
+      "id": 2308,
+      "country": "United States",
+      "date": "2026-12-28",
+      "school": "Hotel in Kenosha",
+      "city": "Kenosha",
+      "state": "Wisconsin",
+      "sector": "Other",
+      "type": "Swatting / Active-Shooter Hoax",
+      "response": null,
+      "outcome": "Confirmed hoax",
+      "cluster": "False active shooter reports Milwaukee Kenosha Dec 2026",
+      "notes": "False active shooter reports at two hotels in Milwaukee and Kenosha",
+      "lat": 42.5847,
+      "lng": -87.8212,
+      "src": "WTMJ",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcjdMeEw4VlE4T2RJYmw2azhiUWNKSTlRMEQ1LU1rZUVRWkhkaURIaGhIX3hiam9mN3ZSNUxxNlNFV3dITVZuWUpTNUoxcnVPTXBzb0dZZ09iTm1fQlFrUzFFcVJ6TTZicXVwRE5uUEs2R2RreWhhWV92YlppSHdlc1VDV09kWWtvUExIbVF6d1E5ZTVFVGwwQUoxaFpTV0l2bkxN?oc=5",
+      "sources": 2,
+      "county": "Kenosha County"
+    },
+    {
+      "id": 2311,
+      "country": "United States",
+      "date": "2026-12-27",
+      "school": "Restaurant in West Palm Beach",
+      "city": "West Palm Beach",
+      "state": "Florida",
+      "sector": "Retail",
+      "type": "Suspicious Package / Mail",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "West_Palm_Beach_unattended_package_20261227",
+      "notes": "Unattended blue fanny pack reported at restaurant, West Palm Beach FL",
+      "lat": 26.7154,
+      "lng": -80.0533,
+      "src": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNLWJKTjhYMUVTLVZOQTFlUjNFT0hQTTJrVVV2ZGdJQi01c3QyQU5tV3hXbVFHWWxsdnJuOFotbkRBdUp2dUwyaXo0R3dsZ291ZDFCUjNZYzZVSDhQMTNRclVlcUdKT1RheHZHc0VudEVQeDgtcjZlUG5URXpSRm9uX0poOFRFRzVtUDNTQVBFLUtBTjRYbmNWc05HYnphTEtXNzBlMW9Ib0tQa0p2OUgtZjBEZzN2Mjl2Y3ZnVnozNUtjNjh3WHpBazN3?oc=5",
+      "sources": 1,
+      "county": "Palm Beach County"
+    },
+    {
+      "id": 2310,
+      "country": "United States",
+      "date": "2026-12-27",
+      "school": "Tampa International Airport",
+      "city": "Tampa",
+      "state": "Florida",
+      "sector": "Transit",
+      "type": "Suspicious Package / Mail",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Tampa_Airport_unattended_backpack_20261227",
+      "notes": "Unattended backpack at airport arrivals curb, Tampa FL",
+      "lat": 27.9495,
+      "lng": -82.4577,
+      "src": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTWZ2c2liWWU3V3daUFpZMi1rdXhVSE9JUTdWMWhvTUUwY25NRm0xUFlMbEEwMEp2eXE2UjMyNDhTNUt6dmhWbmF5RE10R2lzc3B2RS1PT3pDOFBlWmtXOFloLVNKMGNtVDJ4anI0SHBCTnI2cEtBWnMtQ2hWc003Q0l3akVBSElEakxPejdRaE9uQlhCeTFLUGNHU2JTT1MzVTFYaXZvQXowTEYyWV9yUDdBVWN4UHM?oc=5",
+      "sources": 1,
+      "county": "Hillsborough County"
+    },
+    {
+      "id": 2309,
+      "country": "United States",
+      "date": "2026-12-27",
+      "school": "Jefferson Blue Line",
+      "city": "Chicago",
+      "state": "Illinois",
+      "sector": "Transit",
+      "type": "Suspicious Package / Mail",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Jefferson Blue Line suspicious item 2026-12-27",
+      "notes": "Suspicious item, possibly grenade, left at Jefferson Blue Line, Chicago IL",
+      "lat": 41.8756,
+      "lng": -87.6244,
+      "src": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQ2N0RDF5M0p1T3I5eTQ3VGZUbEpfWDcxd2FLbHdZUzJDNzlqZlZLYmRoZk82LXgtVU1MUHJZTUVyZlhxQzhTaEkxX2NUQk45dE05WlFxM2tOMHpEVlVkV0Z2cDJXYzdSVTZWV05lUkZfdUx1YldQQVowMzlMSmY2a3U5NmJBN3JoTXVjYjVSVFZuQURBWkhrQmFQSU1SSFl4RGxLR3VTanRWU2ZmbFRuSGhNQ3NUSWhVQTNjaQ?oc=5",
+      "sources": 1,
+      "county": "Cook County"
+    },
     {
       "id": 2307,
       "country": "United States",
@@ -26,7 +106,7 @@
       "id": 2305,
       "country": "United States",
       "date": "2026-12-27",
-      "school": "Miami International Airport",
+      "school": "Palm Beach International Airport",
       "city": "Miami",
       "state": "Florida",
       "sector": "Transit",
@@ -39,7 +119,7 @@
       "lng": -80.1936,
       "src": "NewsBreak: Local News & Alerts",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMmZQLVhRamVabDZ1S1dybkNyVWZqS0oyMmk2ZVJFTTBzMDFwRmFPdHA0Qy04Vkp5bWdSdzRpVFJaaWdPYVRPUzV2cUtiWnBIQzhtcEVFbFgyOXhXQlFSVEpzeUVaQmhHYW1XSFBpVndTZ01ldXZtMVBnT1dZY1o4ZHI5XzZzVllya0djZmxPeE1keGF0R3dnbDNkaUlCV1Z6VnFOak9NTEszS1Z0XzRvcUgyWTZvMFNx?oc=5",
-      "sources": 1,
+      "sources": 4,
       "county": "Miami-Dade County"
     },
     {
@@ -67,19 +147,19 @@
       "country": "United States",
       "date": "2026-12-27",
       "school": "Hotel near Mitchell Airport",
-      "city": null,
+      "city": "Milwaukee",
       "state": "Wisconsin",
       "sector": "Other",
       "type": "Swatting / Active-Shooter Hoax",
       "response": null,
-      "outcome": "Under investigation",
+      "outcome": "Confirmed hoax",
       "cluster": "Mitchell Airport hotel active shooter report 2026-12-27",
       "notes": "reported active shooter threat at hotel near Mitchell Airport",
       "lat": 44.4309,
       "lng": -89.6885,
       "src": "WISN",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVm1oeFNNZWtKZ0hzbWhiSHd4Mll5VlN6eTZlLU1RbG1VUzQxeHJYTTVieDRuNkhXY2hodEZIVVY0UURlSWhHUTZQMG9QaFF5OVI4bUtSTU9aX3dnTVpRRDRtSEN2R25kSzg4NEpXNy1qUmJEQ25rZDJGT2hPRW9RZFFHWmJoVDk5LUs5UHRfWFNQcWdaV193MlducldUMzdCa25pTld2NGQwR2xrRG1vWUR2UXJ5dnhGZHF3dTJmWXlsU000SjBF?oc=5",
-      "sources": 2,
+      "sources": 4,
       "county": null
     },
     {
@@ -339,7 +419,7 @@
       "lng": -115.1484,
       "src": "NewsBreak: Local News & Alerts",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYVdzRFBvVWJUeUhFMnY1ZWJNa0hFVTJLZ2MwRXhSV3dMdnh6d2szMjZpeVFnOEV4NXVoQVlQV20zS2F2UHIycFNnRVdsVENIYVlHRXVKOXpTbHQ1QnBYUnFrV2JpOHBmVnRuc01YQXpVcG1ISDBINmdwcW0wUEh1aEtGSmF4dGs4c2s5bUhWTDNwWDR5aWJ6b2plQUtlVWhRWEpnc3BGMWhlUV96Y3REWGhMdkRQenA2ZjN2U3ZVeFp4VGtS?oc=5",
-      "sources": 3,
+      "sources": 4,
       "county": "Clark County"
     },
     {
@@ -30566,7 +30646,7 @@
   ],
   "signals": {
     "version": "1",
-    "computed": "2026-12-27",
+    "computed": "2026-12-28",
     "definitions": {
       "repeat": "another hoax threat in the same county within the prior 7 days (~2x base rate; usually a local serial offender)",
       "wave": "same-day hoax threats in 3+ counties of one state (remote-caller sweep)",
@@ -30639,31 +30719,31 @@
     "stacked_recent": [],
     "headline": {
       "country": "United States",
-      "from": "2026-12-13",
-      "to": "2026-12-26",
+      "from": "2026-12-14",
+      "to": "2026-12-27",
       "days": 14,
       "hoax": {
-        "total": 64,
-        "bomb": 50,
-        "swatting": 14,
-        "schools": 25,
+        "total": 62,
+        "bomb": 49,
+        "swatting": 13,
+        "schools": 24,
         "by_sector": {
-          "K-12": 20,
-          "Retail": 14,
-          "Other": 7,
+          "K-12": 19,
+          "Retail": 12,
+          "Other": 8,
           "Higher Ed": 5,
           "Healthcare": 4,
           "Workplace": 4,
           "Venue": 4,
-          "Worship": 3,
-          "Government": 3
+          "Government": 3,
+          "Worship": 2,
+          "Transit": 1
         },
-        "states": 28,
-        "confirmed_hoax": 14,
+        "states": 29,
+        "confirmed_hoax": 15,
         "arrests": 8,
-        "under_investigation": 36,
+        "under_investigation": 34,
         "per_day": {
-          "2026-12-13": 5,
           "2026-12-14": 6,
           "2026-12-15": 5,
           "2026-12-16": 7,
@@ -30676,10 +30756,10 @@
           "2026-12-23": 1,
           "2026-12-24": 4,
           "2026-12-25": 3,
-          "2026-12-26": 4
+          "2026-12-26": 4,
+          "2026-12-27": 3
         },
         "per_day_schools": {
-          "2026-12-13": 1,
           "2026-12-14": 4,
           "2026-12-15": 4,
           "2026-12-16": 5,
@@ -30692,24 +30772,25 @@
           "2026-12-23": 1,
           "2026-12-24": 0,
           "2026-12-25": 0,
-          "2026-12-26": 0
+          "2026-12-26": 0,
+          "2026-12-27": 0
         }
       },
       "suspicious_mail": {
-        "total": 35,
+        "total": 41,
         "government": 0
       }
     }
   },
   "last_run": {
-    "ingested": 130,
-    "skipped_seen": 107,
-    "recognized": 9,
+    "ingested": 132,
+    "skipped_seen": 112,
+    "recognized": 11,
     "new": 4,
-    "updated": 0,
-    "rejected": 14,
+    "updated": 1,
+    "rejected": 11,
     "errors": 0,
-    "attempted": 23,
+    "attempted": 20,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -30739,7 +30820,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 60
+        "items": 59
       },
       {
         "edition": "CA:en",
@@ -30757,6 +30838,6 @@
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-27T23:51:21.074247Z"
+    "ran_at": "2026-12-28T06:25:15.922048Z"
   }
 }
