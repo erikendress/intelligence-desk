@@ -1,7 +1,27 @@
 {
-  "generated": "2026-12-28T06:25:15.939867Z",
-  "count": 1510,
+  "generated": "2026-12-28T17:47:39.866776Z",
+  "count": 1513,
   "incidents": [
+    {
+      "id": 2312,
+      "country": "United States",
+      "date": "2026-12-28",
+      "school": "Festival Foods",
+      "city": "Mauston",
+      "state": "Wisconsin",
+      "sector": "Retail",
+      "type": "Swatting / Active-Shooter Hoax",
+      "response": null,
+      "outcome": "Confirmed hoax",
+      "cluster": "Mauston Festival Foods false active shooter 2026-12-28",
+      "notes": "false active shooter report at Festival Foods",
+      "lat": 43.7969,
+      "lng": -90.0757,
+      "src": "news8000.com",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQSnU1anZ5c3dWVlhTVkpOdS03WW5SRERqcUJIYUo4NV9URVVfaEk3aVh1cmxTUXM1WjU3QlJQQzVOZnczNzg0N2JOX1otTUR6OENTRUpoT3FqNjYtWm1ZcEVUa1RhOVRLR193WVpOeTFKaW9fc0JIWnZuZ3dKc2RxU2RYSEpqc1RKanpqMm5hYTBrYlVTMVR5cFN1aF9SMHJHMGl1Nk1NOE92bk9udkpMWDkzbTRQVDdNZmstVmVUQktLTjZRUmFWMVVFY3VUSzBOWHZadExiOEhDX0RZME56bXpkUlJ1VmlydGhjS0I5NVU5ejZX?oc=5",
+      "sources": 3,
+      "county": "Juneau County"
+    },
     {
       "id": 2308,
       "country": "United States",
@@ -21,6 +41,46 @@
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcjdMeEw4VlE4T2RJYmw2azhiUWNKSTlRMEQ1LU1rZUVRWkhkaURIaGhIX3hiam9mN3ZSNUxxNlNFV3dITVZuWUpTNUoxcnVPTXBzb0dZZ09iTm1fQlFrUzFFcVJ6TTZicXVwRE5uUEs2R2RreWhhWV92YlppSHdlc1VDV09kWWtvUExIbVF6d1E5ZTVFVGwwQUoxaFpTV0l2bkxN?oc=5",
       "sources": 2,
       "county": "Kenosha County"
+    },
+    {
+      "id": 2314,
+      "country": "United States",
+      "date": "2026-12-27",
+      "school": "Hartsfield-Jackson Atlanta International Airport",
+      "city": "Atlanta",
+      "state": "Georgia",
+      "sector": "Transit",
+      "type": "Suspicious Package / Mail",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Atlanta airport unattended bag 2026-12-27",
+      "notes": "Unattended bag at airport duty free shop, Atlanta GA",
+      "lat": 33.7545,
+      "lng": -84.3898,
+      "src": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPekRtMUJkV2dyc3o3ZlhqTktkMDBIajFnVHhfdkJrSkZFRVAzcE9nRnRKeDVXbmRIVEkzTnlDb1pwcHdXb3BxMklZYVBsdHBWTThwY3BsMllFS3hpTmxyOEduY005czBLa1B3a2YzUjY3ODc1Nmc3TVlFUkJOeXduLWFPdDhlM3daWGFJWkRVRGxneHpsX1llckVHaEVBWnFYQ0pxQ3FfZm85M3NsNlpqY3Y0anA?oc=5",
+      "sources": 1,
+      "county": "Fulton County"
+    },
+    {
+      "id": 2313,
+      "country": "United States",
+      "date": "2026-12-27",
+      "school": "Austin-Bergstrom International Airport",
+      "city": "Austin",
+      "state": "Texas",
+      "sector": "Transit",
+      "type": "Suspicious Package / Mail",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Austin airport unattended bag 2026-12-28",
+      "notes": "Unattended bag reported at airport gate, Austin TX",
+      "lat": 30.2649,
+      "lng": -97.7474,
+      "src": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNN0ZYMzBpM0xFT0E5bDZqRnVNQndjU2h4WlpGSkJ1S3BjcEM2QnU5OWp2ekRSaDg1UU9MUEhhV1hPVnYxLTQ4VVZmalpPVEczY25fQlZzY3MzRUV5MXRjcHlRTlpLanV5ZWhqWmVkOUpndTBpMmREeVlRcVdNSXhoUFVHOE9pamxTVVhxdG84M1J4X0R6aDE5REtjN0pUSXl4dHhSM1B0TFk0S1Qx?oc=5",
+      "sources": 3,
+      "county": "Travis County"
     },
     {
       "id": 2311,
@@ -119,7 +179,7 @@
       "lng": -80.1936,
       "src": "NewsBreak: Local News & Alerts",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMmZQLVhRamVabDZ1S1dybkNyVWZqS0oyMmk2ZVJFTTBzMDFwRmFPdHA0Qy04Vkp5bWdSdzRpVFJaaWdPYVRPUzV2cUtiWnBIQzhtcEVFbFgyOXhXQlFSVEpzeUVaQmhHYW1XSFBpVndTZ01ldXZtMVBnT1dZY1o4ZHI5XzZzVllya0djZmxPeE1keGF0R3dnbDNkaUlCV1Z6VnFOak9NTEszS1Z0XzRvcUgyWTZvMFNx?oc=5",
-      "sources": 4,
+      "sources": 7,
       "county": "Miami-Dade County"
     },
     {
@@ -30777,20 +30837,20 @@
         }
       },
       "suspicious_mail": {
-        "total": 41,
+        "total": 43,
         "government": 0
       }
     }
   },
   "last_run": {
-    "ingested": 132,
-    "skipped_seen": 112,
-    "recognized": 11,
-    "new": 4,
-    "updated": 1,
-    "rejected": 11,
+    "ingested": 140,
+    "skipped_seen": 60,
+    "recognized": 10,
+    "new": 3,
+    "updated": 0,
+    "rejected": 70,
     "errors": 0,
-    "attempted": 20,
+    "attempted": 80,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -30806,7 +30866,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 59
+        "items": 58
       },
       {
         "edition": "GB:en",
@@ -30820,7 +30880,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 59
+        "items": 58
       },
       {
         "edition": "CA:en",
@@ -30834,10 +30894,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 59
+        "items": 58
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-28T06:25:15.922048Z"
+    "ran_at": "2026-12-28T17:47:39.847651Z"
   }
 }
