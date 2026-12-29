@@ -1,7 +1,27 @@
 {
-  "generated": "2026-12-29T09:33:39.011442Z",
-  "count": 1519,
+  "generated": "2026-12-29T17:59:37.552914Z",
+  "count": 1520,
   "incidents": [
+    {
+      "id": 2321,
+      "country": "United Kingdom",
+      "date": "2026-12-29",
+      "school": "Nottingham railway station",
+      "city": "Nottingham",
+      "state": "England",
+      "sector": "Transit",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Under investigation",
+      "cluster": "Nottingham railway station bomb threat 2026-12-29",
+      "notes": "Nottingham railway station returns to normal after reported bomb threat",
+      "lat": 52.9534,
+      "lng": -1.1496,
+      "src": "West Bridgford Wire",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOa3NxUldnOTRrMXVGbGlwU01QbW0wMXBfSjAxQTdqWUxaQXJrS3ZodW1vNHphekJfdFYxbTBNUjN5LWhnelVPTTNtVUZfWnVZd1N0SzdVbzVQMkpjWVJoZ1JPVzE1N1Fyd1AtUFBBR0kwc2hvMVhLMldGQjI3Mk9YOGd3QlgtRkVxelpzN2dRdHhhd1VjQnd2ZzdoSTA1blNjSUJrLQ?oc=5",
+      "sources": 4,
+      "county": "Nottinghamshire"
+    },
     {
       "id": 2319,
       "country": "United States",
@@ -19,7 +39,7 @@
       "lng": -116.9625,
       "src": "FOX 5 San Diego & KUSI News",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YMlJuM0QxcTRiZlFTRTZXU1dncUtsMVNGTHE5NXRZTVdCZkdNSk1NM3dVblVrYmlYN2J6UERHSHJuYUJSNm9ZYzg0VmMxR1pNbnRXYkxneVJ1NGNueHRlbGEzNFpjVHN6YWtxMml4eEM4dHUxV3dqNdIBfkFVX3lxTE9DVXFNbWk4QzhHWHYzLVR5dUdVT0RrRWJlS29KbkM0ak9tczNRR3dzcjRmd0lEQUFKcUdGU085bWE3NmN0dmx1VDZQRmNPSEJhSDZJWWNvRE96dHhqbkpTRlZGNVpHOUVRTk9PQ2xpLWRlNk54MlpKanlIZG5YQQ?oc=5",
-      "sources": 1,
+      "sources": 2,
       "county": "San Diego County"
     },
     {
@@ -179,7 +199,7 @@
       "lng": -84.3898,
       "src": "NewsBreak: Local News & Alerts",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPekRtMUJkV2dyc3o3ZlhqTktkMDBIajFnVHhfdkJrSkZFRVAzcE9nRnRKeDVXbmRIVEkzTnlDb1pwcHdXb3BxMklZYVBsdHBWTThwY3BsMllFS3hpTmxyOEduY005czBLa1B3a2YzUjY3ODc1Nmc3TVlFUkJOeXduLWFPdDhlM3daWGFJWkRVRGxneHpsX1llckVHaEVBWnFYQ0pxQ3FfZm85M3NsNlpqY3Y0anA?oc=5",
-      "sources": 1,
+      "sources": 2,
       "county": "Fulton County"
     },
     {
@@ -299,7 +319,7 @@
       "lng": -80.1936,
       "src": "NewsBreak: Local News & Alerts",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMmZQLVhRamVabDZ1S1dybkNyVWZqS0oyMmk2ZVJFTTBzMDFwRmFPdHA0Qy04Vkp5bWdSdzRpVFJaaWdPYVRPUzV2cUtiWnBIQzhtcEVFbFgyOXhXQlFSVEpzeUVaQmhHYW1XSFBpVndTZ01ldXZtMVBnT1dZY1o4ZHI5XzZzVllya0djZmxPeE1keGF0R3dnbDNkaUlCV1Z6VnFOak9NTEszS1Z0XzRvcUgyWTZvMFNx?oc=5",
-      "sources": 10,
+      "sources": 11,
       "county": "Miami-Dade County"
     },
     {
@@ -30953,14 +30973,14 @@
     }
   },
   "last_run": {
-    "ingested": 147,
-    "skipped_seen": 126,
-    "recognized": 3,
-    "new": 2,
+    "ingested": 155,
+    "skipped_seen": 116,
+    "recognized": 7,
+    "new": 1,
     "updated": 0,
-    "rejected": 18,
+    "rejected": 32,
     "errors": 0,
-    "attempted": 21,
+    "attempted": 39,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -30974,9 +30994,9 @@
       {
         "edition": "US:en",
         "q": 1,
-        "route": "none",
-        "attempt": 14,
-        "items": 0
+        "route": "direct",
+        "attempt": 1,
+        "items": 55
       },
       {
         "edition": "GB:en",
@@ -30987,27 +31007,27 @@
       },
       {
         "edition": "GB:en",
+        "q": 1,
+        "route": "direct",
+        "attempt": 1,
+        "items": 55
+      },
+      {
+        "edition": "CA:en",
+        "q": 0,
+        "route": "direct",
+        "attempt": 1,
+        "items": 60
+      },
+      {
+        "edition": "CA:en",
         "q": 1,
         "route": "direct",
         "attempt": 1,
         "items": 54
-      },
-      {
-        "edition": "CA:en",
-        "q": 0,
-        "route": "direct",
-        "attempt": 1,
-        "items": 60
-      },
-      {
-        "edition": "CA:en",
-        "q": 1,
-        "route": "direct",
-        "attempt": 1,
-        "items": 53
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-29T09:33:38.993823Z"
+    "ran_at": "2026-12-29T17:59:37.536338Z"
   }
 }
