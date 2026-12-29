@@ -1,7 +1,47 @@
 {
-  "generated": "2026-12-29T01:53:44.121453Z",
-  "count": 1517,
+  "generated": "2026-12-29T09:33:39.011442Z",
+  "count": 1519,
   "incidents": [
+    {
+      "id": 2319,
+      "country": "United States",
+      "date": "2026-12-29",
+      "school": "Target",
+      "city": "El Cajon",
+      "state": "California",
+      "sector": "Retail",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Under investigation",
+      "cluster": "Target El Cajon bomb threat 2026-12-29",
+      "notes": "Bomb threat causes temporary evacuation of Target store in unincorporated El Cajon",
+      "lat": 32.7948,
+      "lng": -116.9625,
+      "src": "FOX 5 San Diego & KUSI News",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YMlJuM0QxcTRiZlFTRTZXU1dncUtsMVNGTHE5NXRZTVdCZkdNSk1NM3dVblVrYmlYN2J6UERHSHJuYUJSNm9ZYzg0VmMxR1pNbnRXYkxneVJ1NGNueHRlbGEzNFpjVHN6YWtxMml4eEM4dHUxV3dqNdIBfkFVX3lxTE9DVXFNbWk4QzhHWHYzLVR5dUdVT0RrRWJlS29KbkM0ak9tczNRR3dzcjRmd0lEQUFKcUdGU085bWE3NmN0dmx1VDZQRmNPSEJhSDZJWWNvRE96dHhqbkpTRlZGNVpHOUVRTk9PQ2xpLWRlNk54MlpKanlIZG5YQQ?oc=5",
+      "sources": 1,
+      "county": "San Diego County"
+    },
+    {
+      "id": 2320,
+      "country": "United States",
+      "date": "2026-12-28",
+      "school": "Haywood County Justice Center",
+      "city": null,
+      "state": "North Carolina",
+      "sector": "Government",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Under investigation",
+      "cluster": "Haywood County Justice Center bomb threat 2026-12-28",
+      "notes": "bomb threat prompts evacuation at Haywood County Justice Center",
+      "lat": 35.5456,
+      "lng": -82.9908,
+      "src": "WLOS",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbVB0emdhelRCa1dxcFVodFpzcWZ5VzBnUU1vTm05MU1lY1Q4T25RWDVsWEgxbU5LZXY3MkRSeG9wZkVsQzU4MmFFZmhyalQ1ckltVVNSbWw1N0RzUUZJU0cyd2NucDYwa2tmSVdoOGpoMEJLcmRPc2E2a3JiU3k2elpyY2ZnVDBtbWRwZGZuTmlDMElCamFMc1NtMlQ3MXlmTS1GdW1WMS1wd1JYMkI1b3ZxeTZkcmVHdmkzeS1HdXBlNjgzMmc?oc=5",
+      "sources": 1,
+      "county": "Haywood County"
+    },
     {
       "id": 2318,
       "country": "Canada",
@@ -259,7 +299,7 @@
       "lng": -80.1936,
       "src": "NewsBreak: Local News & Alerts",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMmZQLVhRamVabDZ1S1dybkNyVWZqS0oyMmk2ZVJFTTBzMDFwRmFPdHA0Qy04Vkp5bWdSdzRpVFJaaWdPYVRPUzV2cUtiWnBIQzhtcEVFbFgyOXhXQlFSVEpzeUVaQmhHYW1XSFBpVndTZ01ldXZtMVBnT1dZY1o4ZHI5XzZzVllya0djZmxPeE1keGF0R3dnbDNkaUlCV1Z6VnFOak9NTEszS1Z0XzRvcUgyWTZvMFNx?oc=5",
-      "sources": 9,
+      "sources": 10,
       "county": "Miami-Dade County"
     },
     {
@@ -30853,8 +30893,8 @@
       "to": "2026-12-28",
       "days": 14,
       "hoax": {
-        "total": 59,
-        "bomb": 45,
+        "total": 60,
+        "bomb": 46,
         "swatting": 14,
         "schools": 20,
         "by_sector": {
@@ -30865,14 +30905,14 @@
           "Healthcare": 4,
           "Workplace": 4,
           "Venue": 4,
-          "Government": 2,
+          "Government": 3,
           "Transit": 2,
           "Worship": 1
         },
         "states": 28,
         "confirmed_hoax": 16,
         "arrests": 7,
-        "under_investigation": 31,
+        "under_investigation": 32,
         "per_day": {
           "2026-12-15": 5,
           "2026-12-16": 7,
@@ -30887,7 +30927,7 @@
           "2026-12-25": 3,
           "2026-12-26": 4,
           "2026-12-27": 3,
-          "2026-12-28": 3
+          "2026-12-28": 4
         },
         "per_day_schools": {
           "2026-12-15": 4,
@@ -30913,14 +30953,14 @@
     }
   },
   "last_run": {
-    "ingested": 145,
-    "skipped_seen": 89,
-    "recognized": 11,
-    "new": 4,
-    "updated": 1,
-    "rejected": 43,
+    "ingested": 147,
+    "skipped_seen": 126,
+    "recognized": 3,
+    "new": 2,
+    "updated": 0,
+    "rejected": 18,
     "errors": 0,
-    "attempted": 56,
+    "attempted": 21,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -30934,9 +30974,9 @@
       {
         "edition": "US:en",
         "q": 1,
-        "route": "direct",
-        "attempt": 1,
-        "items": 54
+        "route": "none",
+        "attempt": 14,
+        "items": 0
       },
       {
         "edition": "GB:en",
@@ -30964,10 +31004,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 54
+        "items": 53
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-29T01:53:44.102802Z"
+    "ran_at": "2026-12-29T09:33:38.993823Z"
   }
 }
