@@ -1,7 +1,67 @@
 {
-  "generated": "2026-12-28T17:47:39.866776Z",
-  "count": 1513,
+  "generated": "2026-12-29T01:53:44.121453Z",
+  "count": 1517,
   "incidents": [
+    {
+      "id": 2318,
+      "country": "Canada",
+      "date": "2026-12-28",
+      "school": "Michael Garron Hospital",
+      "city": "Toronto",
+      "state": "Ontario",
+      "sector": "Healthcare",
+      "type": "Credible Threat",
+      "response": "Closure",
+      "outcome": "Under investigation",
+      "cluster": "Michael Garron Hospital threat 2026-12-28",
+      "notes": "Michael Garron Hospital reopens after Toronto Police probe report of threat",
+      "lat": 43.6535,
+      "lng": -79.3839,
+      "src": "Toronto Sun",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNEY0TnZTTmdudHVaUU9xTWg1eG83Xzkza29rc2dyUzQ1MlBUV0dHVDAyVkhidE5OVVJZT0h2VFY3UXcxRVZFSUNWa0RTZTA5SmpNZ2VNWFIwek9IM05WanRnMkpYOXVZWHFZaUVKY1NxLWhSbWpGRXlxTC11Sl9SWnZnWHc1QQ?oc=5",
+      "sources": 1,
+      "county": null
+    },
+    {
+      "id": 2316,
+      "country": "Canada",
+      "date": "2026-12-28",
+      "school": "HSC",
+      "city": "Winnipeg",
+      "state": "Manitoba",
+      "sector": "Healthcare",
+      "type": "Credible Threat",
+      "response": "Lockdown",
+      "outcome": "Under investigation",
+      "cluster": "HSC Winnipeg phone threat 2026-12-28",
+      "notes": "Lockdown lifted at Winnipeg's HSC nearly 4 hours after phone threat",
+      "lat": 49.8955,
+      "lng": -97.1385,
+      "src": "CBC",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTjQ1cW5peUdDaTVMdWVlMDNtaWo5TXRpNEYzT3E4SzYxa2p2SXpEUkVEX1ltNjNCYnlLc2dVM2puVWF2MnBZREVVdHdFbzVMcGpNRFc3ZUphU2RqVFBRQldCSWI3cGJwcXBLczR0Wkk3RTJiUktoRmp1QlM3SDY2bXRjYVNfUHRZSF9STFNPOXZ1WERfLXBjR1NjZFFITzBxN3JFRHRoTDdzN2tkWlJPTkZ3?oc=5",
+      "sources": 1,
+      "county": null
+    },
+    {
+      "id": 2315,
+      "country": "United States",
+      "date": "2026-12-28",
+      "school": "Brownsville/South Padre Island International Airport",
+      "city": "Brownsville",
+      "state": "Texas",
+      "sector": "Transit",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Resolved \u2013 no cause found",
+      "cluster": "Brownsville airport bomb threat 2026-12-28",
+      "notes": "airport reopens after law enforcement clears potential bomb threat",
+      "lat": 25.9024,
+      "lng": -97.4982,
+      "src": "KRGV",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObWE1dDhSTHFEWUtTalFraC1KNi0yeDdzcTJuM3VGX09QWnp3dUd3V0hZZTFCZVpTazlIUmZwbzN1dEt4WENwN2FCVDJ5dGlzVjY2OFEwT2NxT0VQVWJxdGRWNzYwX3NpZlFJSVRhNDBVaGp5WWdzU1FkZDlnbUFBTzlDY05CWkRYRzJVRjFEcDk5UnJmWVFDUHVBY2YyX1dHcWptUTU4SQ?oc=5",
+      "sources": 4,
+      "county": "Cameron County"
+    },
     {
       "id": 2312,
       "country": "United States",
@@ -41,6 +101,26 @@
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcjdMeEw4VlE4T2RJYmw2azhiUWNKSTlRMEQ1LU1rZUVRWkhkaURIaGhIX3hiam9mN3ZSNUxxNlNFV3dITVZuWUpTNUoxcnVPTXBzb0dZZ09iTm1fQlFrUzFFcVJ6TTZicXVwRE5uUEs2R2RreWhhWV92YlppSHdlc1VDV09kWWtvUExIbVF6d1E5ZTVFVGwwQUoxaFpTV0l2bkxN?oc=5",
       "sources": 2,
       "county": "Kenosha County"
+    },
+    {
+      "id": 2317,
+      "country": "United States",
+      "date": "2026-12-27",
+      "school": "Harry Reid International Airport",
+      "city": "Las Vegas",
+      "state": "Nevada",
+      "sector": "Transit",
+      "type": "Suspicious Package / Mail",
+      "response": null,
+      "outcome": "Resolved \u2013 no cause found",
+      "cluster": "LAS_unattended_bag_20261228",
+      "notes": "unattended bag at airport eatery, Las Vegas NV",
+      "lat": 36.1674,
+      "lng": -115.1484,
+      "src": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWXVseUkwS1RUQTZwUjZRVFpsV1o0a25xa1d1SVF4bVRzTnUwaHYtMzdSM2JBM3pPTXd1MXh4Y1ZSb0MydmdlM3JiWlEwZEVsVS1tZk9FQjE4NlQ5a1VNclVXUnRGU0dLX25XdmFldmhoNXcwMEpvQUN0bzd0QjFydmRSTlhQLVBHRmJrSWMxY3NlYnV1dFdIajZNYUpmUFBweGxpS0hzT1psbmJISlhKNWN2VVFxR284TENRdzFIR0RBbU0?oc=5",
+      "sources": 2,
+      "county": "Clark County"
     },
     {
       "id": 2314,
@@ -179,7 +259,7 @@
       "lng": -80.1936,
       "src": "NewsBreak: Local News & Alerts",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMmZQLVhRamVabDZ1S1dybkNyVWZqS0oyMmk2ZVJFTTBzMDFwRmFPdHA0Qy04Vkp5bWdSdzRpVFJaaWdPYVRPUzV2cUtiWnBIQzhtcEVFbFgyOXhXQlFSVEpzeUVaQmhHYW1XSFBpVndTZ01ldXZtMVBnT1dZY1o4ZHI5XzZzVllya0djZmxPeE1keGF0R3dnbDNkaUlCV1Z6VnFOak9NTEszS1Z0XzRvcUgyWTZvMFNx?oc=5",
-      "sources": 7,
+      "sources": 9,
       "county": "Miami-Dade County"
     },
     {
@@ -271,15 +351,15 @@
       "state": "Georgia",
       "sector": "Retail",
       "type": "Credible Threat",
-      "response": null,
-      "outcome": "Under investigation",
+      "response": "Evacuation",
+      "outcome": "Confirmed hoax",
       "cluster": "Augusta_2026-12-27_retail",
       "notes": "fight at Augusta Mall spark police response",
       "lat": 33.471,
       "lng": -81.9748,
       "src": "The State",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kMzljd0FMOGVGdFRnNm54eFhQUmYxR04ya0IzMVZCYnRIV0FoUlk5U05rRmkxcE1FRUM0RXNLa2R1OTVlWkM1b0dMU0lPYWtSQ0JZaEg1VjhQT19zUUgtcw?oc=5",
-      "sources": 2,
+      "sources": 3,
       "county": "Richmond County"
     },
     {
@@ -30706,7 +30786,7 @@
   ],
   "signals": {
     "version": "1",
-    "computed": "2026-12-28",
+    "computed": "2026-12-29",
     "definitions": {
       "repeat": "another hoax threat in the same county within the prior 7 days (~2x base rate; usually a local serial offender)",
       "wave": "same-day hoax threats in 3+ counties of one state (remote-caller sweep)",
@@ -30723,16 +30803,6 @@
           "2026-12-16",
           "2026-12-19",
           "2026-12-21"
-        ]
-      },
-      {
-        "county": "Lee County",
-        "region": "Alabama",
-        "country": "United States",
-        "events": 2,
-        "dates": [
-          "2026-12-14",
-          "2026-12-19"
         ]
       },
       {
@@ -30779,32 +30849,31 @@
     "stacked_recent": [],
     "headline": {
       "country": "United States",
-      "from": "2026-12-14",
-      "to": "2026-12-27",
+      "from": "2026-12-15",
+      "to": "2026-12-28",
       "days": 14,
       "hoax": {
-        "total": 62,
-        "bomb": 49,
-        "swatting": 13,
-        "schools": 24,
+        "total": 59,
+        "bomb": 45,
+        "swatting": 14,
+        "schools": 20,
         "by_sector": {
-          "K-12": 19,
-          "Retail": 12,
-          "Other": 8,
-          "Higher Ed": 5,
+          "K-12": 16,
+          "Retail": 13,
+          "Other": 9,
+          "Higher Ed": 4,
           "Healthcare": 4,
           "Workplace": 4,
           "Venue": 4,
-          "Government": 3,
-          "Worship": 2,
-          "Transit": 1
+          "Government": 2,
+          "Transit": 2,
+          "Worship": 1
         },
-        "states": 29,
-        "confirmed_hoax": 15,
-        "arrests": 8,
-        "under_investigation": 34,
+        "states": 28,
+        "confirmed_hoax": 16,
+        "arrests": 7,
+        "under_investigation": 31,
         "per_day": {
-          "2026-12-14": 6,
           "2026-12-15": 5,
           "2026-12-16": 7,
           "2026-12-17": 6,
@@ -30817,10 +30886,10 @@
           "2026-12-24": 4,
           "2026-12-25": 3,
           "2026-12-26": 4,
-          "2026-12-27": 3
+          "2026-12-27": 3,
+          "2026-12-28": 3
         },
         "per_day_schools": {
-          "2026-12-14": 4,
           "2026-12-15": 4,
           "2026-12-16": 5,
           "2026-12-17": 3,
@@ -30833,7 +30902,8 @@
           "2026-12-24": 0,
           "2026-12-25": 0,
           "2026-12-26": 0,
-          "2026-12-27": 0
+          "2026-12-27": 0,
+          "2026-12-28": 0
         }
       },
       "suspicious_mail": {
@@ -30843,14 +30913,14 @@
     }
   },
   "last_run": {
-    "ingested": 140,
-    "skipped_seen": 60,
-    "recognized": 10,
-    "new": 3,
-    "updated": 0,
-    "rejected": 70,
+    "ingested": 145,
+    "skipped_seen": 89,
+    "recognized": 11,
+    "new": 4,
+    "updated": 1,
+    "rejected": 43,
     "errors": 0,
-    "attempted": 80,
+    "attempted": 56,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -30866,7 +30936,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 58
+        "items": 54
       },
       {
         "edition": "GB:en",
@@ -30880,7 +30950,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 58
+        "items": 54
       },
       {
         "edition": "CA:en",
@@ -30894,10 +30964,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 58
+        "items": 54
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-28T17:47:39.847651Z"
+    "ran_at": "2026-12-29T01:53:44.102802Z"
   }
 }
