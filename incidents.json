@@ -1,7 +1,107 @@
 {
-  "generated": "2026-12-29T23:37:02.854868Z",
-  "count": 1529,
+  "generated": "2026-12-30T06:21:27.966468Z",
+  "count": 1534,
   "incidents": [
+    {
+      "id": 2334,
+      "country": "United States",
+      "date": "2026-12-30",
+      "school": "FBI Field Office",
+      "city": "Woodlawn",
+      "state": "Maryland",
+      "sector": "Government",
+      "type": "Suspicious Package / Mail",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "FBI_Woodlawn_suspicious_package_20261230",
+      "notes": "Baltimore County police respond to suspicious package outside FBI field office in Woodlawn",
+      "lat": 39.3054,
+      "lng": -76.7539,
+      "src": "cedarnews.net",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQktCa1dNU29VMnRfbmxLR0dBVXVxMGlkdjRfYko5TFNqY2NrZFY4QkJBMU45NFk3VENNWTNzRjFnbGREa1ctcW5ZUXE4UlcwOVk3MUhqZW13NmlBdXZUX3FrZHR2M3NlbHVPTGFYQXU2VERGSXBvZUVDU2NrV0pFTkx4b1JXWngtcHJpX0tnWGdMNGx3MV9nU3NZdmZwN3Bn?oc=5",
+      "sources": 1,
+      "county": "Baltimore County"
+    },
+    {
+      "id": 2332,
+      "country": "United States",
+      "date": "2026-12-30",
+      "school": "United States Capitol",
+      "city": "Washington",
+      "state": "District of Columbia",
+      "sector": "Government",
+      "type": "Suspicious Package / Mail",
+      "response": null,
+      "outcome": "Resolved \u2013 no cause found",
+      "cluster": "Capitol suspicious package 2026-12-30",
+      "notes": "All clear at US Capitol building after suspicious package investigation",
+      "lat": 38.8951,
+      "lng": -77.0364,
+      "src": "FOX 5 DC",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTlZrb2d4WVg0enlYamJaZEZtNnZtS2NWZEMzeTVmZnhZbzdtdjhxQWp3SXZzalVHQ0FJV2ZyaDFTR0tSSDJUTzA1V0ZyMnUzWUZtSEtGRVJPS1RqdVpwMFVFd3BvRlk5VmxpdndyTFBLWlh3dE4zc2QzTGxkUGFyazRtOEpfSjlva0I5bDJjZ9IBlAFBVV95cUxNY184RWhZcml5SnQtcElid29EYWFWOG94TFJvdUFXdEs4Z3BqdVZqV1kxWmRVYzh2MU4zdDRPQkd0bDhjd0NIVEpWNjh2Z095Qno1QlZvaVlvQThxR2dwSTgwRENYSEpQTEdYbHA0TGZUeVlHUm5UeW8zb2VpYURTN2NjakEyUVd5amJFZXJtNl9nYTRa?oc=5",
+      "sources": 5,
+      "county": null
+    },
+    {
+      "id": 2331,
+      "country": "United States",
+      "date": "2026-12-30",
+      "school": "Passenger Aircraft (Bomb Threat)",
+      "city": null,
+      "state": null,
+      "sector": "Transit",
+      "type": "Bomb Threat",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "bomb_threat_passenger_plane_12_30_2026",
+      "notes": "bomb threat on passenger plane",
+      "lat": null,
+      "lng": null,
+      "src": "Central Oregon Daily",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQSy1zZk42MW9OVjQtTWdJX0NnTEh4ZFBjWW1ORlJuU0xrVjFBSWZEeDFpRHBUdGNBYUZUakZvQUZRVWFYZkFldFRJNDktaWM0a3ZUSE01a0EwQ3Bwbi0xREZTdVNPUUZqd3M1eGhKZ1NiLWpHZWptVS14bE9GV3Z6S2pseHIyNmVFcXpsUnlzUVo2clJDUHk0Z2Qxb1ZpeDAwbmpJMXg2QjlZQ3l1c1doQkJPdmdDZ2E5RnN5RF9IYTQwMDZLajRCUmxwUkhkSXlzTUkxTWVMZjlsanRjZldmd2tlb3RCMWdoX3RiS0d5bTVFMTVKYm5vZDdpUFpMYmMtYTFGdFlBNjZxRnc?oc=5",
+      "sources": 2,
+      "county": null
+    },
+    {
+      "id": 2335,
+      "country": "United States",
+      "date": "2026-12-29",
+      "school": "Greyhound Bus Station",
+      "city": "Memphis",
+      "state": "Tennessee",
+      "sector": "Transit",
+      "type": "Suspicious Package / Mail",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Greyhound Bus Station Memphis TN 2026-12-29",
+      "notes": "Suspicious package reported at Greyhound bus station, Memphis TN",
+      "lat": 35.146,
+      "lng": -90.0518,
+      "src": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT2NDekVLOV9TYW8zcG5STGd3RFQ0NG9FRzZPbGptUzNYTzZCb1RYMEUyT29qQ2JLdGhFQUZiNGh0ckJnN05uQTlOeXROTWc2a3FsbERuTEw2MzR4WGdoX3MtUHU3NmRSeGtaUlVIaFRvWnFJZGp3V0lLdnM5d0YzMjVUNGRNN1NQVTMwMUtDNFBIS1AwWDB1Z0pJOWhXaEpmZndGRk9aTjZYRTZLaHlmRVRTSExOZF9iTVR3?oc=5",
+      "sources": 1,
+      "county": "Shelby County"
+    },
+    {
+      "id": 2333,
+      "country": "United States",
+      "date": "2026-12-29",
+      "school": "Piedmont Henry Hospital",
+      "city": null,
+      "state": null,
+      "sector": "Healthcare",
+      "type": "Swatting / Active-Shooter Hoax",
+      "response": "Lockdown",
+      "outcome": "Confirmed hoax",
+      "cluster": "Piedmont Henry Hospital hoax call 2026-12-30",
+      "notes": "lockdown lifted after false hoax call",
+      "lat": null,
+      "lng": null,
+      "src": "11Alive.com",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQzVZcU5JV2JUSkZ6TWlsbjV4T3R4NXBxLUwxT1RNSXFINzAxVlIyeVRVOXh5dWhXaDZRTDRvZTRUancxTEdPcmRQOS1ta1MzcldqZFRZTXQ4bFpEOHp6ZFRlMFdJemVFOVlqSDl0cGNqSkFOSlJ1Wmp1ckw0amJ1YkhJdmJXeDdXWHVPMHN0a2NZWk5uYzNPWktLVXJDeWFaa3dxU1otdVlBU2gwZEV0OFBzdndlMFZqdlNEMUJmbUdWSWRkbHQ0eVAzVjlZTXVVVTRrUWxYYW1wdw?oc=5",
+      "sources": 2,
+      "county": null
+    },
     {
       "id": 2330,
       "country": "United States",
@@ -72,14 +172,14 @@
       "sector": "Transit",
       "type": "Bomb Threat",
       "response": "Evacuation",
-      "outcome": "Under investigation",
+      "outcome": "Confirmed hoax",
       "cluster": "Frontier Airlines bomb threat NYC 2026-12-29",
       "notes": "Bomb threat prompts evacuation of Frontier Airlines plane at New York airport",
       "lat": 40.7127,
       "lng": -74.006,
       "src": "WSAU",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUXBoZ045dU9JMFh6dHo3eGtyd2tLdTByVlVXXzNNd3RhSl9YZU0wOS1LcjFKdk4tZmFjM29vNUE2WHpORm52bFJIZzlsYWRIcnFrZkhKa3dpQlVlcENjNVNJcmJUa1Izekxmak96dHFsMHItWE91RGVfX05OVlM3a3M2Tzh0bUIxMWlhM3A5WGdNdURBeENsOXhlSTJvUTBVMXVmb2pNX0FGdw?oc=5",
-      "sources": 3,
+      "sources": 6,
       "county": null
     },
     {
@@ -99,7 +199,7 @@
       "lng": -74.006,
       "src": "\u5df4\u58eb\u7684\u5831",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSThtZUVIWHVlRnU4Y3FEZzB3bjdXSkRuVDNYZUliX1VrTFJIN1Nzemd0ZmZ6SFNLOExXdUgxVngweEQyTEUwYm1fT2Iwa0NqT3ZtSE56RndEWUxYSXlPZFJnbnZ6aFI2Nmo2LUMzdnU2RVhkRVBaVlRaTklyM0N6UUllR2hpRV9LUXEzemxzaldCd2QzQXJaaW9CSnZKaXc1TS1kQ2lUUXYyWEZDZVJFWFVjZ1NHSlIyOG5NQ050V3FUNW9uV0Q2Q2NYOVZSREc4?oc=5",
-      "sources": 2,
+      "sources": 6,
       "county": null
     },
     {
@@ -132,14 +232,14 @@
       "sector": "Transit",
       "type": "Bomb Threat",
       "response": "None",
-      "outcome": "Under investigation",
+      "outcome": "Confirmed hoax",
       "cluster": "Frontier Airlines flight bomb threat LaGuardia 2026-12-29",
       "notes": "Frontier Airlines flight lands safely at LaGuardia Airport after reported bomb threat",
       "lat": 40.7372,
       "lng": -73.8625,
       "src": "Gothamist",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWmh0ODF2MkN4WEptbWFPSGkwU0RZTG54UHJrd3E0dThVb1BmUWRIMEE0TnZtSjNtSS1PVElBclZYWkppWHV5ZDlCd3BWRzAzMmtUOW5CS3BwaXM4UjRKWlhoRmdFQS02dURYOXg3OHR4MEJLdVFwV2NMdGQ1MkRhYl9ZMHNwUTJ0SF9RbW1PNlJWNF9neHJTMTdUOExraTJhdEdHQWVxcFVvSnZpd21vSmJn?oc=5",
-      "sources": 15,
+      "sources": 25,
       "county": "Queens County"
     },
     {
@@ -159,7 +259,7 @@
       "lng": -90.7045,
       "src": "K8 News | Jonesboro, Arkansas",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNd29IenpnZXFYcUpDeTNiLXF6NEVuNjlwOWdyUzBMZ21XQ0NTTlBXMG9oUkU5WE10RHF2b3pLM1NjNTIyQVgtUXNnLTBEVTY1SUh0U2pMNU1MUlo5Q3VPV2hITGdKd0ZpZTZ3Y3B2eG5IVW5MQ01YRW9RQnktbUtsclBiSkpSMXZiTUhjV1FNdW1ETjllWWxjRjNzdUVfUmd5LVR3dkRxLTdjbWNCUmxCS0NoQ3IzOXJSdHJr?oc=5",
-      "sources": 2,
+      "sources": 4,
       "county": "Craighead County"
     },
     {
@@ -179,7 +279,7 @@
       "lng": -83.3966,
       "src": "Detroit Free Press",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOTkzQXN0dVZjVkt4bVRhWFhuSU1VbmN3NnNvYmkxT0JQRFh1T205MG9nTzd0UzdrZUdoTDlsWDZHUnM4QWdxbF9RZ2xDems2MThOMmotMktkOHNHdlpjUFlocHVZc0VmSWE0Q19ubEhtblV5VDlUbDlGZG85RG55ajgwd1hJVGRmUlVSZTJjSmRfOWV5QkJYSGhSUmFpSk01MGxhWktSajg1cy1CS2lBcWFpVWp6bXhiSnNkekVtTXpaOHpZ?oc=5",
-      "sources": 1,
+      "sources": 2,
       "county": "Wayne County",
       "signals": {
         "repeat": {
@@ -9708,8 +9808,8 @@
       "county": "Peoria County",
       "signals": {
         "repeat": {
-          "prior": 2,
-          "first": "2026-11-14",
+          "prior": 1,
+          "first": "2026-11-16",
           "window_days": 7
         }
       }
@@ -10494,14 +10594,7 @@
       "src": "ABC7 Chicago",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbEFjVlRmS2E1cTdBLVVFMjMyNUk0bVpDWGRkdkFJUl95VUxTaHZKQlpSa0E1QVBCOFRYZzNkSHk1bnhOMWFfaGRZNGJhUGdKaDd6Y3hzb0ZuZ3FNOWZteVZyRFg2OVhGdFd4dFBXWlQ4enFVR0plaFhTVURpc2lWcjEtcGNGbGkwTk9CSnRpVmpid1lqRzMtRl9ZdjFzaEVkRHFmTFYzWmdvVEZKdnYxNGl6ZTJ6RTR3azRCSHFreTB4OFAtU21NeGJ30gHPAUFVX3lxTE82UGgtakxqSlp1MUxsTExBODBoQXUyZTk1OXFDQ1NLS29FRGFXWVBVY3hWeWRzZWdFWTAzRzdtLXUwS2p0MGtkbDJrVFFZN0ZKVnp2MFZRYkJ3dTlaMHVCbFBWZVcwSHRaWW9wOTJjbkZwWVN3NHllc0I3cVY5UXJiMWFzNmlYazlDa0sydW1YLUFJSk5icDgzZmpONmVzRjExa2lNaHEtTWh2MU9OcjdqM1VSazNjb0NCWjgxRFVRZFlFNkFVV01MU2VfUTgyTQ?oc=5",
       "sources": 5,
-      "county": "Peoria County",
-      "signals": {
-        "repeat": {
-          "prior": 1,
-          "first": "2026-11-14",
-          "window_days": 7
-        }
-      }
+      "county": "Peoria County"
     },
     {
       "id": 1822,
@@ -10541,14 +10634,7 @@
       "src": "WCBU Peoria",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVDB2VV8xS1I0SzI1Wkd2YXJzR2pzTVN0S3ljRkNXRWJUVEgxVGxPR09wM09YUWk3eUVvdDFCaVZuR3JoMVlGQnJPQmJOMFI1ektZSGN3b2syUG5BMUVRUWlnbWZjNXFqTXFBZllUeEMxeHpOMS16azZnM2lsMl9EeFJpMkR6TE9XdFY4RTBST1FSX3o1bDVMZmgyQlNyN1hwUUttMVR6VXZCYzRaMi1J?oc=5",
       "sources": 2,
-      "county": "Peoria County",
-      "signals": {
-        "repeat": {
-          "prior": 1,
-          "first": "2026-11-14",
-          "window_days": 7
-        }
-      }
+      "county": "Peoria County"
     },
     {
       "id": 1820,
@@ -31033,7 +31119,7 @@
   ],
   "signals": {
     "version": "1",
-    "computed": "2026-12-29",
+    "computed": "2026-12-30",
     "definitions": {
       "repeat": "another hoax threat in the same county within the prior 7 days (~2x base rate; usually a local serial offender)",
       "wave": "same-day hoax threats in 3+ counties of one state (remote-caller sweep)",
@@ -31106,32 +31192,30 @@
     "stacked_recent": [],
     "headline": {
       "country": "United States",
-      "from": "2026-12-15",
-      "to": "2026-12-28",
+      "from": "2026-12-16",
+      "to": "2026-12-29",
       "days": 14,
       "hoax": {
-        "total": 60,
-        "bomb": 46,
-        "swatting": 14,
-        "schools": 20,
+        "total": 61,
+        "bomb": 45,
+        "swatting": 16,
+        "schools": 16,
         "by_sector": {
-          "K-12": 16,
-          "Retail": 13,
-          "Other": 9,
+          "Retail": 14,
+          "K-12": 12,
+          "Other": 10,
+          "Healthcare": 5,
+          "Transit": 5,
           "Higher Ed": 4,
-          "Healthcare": 4,
           "Workplace": 4,
           "Venue": 4,
-          "Government": 3,
-          "Transit": 2,
-          "Worship": 1
+          "Government": 3
         },
-        "states": 28,
-        "confirmed_hoax": 16,
+        "states": 27,
+        "confirmed_hoax": 20,
         "arrests": 7,
-        "under_investigation": 32,
+        "under_investigation": 30,
         "per_day": {
-          "2026-12-15": 5,
           "2026-12-16": 7,
           "2026-12-17": 6,
           "2026-12-18": 5,
@@ -31144,10 +31228,10 @@
           "2026-12-25": 3,
           "2026-12-26": 4,
           "2026-12-27": 3,
-          "2026-12-28": 4
+          "2026-12-28": 4,
+          "2026-12-29": 6
         },
         "per_day_schools": {
-          "2026-12-15": 4,
           "2026-12-16": 5,
           "2026-12-17": 3,
           "2026-12-18": 3,
@@ -31160,24 +31244,25 @@
           "2026-12-25": 0,
           "2026-12-26": 0,
           "2026-12-27": 0,
-          "2026-12-28": 0
+          "2026-12-28": 0,
+          "2026-12-29": 0
         }
       },
       "suspicious_mail": {
-        "total": 43,
+        "total": 44,
         "government": 0
       }
     }
   },
   "last_run": {
     "ingested": 140,
-    "skipped_seen": 81,
-    "recognized": 29,
-    "new": 9,
-    "updated": 0,
-    "rejected": 27,
+    "skipped_seen": 74,
+    "recognized": 31,
+    "new": 5,
+    "updated": 2,
+    "rejected": 36,
     "errors": 0,
-    "attempted": 59,
+    "attempted": 66,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -31193,7 +31278,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 54
+        "items": 49
       },
       {
         "edition": "GB:en",
@@ -31207,7 +31292,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 54
+        "items": 48
       },
       {
         "edition": "CA:en",
@@ -31221,10 +31306,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 54
+        "items": 48
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-29T23:37:02.830603Z"
+    "ran_at": "2026-12-30T06:21:27.942582Z"
   }
 }
