@@ -1,7 +1,47 @@
 {
-  "generated": "2026-12-30T15:09:26.257710Z",
-  "count": 1538,
+  "generated": "2026-12-30T23:44:47.181738Z",
+  "count": 1540,
   "incidents": [
+    {
+      "id": 2341,
+      "country": "United States",
+      "date": "2026-12-30",
+      "school": "Dyckman Station",
+      "city": "New York",
+      "state": "New York",
+      "sector": "Transit",
+      "type": "Suspicious Package / Mail",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Dyckman_Station_2026-12-30",
+      "notes": "Report of suspicious package at Dyckman station",
+      "lat": 40.7127,
+      "lng": -74.006,
+      "src": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZnM2YXRsUnBjWHBuWGVaclIwN1RkcHNWZGlkdTVNS2kxQUcweTMyVnpMWjBTRkxqU254M3oxNEhiNXFiTVpQMTRyNHpoblphY2xROXdQZkNaeVVUS0lMUlNKX1hFOXlEXzhHYVBiakhHb3dDOW4yTlUzQ0RBLVB2N1o4YV9Sb2dpX3c4MTE1WldBelNtSTBTSHE1T0R0OXloeEtwZUVyWW9IQWhkX1ltbDFFZEhqZTJTNFBER1Jn?oc=5",
+      "sources": 1,
+      "county": "New York"
+    },
+    {
+      "id": 2340,
+      "country": "United States",
+      "date": "2026-12-30",
+      "school": "City of Manitowoc",
+      "city": "Manitowoc",
+      "state": "Wisconsin",
+      "sector": "Other",
+      "type": "Credible Threat",
+      "response": "Shelter-in-place",
+      "outcome": "Resolved \u2013 no cause found",
+      "cluster": "Manitowoc firecracker mistaken for gunfire 2026-12-30",
+      "notes": "Thrown firecracker mistaken for gunfire prompts Manitowoc shelter-in-place alert",
+      "lat": 44.0998,
+      "lng": -87.828,
+      "src": "WLUK",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPZVJQaEcxc0Q5TVpGb0lLVUl6OFdFOWVyQk5ISUZvVER4Z2x5SVczbjhtMGd4V0FiVmwzRmV4dDRZM0pTbjUzVmFEalNKOW1SWHBuaDV4cXZVWEYyMUJuVlhoZVJnOXpYZHViMnJYV3ZRVVlJdFNZak1fcHZfWXJ4RmFXMG14VTA4UGd5ekhTczQwdmRBVEVfdVRrNDc1SU5TZFNqY0VXWUk0SHFiOW95dEhjc2NjR3RFTjFpSlhYQnRjY3hzMHZYd1h4dlY4ZXc4YXdKYlBpYUNYLWhnZldSOThNcGpVSjE1MzlYS2xISHh5WmlVTmhjSGVCVi1kRng4?oc=5",
+      "sources": 1,
+      "county": "Manitowoc County"
+    },
     {
       "id": 2339,
       "country": "United States",
@@ -19,7 +59,7 @@
       "lng": -82.8001,
       "src": "IONTB",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWVFzZG5iNFN5Q1M1Sk1wQ3R2bEF2SVJJY0VRalpOeHdDX1NLclhERUk5WFdUV05XMW05QzRzVHg2cVl1TTF2TDBjbnZVMl83Mlp4a3paZ2RwODRFbTNxc08xTWVaR3k2U0tMSkVJRUVhR0N1NGUwNUNGQ1JLN25BYjZVZFZQbk1xR3N4RDFQRmVKdlNlcXQ1ZVd6dmFzZDVaZTE0?oc=5",
-      "sources": 1,
+      "sources": 2,
       "county": "Pinellas County"
     },
     {
@@ -99,7 +139,7 @@
       "lng": -77.0364,
       "src": "FOX 5 DC",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTlZrb2d4WVg0enlYamJaZEZtNnZtS2NWZEMzeTVmZnhZbzdtdjhxQWp3SXZzalVHQ0FJV2ZyaDFTR0tSSDJUTzA1V0ZyMnUzWUZtSEtGRVJPS1RqdVpwMFVFd3BvRlk5VmxpdndyTFBLWlh3dE4zc2QzTGxkUGFyazRtOEpfSjlva0I5bDJjZ9IBlAFBVV95cUxNY184RWhZcml5SnQtcElid29EYWFWOG94TFJvdUFXdEs4Z3BqdVZqV1kxWmRVYzh2MU4zdDRPQkd0bDhjd0NIVEpWNjh2Z095Qno1QlZvaVlvQThxR2dwSTgwRENYSEpQTEdYbHA0TGZUeVlHUm5UeW8zb2VpYURTN2NjakEyUVd5amJFZXJtNl9nYTRa?oc=5",
-      "sources": 6,
+      "sources": 7,
       "county": null
     },
     {
@@ -139,7 +179,7 @@
       "lng": -74.006,
       "src": "The News International",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQczRub0tzU1FscFRydWdPU1RvSE1Rb2VLNFgtRVZWdHpVbnZqbDlHZXNMbmZzLVp2cWRXMHZCcEtDdUtCcEUyWWxBNnpGc1NTX2d4UWtVMFN4TzFSRlpnNlNFbF92Slg2eUgxSmNfREhmaXJERzQtMVRiOFVpQk91a2RPOU5ZTENqeXJlNkI3bnZfM1gxS0VCZW5JLTRnYi10Z0h5ajByR0tIZkhYMENXU0dXUkdlcmJMZjBxYTZvTUR2TmV5QlRFVjlYMGjSAcgBQVVfeXFMTmt1d0FQSG11U2k1LVo0VFZCNHQ5a2k1akZ3TlZDNjFnQ203VnV6Yjk2LXBLT19TNHN3ZTJaN0k2Q0wwalF6TUVnRmZHVEczRkxRYk41dXdyWFl6V2NIN0pPakFkYjlkbjhPZzZMbGhZZEVKUGtjcVR5a1QyY0xNQjE2S0dRNkdHRm1qS0tON2hOSFdCNzhmY3Jyc0ZxaldFQlMxNTBrNGgtT29TR1JlZllqUTJ6ajNUdm5YYUFTTzRuRjdoV2NTQjA?oc=5",
-      "sources": 12,
+      "sources": 16,
       "county": null
     },
     {
@@ -259,7 +299,7 @@
       "lng": -74.006,
       "src": "WSAU",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUXBoZ045dU9JMFh6dHo3eGtyd2tLdTByVlVXXzNNd3RhSl9YZU0wOS1LcjFKdk4tZmFjM29vNUE2WHpORm52bFJIZzlsYWRIcnFrZkhKa3dpQlVlcENjNVNJcmJUa1Izekxmak96dHFsMHItWE91RGVfX05OVlM3a3M2Tzh0bUIxMWlhM3A5WGdNdURBeENsOXhlSTJvUTBVMXVmb2pNX0FGdw?oc=5",
-      "sources": 8,
+      "sources": 9,
       "county": null
     },
     {
@@ -279,7 +319,7 @@
       "lng": -74.006,
       "src": "\u5df4\u58eb\u7684\u5831",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSThtZUVIWHVlRnU4Y3FEZzB3bjdXSkRuVDNYZUliX1VrTFJIN1Nzemd0ZmZ6SFNLOExXdUgxVngweEQyTEUwYm1fT2Iwa0NqT3ZtSE56RndEWUxYSXlPZFJnbnZ6aFI2Nmo2LUMzdnU2RVhkRVBaVlRaTklyM0N6UUllR2hpRV9LUXEzemxzaldCd2QzQXJaaW9CSnZKaXc1TS1kQ2lUUXYyWEZDZVJFWFVjZ1NHSlIyOG5NQ050V3FUNW9uV0Q2Q2NYOVZSREc4?oc=5",
-      "sources": 8,
+      "sources": 12,
       "county": null
     },
     {
@@ -31335,14 +31375,14 @@
     }
   },
   "last_run": {
-    "ingested": 150,
-    "skipped_seen": 85,
-    "recognized": 27,
-    "new": 4,
-    "updated": 1,
-    "rejected": 39,
+    "ingested": 149,
+    "skipped_seen": 92,
+    "recognized": 13,
+    "new": 2,
+    "updated": 0,
+    "rejected": 40,
     "errors": 0,
-    "attempted": 65,
+    "attempted": 57,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -31358,27 +31398,27 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 54
+        "items": 58
       },
       {
         "edition": "GB:en",
         "q": 0,
         "route": "direct",
-        "attempt": 2,
+        "attempt": 1,
         "items": 60
       },
       {
         "edition": "GB:en",
         "q": 1,
         "route": "direct",
-        "attempt": 2,
-        "items": 55
+        "attempt": 1,
+        "items": 58
       },
       {
         "edition": "CA:en",
         "q": 0,
-        "route": "proxy",
-        "attempt": 12,
+        "route": "direct",
+        "attempt": 1,
         "items": 60
       },
       {
@@ -31386,10 +31426,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 55
+        "items": 58
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-30T15:09:26.236635Z"
+    "ran_at": "2026-12-30T23:44:47.155777Z"
   }
 }
