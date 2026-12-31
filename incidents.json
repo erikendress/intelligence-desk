@@ -1,7 +1,27 @@
 {
-  "generated": "2026-12-31T10:51:11.114724Z",
-  "count": 1544,
+  "generated": "2026-12-31T18:43:41.506456Z",
+  "count": 1545,
   "incidents": [
+    {
+      "id": 2346,
+      "country": "United States",
+      "date": "2026-12-31",
+      "school": "LaGuardia Airport",
+      "city": "New York",
+      "state": "New York",
+      "sector": "Transit",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Confirmed hoax",
+      "cluster": "Frontier_LGA_bomb_threat_20261231",
+      "notes": "Police Find No Explosives After Bomb Threat Empties Frontier Flight at LaGuardia",
+      "lat": 40.7127,
+      "lng": -74.006,
+      "src": "Latin Times",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaV9FNlpuY3JYS1JlX0s4LVBfOVl2YWFKVDc0NjM0Zk4zXzJ2a3V4cGVKMnl1U2hjb3U0VnFHMy1JSHFCTk1sQ0NSOTlyWl80RV9LZ2RnbUdLbnBtYndrNFJab0I5ZHlhVW5IYVdvM19lanJVZm1hU2lwdXNFNzZ1UTA0cG9oMmhxXzlJSUpPYw?oc=5",
+      "sources": 2,
+      "county": null
+    },
     {
       "id": 2345,
       "country": "United States",
@@ -393,7 +413,7 @@
       "id": 2326,
       "country": "United States",
       "date": "2026-12-29",
-      "school": "Frontier Airlines Aircraft",
+      "school": "Frontier Airlines Aircraft at New York City",
       "city": "New York",
       "state": "New York",
       "sector": "Transit",
@@ -406,7 +426,7 @@
       "lng": -74.006,
       "src": "\u5df4\u58eb\u7684\u5831",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSThtZUVIWHVlRnU4Y3FEZzB3bjdXSkRuVDNYZUliX1VrTFJIN1Nzemd0ZmZ6SFNLOExXdUgxVngweEQyTEUwYm1fT2Iwa0NqT3ZtSE56RndEWUxYSXlPZFJnbnZ6aFI2Nmo2LUMzdnU2RVhkRVBaVlRaTklyM0N6UUllR2hpRV9LUXEzemxzaldCd2QzQXJaaW9CSnZKaXc1TS1kQ2lUUXYyWEZDZVJFWFVjZ1NHSlIyOG5NQ050V3FUNW9uV0Q2Q2NYOVZSREc4?oc=5",
-      "sources": 12,
+      "sources": 13,
       "county": null
     },
     {
@@ -31461,14 +31481,14 @@
     }
   },
   "last_run": {
-    "ingested": 156,
-    "skipped_seen": 132,
-    "recognized": 4,
+    "ingested": 165,
+    "skipped_seen": 137,
+    "recognized": 3,
     "new": 1,
     "updated": 0,
-    "rejected": 18,
+    "rejected": 23,
     "errors": 0,
-    "attempted": 24,
+    "attempted": 28,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -31484,7 +31504,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 57
+        "items": 60
       },
       {
         "edition": "GB:en",
@@ -31498,7 +31518,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 57
+        "items": 60
       },
       {
         "edition": "CA:en",
@@ -31512,10 +31532,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 56
+        "items": 60
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-31T10:51:11.093250Z"
+    "ran_at": "2026-12-31T18:43:41.493608Z"
   }
 }
