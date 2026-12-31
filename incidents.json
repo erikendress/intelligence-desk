@@ -1,7 +1,27 @@
 {
-  "generated": "2026-12-31T02:40:46.625270Z",
-  "count": 1543,
+  "generated": "2026-12-31T10:51:11.114724Z",
+  "count": 1544,
   "incidents": [
+    {
+      "id": 2345,
+      "country": "United States",
+      "date": "2026-12-31",
+      "school": "Seattle-Tacoma International Airport",
+      "city": "Seattle",
+      "state": "Washington",
+      "sector": "Transit",
+      "type": "Suspicious Package / Mail",
+      "response": "Lockout/Secure",
+      "outcome": "Resolved \u2013 no cause found",
+      "cluster": "Sea-Tac suspicious item 2026-12-31",
+      "notes": "Sea-Tac reopens departures roadway after 'suspicious item' cleared",
+      "lat": 47.6038,
+      "lng": -122.3301,
+      "src": "The National Desk",
+      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQYkpMVi00d3ZrbDVSakVjc1g4dUNaRXMwZHpUa3E3OEEwekEwYzh1cVM2aGdjOTQybjVqZ2haOEhKdjAxVHhVTE9VOEcyOW9IQXJJWTRnLUE0eXJpb3NGU1pmTkpFLWF3THhBN0pLRmUzUU02N2thTkV4LVp1NmhiU19Ra2RuMEtOUFQzVFVfUHhCeFlCN3d2Y1ZmLVlUcWVRNGVwWFVwTDBvdUFOZXg3YV9pRWprQjVDOVpJWkNmdUZNWGhRb2dINjF1RnJWdURaTmttRWFjaXBaY05BU1hrMExZUXF6TnNHSkhDeks3aGU1dVhWUXNnZ1hpZ2c2MG55cUJIRHJzZncwYy01c3dzd3BPWDhFd1M1cmROYkdORHZjb0F4VTB0V0xXby0?oc=5",
+      "sources": 1,
+      "county": "King County"
+    },
     {
       "id": 2342,
       "country": "United States",
@@ -246,7 +266,7 @@
       "lng": -74.006,
       "src": "The News International",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQczRub0tzU1FscFRydWdPU1RvSE1Rb2VLNFgtRVZWdHpVbnZqbDlHZXNMbmZzLVp2cWRXMHZCcEtDdUtCcEUyWWxBNnpGc1NTX2d4UWtVMFN4TzFSRlpnNlNFbF92Slg2eUgxSmNfREhmaXJERzQtMVRiOFVpQk91a2RPOU5ZTENqeXJlNkI3bnZfM1gxS0VCZW5JLTRnYi10Z0h5ajByR0tIZkhYMENXU0dXUkdlcmJMZjBxYTZvTUR2TmV5QlRFVjlYMGjSAcgBQVVfeXFMTmt1d0FQSG11U2k1LVo0VFZCNHQ5a2k1akZ3TlZDNjFnQ203VnV6Yjk2LXBLT19TNHN3ZTJaN0k2Q0wwalF6TUVnRmZHVEczRkxRYk41dXdyWFl6V2NIN0pPakFkYjlkbjhPZzZMbGhZZEVKUGtjcVR5a1QyY0xNQjE2S0dRNkdHRm1qS0tON2hOSFdCNzhmY3Jyc0ZxaldFQlMxNTBrNGgtT29TR1JlZllqUTJ6ajNUdm5YYUFTTzRuRjdoV2NTQjA?oc=5",
-      "sources": 17,
+      "sources": 19,
       "county": null
     },
     {
@@ -466,7 +486,7 @@
       "lng": -83.3966,
       "src": "Detroit Free Press",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOTkzQXN0dVZjVkt4bVRhWFhuSU1VbmN3NnNvYmkxT0JQRFh1T205MG9nTzd0UzdrZUdoTDlsWDZHUnM4QWdxbF9RZ2xDems2MThOMmotMktkOHNHdlpjUFlocHVZc0VmSWE0Q19ubEhtblV5VDlUbDlGZG85RG55ajgwd1hJVGRmUlVSZTJjSmRfOWV5QkJYSGhSUmFpSk01MGxhWktSajg1cy1CS2lBcWFpVWp6bXhiSnNkekVtTXpaOHpZ?oc=5",
-      "sources": 3,
+      "sources": 4,
       "county": "Wayne County",
       "signals": {
         "repeat": {
@@ -31441,14 +31461,14 @@
     }
   },
   "last_run": {
-    "ingested": 149,
+    "ingested": 156,
     "skipped_seen": 132,
-    "recognized": 5,
-    "new": 3,
+    "recognized": 4,
+    "new": 1,
     "updated": 0,
-    "rejected": 12,
+    "rejected": 18,
     "errors": 0,
-    "attempted": 17,
+    "attempted": 24,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -31470,7 +31490,7 @@
         "edition": "GB:en",
         "q": 0,
         "route": "direct",
-        "attempt": 2,
+        "attempt": 1,
         "items": 60
       },
       {
@@ -31492,10 +31512,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 57
+        "items": 56
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-31T02:40:46.609681Z"
+    "ran_at": "2026-12-31T10:51:11.093250Z"
   }
 }
