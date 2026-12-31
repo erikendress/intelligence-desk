@@ -1,7 +1,74 @@
 {
-  "generated": "2026-12-30T23:44:47.181738Z",
-  "count": 1540,
+  "generated": "2026-12-31T02:40:46.625270Z",
+  "count": 1543,
   "incidents": [
+    {
+      "id": 2342,
+      "country": "United States",
+      "date": "2026-12-31",
+      "school": "Market Street",
+      "city": "Rio Rancho",
+      "state": "New Mexico",
+      "sector": "Retail",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Under investigation",
+      "cluster": "Rio Rancho Market Street bomb threat 2026-12-31",
+      "notes": "bomb threat evacuation",
+      "lat": 35.3108,
+      "lng": -106.6847,
+      "src": "KOB 4",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOclpEV2R1bFptVkd1cFFiUlhaNG5uSnBQMmVDUHVHcGhzZTNBSl9JeXBSNGRvaXVqbU5vanJXRVMyc1Y3UzI5T1VYT0ZPamNGWFFRUElzNnNGY1ZYM1dDMmtzS19JaFBpVUdTNTJtRFl4aFYwUm9kX1lJUVRFRWFmdGZTOGYxbFNaVm83YmF4M3UwaFVBd0s5dWM3TmdRaGdhXzY3X3FrMmJaNUlLZXJvVw?oc=5",
+      "sources": 1,
+      "county": "Sandoval County",
+      "signals": {
+        "repeat": {
+          "prior": 1,
+          "first": "2026-12-30",
+          "window_days": 7
+        }
+      }
+    },
+    {
+      "id": 2344,
+      "country": "United States",
+      "date": "2026-12-30",
+      "school": "Rust Medical Center",
+      "city": "Rio Rancho",
+      "state": "New Mexico",
+      "sector": "Healthcare",
+      "type": "Bomb Threat",
+      "response": "Lockdown",
+      "outcome": "Under investigation",
+      "cluster": "Rio Rancho bomb threat 2026-12-30",
+      "notes": "Bomb Threat Shuts Down Rio Rancho's Market Street, Locks Down Rust Medical Center",
+      "lat": 35.3108,
+      "lng": -106.6847,
+      "src": "Hoodline",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOW8ycE81RUI1Ny05Wmd1QThWMnFjVFhqN3hqU0NaX2FCZHFreEE2Y0Rwa3dfSjBxdllGSDBWd2VPa0ZmSUVsdlZPaUkyQ2t3S3diVlNxbTJWUTE2bFB0TnJ6clJ0N05RV0RRWGMxaVdxS2FHU0I5OGZjSmx1eHRYSHF4REQyWXdXcmlPOTNmV0Jqa2NNdm9oVmphcjQ3ZmJVeTF6WmYyNjFyZUV2aUVB?oc=5",
+      "sources": 1,
+      "county": "Sandoval County"
+    },
+    {
+      "id": 2343,
+      "country": "United States",
+      "date": "2026-12-30",
+      "school": "Arkema plant",
+      "city": "Exeter Township",
+      "state": "Pennsylvania",
+      "sector": "Workplace",
+      "type": "Credible Threat",
+      "response": "Shelter-in-place",
+      "outcome": "Under investigation",
+      "cluster": "Arkema_Exeter_fire_20261230",
+      "notes": "Fire at Arkema plant in Exeter Township prompts temporary shelter-in-place order",
+      "lat": 40.3153,
+      "lng": -75.8371,
+      "src": "Berks Weekly",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa0UwMkVxYUIzYzZUNTdzY1JYanc1alNBenV6b2hyUHJBbGREc2o5TG5IRGRZeTQtTkh0eHhLSzVoYUJmWHNkYTdLSVhCSnlCT3dMRXVpS2dmYjVWYlA5RTN2emdsaURRZ05VaDNBTzBlQldtVE1OeGR5VVctRnFJQzV0N25sR09ZVjVIaTJyMmIxcnJMSUh3N3BzSnpwME5ROHJFMWx2djZSV1JXZ0F3?oc=5",
+      "sources": 1,
+      "county": "Berks County"
+    },
     {
       "id": 2341,
       "country": "United States",
@@ -66,12 +133,12 @@
       "id": 2338,
       "country": "United States",
       "date": "2026-12-30",
-      "school": "Chicago airport",
+      "school": "Chicago Department of Aviation \u2013 O'Hare International Airport",
       "city": "Chicago",
       "state": "Illinois",
       "sector": "Transit",
       "type": "Credible Threat",
-      "response": null,
+      "response": "Lockout/Secure",
       "outcome": "Confirmed real",
       "cluster": "Battery fire and bomb threat incidents Dec 30 2026",
       "notes": "Battery fire on plane in Chicago",
@@ -79,7 +146,7 @@
       "lng": -87.6244,
       "src": "Yahoo",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVzlDWGEyb0VwNUxTZlQ2dUtHZzIySXVwYUFybEJpcnpteTNxOEh6eDIxRmZNX1R6N3JldHJwZy14bVlJeFVmUDAxWUducFJVN29hVXZPUk9XRGwyc3RjZG1DOFNXamlqM0JlVXZEUXh0RFVub3lmaFlUSmdwQXdyUUZBQzlmSFU?oc=5",
-      "sources": 1,
+      "sources": 2,
       "county": "Cook County"
     },
     {
@@ -179,7 +246,7 @@
       "lng": -74.006,
       "src": "The News International",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQczRub0tzU1FscFRydWdPU1RvSE1Rb2VLNFgtRVZWdHpVbnZqbDlHZXNMbmZzLVp2cWRXMHZCcEtDdUtCcEUyWWxBNnpGc1NTX2d4UWtVMFN4TzFSRlpnNlNFbF92Slg2eUgxSmNfREhmaXJERzQtMVRiOFVpQk91a2RPOU5ZTENqeXJlNkI3bnZfM1gxS0VCZW5JLTRnYi10Z0h5ajByR0tIZkhYMENXU0dXUkdlcmJMZjBxYTZvTUR2TmV5QlRFVjlYMGjSAcgBQVVfeXFMTmt1d0FQSG11U2k1LVo0VFZCNHQ5a2k1akZ3TlZDNjFnQ203VnV6Yjk2LXBLT19TNHN3ZTJaN0k2Q0wwalF6TUVnRmZHVEczRkxRYk41dXdyWFl6V2NIN0pPakFkYjlkbjhPZzZMbGhZZEVKUGtjcVR5a1QyY0xNQjE2S0dRNkdHRm1qS0tON2hOSFdCNzhmY3Jyc0ZxaldFQlMxNTBrNGgtT29TR1JlZllqUTJ6ajNUdm5YYUFTTzRuRjdoV2NTQjA?oc=5",
-      "sources": 16,
+      "sources": 17,
       "county": null
     },
     {
@@ -31239,7 +31306,7 @@
   ],
   "signals": {
     "version": "1",
-    "computed": "2026-12-30",
+    "computed": "2026-12-31",
     "definitions": {
       "repeat": "another hoax threat in the same county within the prior 7 days (~2x base rate; usually a local serial offender)",
       "wave": "same-day hoax threats in 3+ counties of one state (remote-caller sweep)",
@@ -31247,27 +31314,6 @@
     },
     "waves": [],
     "repeat_counties": [
-      {
-        "county": "Penobscot County",
-        "region": "Maine",
-        "country": "United States",
-        "events": 3,
-        "dates": [
-          "2026-12-16",
-          "2026-12-19",
-          "2026-12-21"
-        ]
-      },
-      {
-        "county": "Palm Beach County",
-        "region": "Florida",
-        "country": "United States",
-        "events": 2,
-        "dates": [
-          "2026-12-16",
-          "2026-12-20"
-        ]
-      },
       {
         "county": "Minnehaha County",
         "region": "South Dakota",
@@ -31285,6 +31331,16 @@
         "events": 2,
         "dates": [
           "2026-12-18",
+          "2026-12-21"
+        ]
+      },
+      {
+        "county": "Penobscot County",
+        "region": "Maine",
+        "country": "United States",
+        "events": 2,
+        "dates": [
+          "2026-12-19",
           "2026-12-21"
         ]
       },
@@ -31307,36 +31363,45 @@
           "2026-12-24",
           "2026-12-29"
         ]
+      },
+      {
+        "county": "Sandoval County",
+        "region": "New Mexico",
+        "country": "United States",
+        "events": 2,
+        "dates": [
+          "2026-12-30",
+          "2026-12-31"
+        ]
       }
     ],
     "stacked_recent": [],
     "headline": {
       "country": "United States",
-      "from": "2026-12-16",
-      "to": "2026-12-29",
+      "from": "2026-12-17",
+      "to": "2026-12-30",
       "days": 14,
       "hoax": {
-        "total": 61,
-        "bomb": 45,
-        "swatting": 16,
-        "schools": 16,
+        "total": 58,
+        "bomb": 44,
+        "swatting": 14,
+        "schools": 11,
         "by_sector": {
           "Retail": 14,
-          "K-12": 12,
-          "Other": 10,
-          "Healthcare": 5,
-          "Transit": 5,
-          "Higher Ed": 4,
+          "K-12": 8,
+          "Other": 8,
+          "Transit": 8,
+          "Healthcare": 6,
           "Workplace": 4,
           "Venue": 4,
+          "Higher Ed": 3,
           "Government": 3
         },
-        "states": 27,
-        "confirmed_hoax": 20,
-        "arrests": 7,
-        "under_investigation": 30,
+        "states": 26,
+        "confirmed_hoax": 17,
+        "arrests": 8,
+        "under_investigation": 29,
         "per_day": {
-          "2026-12-16": 7,
           "2026-12-17": 6,
           "2026-12-18": 5,
           "2026-12-19": 6,
@@ -31349,10 +31414,10 @@
           "2026-12-26": 4,
           "2026-12-27": 3,
           "2026-12-28": 4,
-          "2026-12-29": 6
+          "2026-12-29": 6,
+          "2026-12-30": 4
         },
         "per_day_schools": {
-          "2026-12-16": 5,
           "2026-12-17": 3,
           "2026-12-18": 3,
           "2026-12-19": 1,
@@ -31365,24 +31430,25 @@
           "2026-12-26": 0,
           "2026-12-27": 0,
           "2026-12-28": 0,
-          "2026-12-29": 0
+          "2026-12-29": 0,
+          "2026-12-30": 0
         }
       },
       "suspicious_mail": {
-        "total": 44,
-        "government": 0
+        "total": 46,
+        "government": 2
       }
     }
   },
   "last_run": {
     "ingested": 149,
-    "skipped_seen": 92,
-    "recognized": 13,
-    "new": 2,
+    "skipped_seen": 132,
+    "recognized": 5,
+    "new": 3,
     "updated": 0,
-    "rejected": 40,
+    "rejected": 12,
     "errors": 0,
-    "attempted": 57,
+    "attempted": 17,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -31398,13 +31464,13 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 58
+        "items": 57
       },
       {
         "edition": "GB:en",
         "q": 0,
         "route": "direct",
-        "attempt": 1,
+        "attempt": 2,
         "items": 60
       },
       {
@@ -31412,7 +31478,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 58
+        "items": 57
       },
       {
         "edition": "CA:en",
@@ -31426,10 +31492,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 58
+        "items": 57
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-30T23:44:47.155777Z"
+    "ran_at": "2026-12-31T02:40:46.609681Z"
   }
 }
