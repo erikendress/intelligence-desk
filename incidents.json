@@ -1,7 +1,47 @@
 {
-  "generated": "2027-01-01T16:44:08.996085Z",
-  "count": 1549,
+  "generated": "2027-01-01T22:44:49.587144Z",
+  "count": 1551,
   "incidents": [
+    {
+      "id": 2352,
+      "country": "United States",
+      "date": "2027-01-01",
+      "school": "Washington Square Mall",
+      "city": "Tigard",
+      "state": "Oregon",
+      "sector": "Retail",
+      "type": "Swatting / Active-Shooter Hoax",
+      "response": null,
+      "outcome": "Confirmed hoax",
+      "cluster": "Washington Square Mall swatting 2027-01-01",
+      "notes": "False report of Washington Square Mall shooting determined to be 'swatting call'",
+      "lat": 45.4307,
+      "lng": -122.7719,
+      "src": "KOIN.com",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNalJuc2xQbWVFSDZNNkdqVFpvMVpOZXlVcVRkakJBVklKUjFlQUNZaDk2TWc0TGNTMlRhYW5lREZtNkllOVJ0cWlqVFZGWU5YNUhKTDNQMUFMcnJISmt3VzNqaGJVLWl0YW1EblFLTXY0eXc0TWdFQ2YwSzBpRzVqU2tCN1dpV0NwcFc0THhoNk1VY2M1azJ6bGZwUzBhcnVVR3Y1YVFsalR4QVNPRm50blpRX3puTHJSMzhLanJ3ano0SzF3XzY4a29EcFRqbmfSAdQBQVVfeXFMTW5QaXVDZ3B0Uk9kM2VqOWh1VE1ZWXl5UGc0WU9oV0dKRmJNM1VXVC1rSFdjcmRxaE9xcVJ3OFBBNDdrUU9ENGoxY0RlbFJ0Qy1HQWtuTWI3cDVScUVuTGdGZmpzVWhFMmZOa291U0o3SWNySHJReUd5Y1lpNm1EaGhISzhQN1FWdFlMVG42Y1FidkdrMFk4VWJIT2lQQVhDOVE4NmVpb2lubHFwQlo0dmU0Zk5tcFlkb2Z0QzV3M2cyT1RhSkVfakZiU3o2S0tXc2p4M3A?oc=5",
+      "sources": 3,
+      "county": "Washington County"
+    },
+    {
+      "id": 2351,
+      "country": "United States",
+      "date": "2027-01-01",
+      "school": "Detroit Lakes Central Market",
+      "city": "Detroit Lakes",
+      "state": "Minnesota",
+      "sector": "Retail",
+      "type": "Bomb Threat",
+      "response": "Closure",
+      "outcome": "Under investigation",
+      "cluster": "Detroit Lakes Central Market bomb threat 2027-01-01",
+      "notes": "Detroit Lakes Central Market closes due to bomb threat",
+      "lat": 46.8172,
+      "lng": -95.8453,
+      "src": "The Flag - AM 1100 and FM 92.3 WZFG",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVldNMU1vallXd2U4dE1RNy1YeXlkeDhuUnZROUtuR3R3eTI3ekx4WFBSeFltbWJOdTFGLUk1Tk9EekZXRVUtbG5HQlhKeVIta0xrbTllUVJ4djExamE1WVMzTXJFODdidkNpN3RCSUEtMzlUVmdEY1JqcXZ5ZU92ZmtZenNSdVZjXzFjcVVMT0dLR3dwS21YN0xkQWhjQ1g4c0x3?oc=5",
+      "sources": 1,
+      "county": "Becker County"
+    },
     {
       "id": 2349,
       "country": "United States",
@@ -326,7 +366,7 @@
       "lng": -77.0364,
       "src": "FOX 5 DC",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTlZrb2d4WVg0enlYamJaZEZtNnZtS2NWZEMzeTVmZnhZbzdtdjhxQWp3SXZzalVHQ0FJV2ZyaDFTR0tSSDJUTzA1V0ZyMnUzWUZtSEtGRVJPS1RqdVpwMFVFd3BvRlk5VmxpdndyTFBLWlh3dE4zc2QzTGxkUGFyazRtOEpfSjlva0I5bDJjZ9IBlAFBVV95cUxNY184RWhZcml5SnQtcElid29EYWFWOG94TFJvdUFXdEs4Z3BqdVZqV1kxWmRVYzh2MU4zdDRPQkd0bDhjd0NIVEpWNjh2Z095Qno1QlZvaVlvQThxR2dwSTgwRENYSEpQTEdYbHA0TGZUeVlHUm5UeW8zb2VpYURTN2NjakEyUVd5amJFZXJtNl9nYTRa?oc=5",
-      "sources": 7,
+      "sources": 8,
       "county": null
     },
     {
@@ -31530,14 +31570,14 @@
     }
   },
   "last_run": {
-    "ingested": 165,
-    "skipped_seen": 150,
-    "recognized": 2,
+    "ingested": 161,
+    "skipped_seen": 152,
+    "recognized": 5,
     "new": 2,
     "updated": 0,
-    "rejected": 13,
+    "rejected": 3,
     "errors": 0,
-    "attempted": 15,
+    "attempted": 9,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -31553,7 +31593,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 53
+        "items": 52
       },
       {
         "edition": "GB:en",
@@ -31567,7 +31607,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 53
+        "items": 52
       },
       {
         "edition": "CA:en",
@@ -31581,10 +31621,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 53
+        "items": 52
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2027-01-01T16:44:08.976887Z"
+    "ran_at": "2027-01-01T22:44:49.565490Z"
   }
 }
