@@ -1,7 +1,47 @@
 {
-  "generated": "2026-12-31T18:43:41.506456Z",
-  "count": 1545,
+  "generated": "2027-01-01T00:32:48.508583Z",
+  "count": 1547,
   "incidents": [
+    {
+      "id": 2348,
+      "country": "United States",
+      "date": "2026-12-31",
+      "school": "Wells Fargo Bank",
+      "city": "Largo",
+      "state": "Florida",
+      "sector": "Retail",
+      "type": "Bomb Threat",
+      "response": null,
+      "outcome": "Confirmed hoax",
+      "cluster": "Wells Fargo bomb threat 2026-12-31",
+      "notes": "bomb threat at Wells Fargo bank; person in custody",
+      "lat": 27.9095,
+      "lng": -82.7873,
+      "src": "wtsp.com",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQ2J5anowWVQ5ZkhvanRKcXEwZWIzclJTZ05PUUVmS01DUms2SUtlZzd2czJrVDVaRm9ZbmJSSWxjQVBMNUtxQTJSbEFzbWUwekRxdGFqZzBkeXNXbHFZdHVsY0JuVVg3aXlGVXJCcXpzUktDNGR1cTlac0NQMmdiSHcwSTQ4cmdZT2huazd0b0ZqNFhWTGpzbjZ5WDduTlZwRDhnWDlzQ2t5UmZTMlF6R1dCcmJ3cTZVMmI3ZVZIYnFWMHFwV0JrVFM4VnZkWEtlSmNxcnYwbnVpZVU4VXlENkE4ZE8zdFRaVXc?oc=5",
+      "sources": 4,
+      "county": null
+    },
+    {
+      "id": 2347,
+      "country": "United States",
+      "date": "2026-12-31",
+      "school": "Frontier Mall",
+      "city": "Cheyenne",
+      "state": "Wyoming",
+      "sector": "Retail",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Under investigation",
+      "cluster": "Frontier Mall bomb threat Cheyenne 2026-12-31",
+      "notes": "Cheyenne police clear Frontier Mall after bomb threat, evacuation",
+      "lat": 41.14,
+      "lng": -104.8202,
+      "src": "Cap City News",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVTNjOHJzOUg5YTM1dGpJcWpiUHFBbzJuZGVCS0dwUnhOSG5HVDFtbERmbGpPRWw2VmM2ZjRHRHNKMHBIMVRVVTNMTHJTcGV0Z0lrNmo1Nk0tbWpUUjZIT3FzUmJqYkhrVmVQekVOYkJVUXJOZVZybHVYa3IwdXBoM2lfTExVVFVWY0VjSEd0U0NxeXh3cmp0SUlYa1RiSXktOERBNVNB?oc=5",
+      "sources": 1,
+      "county": "Laramie County"
+    },
     {
       "id": 2346,
       "country": "United States",
@@ -353,7 +393,7 @@
       "id": 2329,
       "country": "United States",
       "date": "2026-12-29",
-      "school": "Miami International Airport",
+      "school": "Palm Beach International Airport",
       "city": "Miami",
       "state": "Florida",
       "sector": "Transit",
@@ -366,7 +406,7 @@
       "lng": -80.1936,
       "src": "NewsBreak: Local News & Alerts",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNY1g2RHFxaDFnOXE2cVpIV1NBVUVaaWhSZ3dJY0NnelB0TkN3d3pobUgwU2oyWGVLX2Z0aEJORHhGRUc5SU1naVowWTJFaFo1NFdhalFiY21CeF9XZUhVZEJFZ0VfUWtQdGdwWjZnak5RdEJlblhYeFhhekN3bGFVdTNWVGZtbVBlV3k2dERHZDlOQ3JlcWMxcE5RbXVzU1VpMHFVaUF1WnNyamZtUnBOZnV1aHRYcGNiMXdZbHFNYVU?oc=5",
-      "sources": 1,
+      "sources": 2,
       "county": "Miami-Dade County"
     },
     {
@@ -8959,14 +8999,7 @@
       "src": "KRCG",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUlBuSjNfeG9hMkZFakh1UlRKd1pzREFmZFFUWjgzX0VWdFBLQjZkTDFJZlRWS0RGVmdjVUhvaWlyRVhJYl9WUnoxN2UyVEJpdWZINWxYdFVreEFWN2hoQTJlVGtfTjFPekg2VzZDZC0tRFpzeDRBV3k1ODZTS3JyeVJSNTJzZnBJQjVTdVgxUFBZZGVyZGt1MEtR?oc=5",
       "sources": 1,
-      "county": "Boone County",
-      "signals": {
-        "repeat": {
-          "prior": 1,
-          "first": "2026-11-16",
-          "window_days": 7
-        }
-      }
+      "county": "Boone County"
     },
     {
       "id": 1918,
@@ -9108,12 +9141,7 @@
       "sources": 1,
       "county": "Los Angeles County",
       "signals": {
-        "stacked": true,
-        "repeat": {
-          "prior": 1,
-          "first": "2026-11-16",
-          "window_days": 7
-        }
+        "stacked": true
       }
     },
     {
@@ -9376,12 +9404,7 @@
       "sources": 8,
       "county": "Los Angeles County",
       "signals": {
-        "stacked": true,
-        "repeat": {
-          "prior": 1,
-          "first": "2026-11-16",
-          "window_days": 7
-        }
+        "stacked": true
       }
     },
     {
@@ -10032,14 +10055,7 @@
       "src": "WEEK | 25 News Now",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPclRwc01yOEtSMzZxSHBqMTMtMGxpNUs5T01kVl9SUHNCZWhfVlZuUm1FeXFFTkRVSjNsLUNvRGZNVFROU3FuZTVEb1R6bnUydk50LVFXSGhXSWN6TW43cXBydHdrdHljckhUTXZ2clVpRklKZnV2NnZjY3RrMlo0X0dXZEd6clBnVHdKUVJmLVpaX1JuMVE?oc=5",
       "sources": 3,
-      "county": "Peoria County",
-      "signals": {
-        "repeat": {
-          "prior": 1,
-          "first": "2026-11-16",
-          "window_days": 7
-        }
-      }
+      "county": "Peoria County"
     },
     {
       "id": 1859,
@@ -10354,14 +10370,7 @@
       "src": "SFGATE",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNFVqVzRFSWlFUEtkYm9PNlg1SzdJc2h2dFEzRDFaeDFkdEs0bGVwcWZ1emh5U1RkdUozWFJGaUFweHNORDFiRWVxTE4yMWhBdUVwdUFuTzJZeTkyWldhNUNwM1VUb1ZNNzBjU0g3MFBIbnV4N1EyYW4yMHhtZDJla1lEM0FjdHd6R2hiaGxha19uLXBQSFlFQzdVdV9hRlRjR21Rcg?oc=5",
       "sources": 1,
-      "county": "Contra Costa County",
-      "signals": {
-        "repeat": {
-          "prior": 1,
-          "first": "2026-11-16",
-          "window_days": 7
-        }
-      }
+      "county": "Contra Costa County"
     },
     {
       "id": 1845,
@@ -31346,7 +31355,7 @@
   ],
   "signals": {
     "version": "1",
-    "computed": "2026-12-31",
+    "computed": "2027-01-01",
     "definitions": {
       "repeat": "another hoax threat in the same county within the prior 7 days (~2x base rate; usually a local serial offender)",
       "wave": "same-day hoax threats in 3+ counties of one state (remote-caller sweep)",
@@ -31418,31 +31427,30 @@
     "stacked_recent": [],
     "headline": {
       "country": "United States",
-      "from": "2026-12-17",
-      "to": "2026-12-30",
+      "from": "2026-12-18",
+      "to": "2026-12-31",
       "days": 14,
       "hoax": {
-        "total": 58,
-        "bomb": 44,
-        "swatting": 14,
-        "schools": 11,
+        "total": 56,
+        "bomb": 43,
+        "swatting": 13,
+        "schools": 8,
         "by_sector": {
-          "Retail": 14,
-          "K-12": 8,
+          "Retail": 17,
+          "Transit": 9,
           "Other": 8,
-          "Transit": 8,
-          "Healthcare": 6,
-          "Workplace": 4,
+          "K-12": 5,
+          "Healthcare": 4,
           "Venue": 4,
           "Higher Ed": 3,
+          "Workplace": 3,
           "Government": 3
         },
-        "states": 26,
-        "confirmed_hoax": 17,
+        "states": 25,
+        "confirmed_hoax": 16,
         "arrests": 8,
-        "under_investigation": 29,
+        "under_investigation": 28,
         "per_day": {
-          "2026-12-17": 6,
           "2026-12-18": 5,
           "2026-12-19": 6,
           "2026-12-20": 4,
@@ -31455,10 +31463,10 @@
           "2026-12-27": 3,
           "2026-12-28": 4,
           "2026-12-29": 6,
-          "2026-12-30": 4
+          "2026-12-30": 4,
+          "2026-12-31": 4
         },
         "per_day_schools": {
-          "2026-12-17": 3,
           "2026-12-18": 3,
           "2026-12-19": 1,
           "2026-12-20": 2,
@@ -31471,24 +31479,25 @@
           "2026-12-27": 0,
           "2026-12-28": 0,
           "2026-12-29": 0,
-          "2026-12-30": 0
+          "2026-12-30": 0,
+          "2026-12-31": 0
         }
       },
       "suspicious_mail": {
-        "total": 46,
+        "total": 45,
         "government": 2
       }
     }
   },
   "last_run": {
-    "ingested": 165,
+    "ingested": 159,
     "skipped_seen": 137,
-    "recognized": 3,
-    "new": 1,
-    "updated": 0,
-    "rejected": 23,
+    "recognized": 6,
+    "new": 2,
+    "updated": 1,
+    "rejected": 11,
     "errors": 0,
-    "attempted": 28,
+    "attempted": 22,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -31504,21 +31513,21 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 60
+        "items": 57
       },
       {
         "edition": "GB:en",
         "q": 0,
         "route": "direct",
-        "attempt": 1,
+        "attempt": 2,
         "items": 60
       },
       {
         "edition": "GB:en",
         "q": 1,
         "route": "direct",
-        "attempt": 1,
-        "items": 60
+        "attempt": 2,
+        "items": 57
       },
       {
         "edition": "CA:en",
@@ -31532,10 +31541,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 60
+        "items": 57
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2026-12-31T18:43:41.493608Z"
+    "ran_at": "2027-01-01T00:32:48.489983Z"
   }
 }
