@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T00:32:48.508583Z",
+  "generated": "2027-01-01T08:15:51.839285Z",
   "count": 1547,
   "incidents": [
     {
@@ -31490,14 +31490,14 @@
     }
   },
   "last_run": {
-    "ingested": 159,
-    "skipped_seen": 137,
-    "recognized": 6,
-    "new": 2,
-    "updated": 1,
-    "rejected": 11,
+    "ingested": 163,
+    "skipped_seen": 147,
+    "recognized": 0,
+    "new": 0,
+    "updated": 0,
+    "rejected": 16,
     "errors": 0,
-    "attempted": 22,
+    "attempted": 16,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -31513,21 +31513,21 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 57
+        "items": 54
       },
       {
         "edition": "GB:en",
         "q": 0,
         "route": "direct",
-        "attempt": 2,
+        "attempt": 1,
         "items": 60
       },
       {
         "edition": "GB:en",
         "q": 1,
         "route": "direct",
-        "attempt": 2,
-        "items": 57
+        "attempt": 1,
+        "items": 54
       },
       {
         "edition": "CA:en",
@@ -31541,10 +31541,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 57
+        "items": 54
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2027-01-01T00:32:48.489983Z"
+    "ran_at": "2027-01-01T08:15:51.822819Z"
   }
 }
