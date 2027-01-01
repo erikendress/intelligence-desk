@@ -1,7 +1,27 @@
 {
-  "generated": "2027-01-01T08:15:51.839285Z",
-  "count": 1547,
+  "generated": "2027-01-01T16:44:08.996085Z",
+  "count": 1549,
   "incidents": [
+    {
+      "id": 2349,
+      "country": "United States",
+      "date": "2027-01-01",
+      "school": "Detroit Lakes grocery store",
+      "city": "Detroit Lakes",
+      "state": "Minnesota",
+      "sector": "Retail",
+      "type": "Bomb Threat",
+      "response": "Closure",
+      "outcome": "Under investigation",
+      "cluster": "Detroit Lakes bomb threat 2027-01-01",
+      "notes": "temporarily closed due to reported bomb threat",
+      "lat": 46.8172,
+      "lng": -95.8453,
+      "src": "Valley News Live",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdURLQkJ0MWRvc09JNmZSdDBSQW5ISXpKTlRzQmt5TWUxMlhGMGkyWTgzQmI0ajE2YVpzamNjOTFKOWdBeFVQQXlfMFhUVkpxUTJKY0hpYWxpbm01ZmVfNl8tX2FuQUx0MGZ3SENYaldMclVrdU9OVDBqRHMzeGlUTk1pWEdLdHdzTGs0OWRoU0owUnBRZk9oOEdkSFdEd1JpOUtlQnZXRUNiVGdsUHJ5bFFiMW8?oc=5",
+      "sources": 1,
+      "county": "Becker County"
+    },
     {
       "id": 2348,
       "country": "United States",
@@ -108,6 +128,26 @@
           "window_days": 7
         }
       }
+    },
+    {
+      "id": 2350,
+      "country": "United States",
+      "date": "2026-12-30",
+      "school": "Dixon High School",
+      "city": "Dixon",
+      "state": "Nebraska",
+      "sector": "K-12",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Under investigation",
+      "cluster": "Dixon High School bomb threat 2026-12-30",
+      "notes": "Dixon High School classes canceled after bomb threat evacuation",
+      "lat": null,
+      "lng": null,
+      "src": "MyStateline",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYkF2d2JyR3NUOHdVczRNcVNjZ1NSRWlzUGdVNnl3N3A5SHE4czJQVjRkU09OTFVwSmozNFVTNXlBblhUanBja0kwUnp4MGk3ZHVBVXU0VDlsckhtcE82bUI0OVFpaDc1ZEstTVNDN251bF9CdnIwSmtrRTFsYjFkeW9LcnE2bVZHU3NvaEY5czl2Z3NfZEw1OU4tQlhsT0FBZ1M4VXg3MGRtblE?oc=5",
+      "sources": 1,
+      "county": null
     },
     {
       "id": 2344,
@@ -31431,25 +31471,25 @@
       "to": "2026-12-31",
       "days": 14,
       "hoax": {
-        "total": 56,
-        "bomb": 43,
+        "total": 57,
+        "bomb": 44,
         "swatting": 13,
-        "schools": 8,
+        "schools": 9,
         "by_sector": {
           "Retail": 17,
           "Transit": 9,
           "Other": 8,
-          "K-12": 5,
+          "K-12": 6,
           "Healthcare": 4,
           "Venue": 4,
           "Higher Ed": 3,
           "Workplace": 3,
           "Government": 3
         },
-        "states": 25,
+        "states": 26,
         "confirmed_hoax": 16,
         "arrests": 8,
-        "under_investigation": 28,
+        "under_investigation": 29,
         "per_day": {
           "2026-12-18": 5,
           "2026-12-19": 6,
@@ -31463,7 +31503,7 @@
           "2026-12-27": 3,
           "2026-12-28": 4,
           "2026-12-29": 6,
-          "2026-12-30": 4,
+          "2026-12-30": 5,
           "2026-12-31": 4
         },
         "per_day_schools": {
@@ -31479,7 +31519,7 @@
           "2026-12-27": 0,
           "2026-12-28": 0,
           "2026-12-29": 0,
-          "2026-12-30": 0,
+          "2026-12-30": 1,
           "2026-12-31": 0
         }
       },
@@ -31490,14 +31530,14 @@
     }
   },
   "last_run": {
-    "ingested": 163,
-    "skipped_seen": 147,
-    "recognized": 0,
-    "new": 0,
+    "ingested": 165,
+    "skipped_seen": 150,
+    "recognized": 2,
+    "new": 2,
     "updated": 0,
-    "rejected": 16,
+    "rejected": 13,
     "errors": 0,
-    "attempted": 16,
+    "attempted": 15,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -31513,7 +31553,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 54
+        "items": 53
       },
       {
         "edition": "GB:en",
@@ -31527,7 +31567,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 54
+        "items": 53
       },
       {
         "edition": "CA:en",
@@ -31541,10 +31581,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 54
+        "items": 53
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2027-01-01T08:15:51.822819Z"
+    "ran_at": "2027-01-01T16:44:08.976887Z"
   }
 }
