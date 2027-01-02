@@ -1,6 +1,6 @@
 {
-  "generated": "2027-01-01T22:44:49.587144Z",
-  "count": 1551,
+  "generated": "2027-01-02T03:28:52.718154Z",
+  "count": 1553,
   "incidents": [
     {
       "id": 2352,
@@ -19,7 +19,7 @@
       "lng": -122.7719,
       "src": "KOIN.com",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNalJuc2xQbWVFSDZNNkdqVFpvMVpOZXlVcVRkakJBVklKUjFlQUNZaDk2TWc0TGNTMlRhYW5lREZtNkllOVJ0cWlqVFZGWU5YNUhKTDNQMUFMcnJISmt3VzNqaGJVLWl0YW1EblFLTXY0eXc0TWdFQ2YwSzBpRzVqU2tCN1dpV0NwcFc0THhoNk1VY2M1azJ6bGZwUzBhcnVVR3Y1YVFsalR4QVNPRm50blpRX3puTHJSMzhLanJ3ano0SzF3XzY4a29EcFRqbmfSAdQBQVVfeXFMTW5QaXVDZ3B0Uk9kM2VqOWh1VE1ZWXl5UGc0WU9oV0dKRmJNM1VXVC1rSFdjcmRxaE9xcVJ3OFBBNDdrUU9ENGoxY0RlbFJ0Qy1HQWtuTWI3cDVScUVuTGdGZmpzVWhFMmZOa291U0o3SWNySHJReUd5Y1lpNm1EaGhISzhQN1FWdFlMVG42Y1FidkdrMFk4VWJIT2lQQVhDOVE4NmVpb2lubHFwQlo0dmU0Zk5tcFlkb2Z0QzV3M2cyT1RhSkVfakZiU3o2S0tXc2p4M3A?oc=5",
-      "sources": 3,
+      "sources": 6,
       "county": "Washington County"
     },
     {
@@ -39,7 +39,7 @@
       "lng": -95.8453,
       "src": "The Flag - AM 1100 and FM 92.3 WZFG",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVldNMU1vallXd2U4dE1RNy1YeXlkeDhuUnZROUtuR3R3eTI3ekx4WFBSeFltbWJOdTFGLUk1Tk9EekZXRVUtbG5HQlhKeVIta0xrbTllUVJ4djExamE1WVMzTXJFODdidkNpN3RCSUEtMzlUVmdEY1JqcXZ5ZU92ZmtZenNSdVZjXzFjcVVMT0dLR3dwS21YN0xkQWhjQ1g4c0x3?oc=5",
-      "sources": 1,
+      "sources": 2,
       "county": "Becker County"
     },
     {
@@ -61,6 +61,46 @@
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdURLQkJ0MWRvc09JNmZSdDBSQW5ISXpKTlRzQmt5TWUxMlhGMGkyWTgzQmI0ajE2YVpzamNjOTFKOWdBeFVQQXlfMFhUVkpxUTJKY0hpYWxpbm01ZmVfNl8tX2FuQUx0MGZ3SENYaldMclVrdU9OVDBqRHMzeGlUTk1pWEdLdHdzTGs0OWRoU0owUnBRZk9oOEdkSFdEd1JpOUtlQnZXRUNiVGdsUHJ5bFFiMW8?oc=5",
       "sources": 1,
       "county": "Becker County"
+    },
+    {
+      "id": 2354,
+      "country": "United States",
+      "date": "2026-12-31",
+      "school": "Miami International Airport",
+      "city": "Miami",
+      "state": "Florida",
+      "sector": "Transit",
+      "type": "Suspicious Package / Mail",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "MIA unattended cell phone 2026-12-31",
+      "notes": "Unattended cell phone investigated at MIA, Miami FL",
+      "lat": 25.7742,
+      "lng": -80.1936,
+      "src": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcFljZUxDR2hHR1llNDRybHpobWhTZ3RuTl84R0lIZFVBekx4N3RpWnY3SlEzSzJLQ3FsUEdDdGdWb09Udk52OVdxM3FoRHdwYUk4SW10M1QyUUotMHJYeDVyLWF0amxkMGZUc1ZSd1hDNUp1YW1mWGpoOHg0cWl5VHJWMXN4RGl0bjZLSXZTR25uNVU4UHptXzZQRkZRUHpRRU93dDhaVnRqN25YVHR5NHFTNA?oc=5",
+      "sources": 2,
+      "county": "Miami-Dade County"
+    },
+    {
+      "id": 2353,
+      "country": "United Kingdom",
+      "date": "2026-12-31",
+      "school": "TKMaxx",
+      "city": "Liverpool",
+      "state": "England",
+      "sector": "Retail",
+      "type": "Weapon / Intruder",
+      "response": "Evacuation",
+      "outcome": "Under investigation",
+      "cluster": "TKMaxx_Liverpool_20261231",
+      "notes": "masked man armed with weapon storms store",
+      "lat": 53.3933,
+      "lng": -2.9166,
+      "src": "Liverpool Echo",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNM01Fa21ZbVlsQ0s0UkNHRGFlQlQ1eWI4UHA3SFJJV01Yd0YtMzA4VmxibnBIc0drQkJIdnN6RzAzdzluUkplUERZTHZpcHptcXhFbjBuZDg3OHpCTF9VS002TVgxQ2FzLWxUYkFKZWdwTkxKdUxTcTBqVzJYLXZLSVAyaEVWRXFxTklYS2tpR09yUFnSAZgBQVVfeXFMT21ESHdRczQxY0VrekpLZmV2NTI0Y2FLaVBTZ3JrdGNZR2sxOVlDUVhyX09FS3A5SlBCa2s5SnNVeWVKNVZtVzRlSTFfaVF2ZzlDVS1zX3d2R1RnTDVieW42Y1I4eU05Mnh1bmp2T05jU3V1NDZVRkFIcVZrR3J2VGVpaHJwYWt0RzFPWE9ucENQR1FZako5Unc?oc=5",
+      "sources": 1,
+      "county": "Liverpool City Region"
     },
     {
       "id": 2348,
@@ -486,7 +526,7 @@
       "lng": -80.1936,
       "src": "NewsBreak: Local News & Alerts",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNY1g2RHFxaDFnOXE2cVpIV1NBVUVaaWhSZ3dJY0NnelB0TkN3d3pobUgwU2oyWGVLX2Z0aEJORHhGRUc5SU1naVowWTJFaFo1NFdhalFiY21CeF9XZUhVZEJFZ0VfUWtQdGdwWjZnak5RdEJlblhYeFhhekN3bGFVdTNWVGZtbVBlV3k2dERHZDlOQ3JlcWMxcE5RbXVzU1VpMHFVaUF1WnNyamZtUnBOZnV1aHRYcGNiMXdZbHFNYVU?oc=5",
-      "sources": 2,
+      "sources": 3,
       "county": "Miami-Dade County"
     },
     {
@@ -8711,14 +8751,7 @@
       "src": "The BayNet",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbW5pTWxudC1IUWJVTUphMUIxSVJ4bUE1NkJXaENsRUJ6ckZSdGlSb0NzZ0w4SXE1LVItMU1JWGg3ZVpWNmQ1LVhjdmExNExSRkdlUXlLWGRzeDVrTTVxb1l5MlpvTXpkZTZvMTF3STRsazFzODdfSFRDNDd4NnJabWNlOGk3UDB5MDYtaFZ0V0pmeVFGM2tXUE0xYU12Zng5QUN6Tkd3?oc=5",
       "sources": 1,
-      "county": "Saint Mary's County",
-      "signals": {
-        "repeat": {
-          "prior": 1,
-          "first": "2026-11-17",
-          "window_days": 7
-        }
-      }
+      "county": "Saint Mary's County"
     },
     {
       "id": 1927,
@@ -31435,7 +31468,7 @@
   ],
   "signals": {
     "version": "1",
-    "computed": "2027-01-01",
+    "computed": "2027-01-02",
     "definitions": {
       "repeat": "another hoax threat in the same county within the prior 7 days (~2x base rate; usually a local serial offender)",
       "wave": "same-day hoax threats in 3+ counties of one state (remote-caller sweep)",
@@ -31454,16 +31487,6 @@
         ]
       },
       {
-        "county": "Capitol Planning Region",
-        "region": "Connecticut",
-        "country": "United States",
-        "events": 2,
-        "dates": [
-          "2026-12-18",
-          "2026-12-21"
-        ]
-      },
-      {
         "county": "Penobscot County",
         "region": "Maine",
         "country": "United States",
@@ -31471,16 +31494,6 @@
         "dates": [
           "2026-12-19",
           "2026-12-21"
-        ]
-      },
-      {
-        "county": "Wicomico County",
-        "region": "Maryland",
-        "country": "United States",
-        "events": 2,
-        "dates": [
-          "2026-12-18",
-          "2026-12-25"
         ]
       },
       {
@@ -31507,31 +31520,30 @@
     "stacked_recent": [],
     "headline": {
       "country": "United States",
-      "from": "2026-12-18",
-      "to": "2026-12-31",
+      "from": "2026-12-19",
+      "to": "2027-01-01",
       "days": 14,
       "hoax": {
-        "total": 57,
-        "bomb": 44,
-        "swatting": 13,
-        "schools": 9,
+        "total": 54,
+        "bomb": 42,
+        "swatting": 12,
+        "schools": 6,
         "by_sector": {
-          "Retail": 17,
+          "Retail": 18,
           "Transit": 9,
           "Other": 8,
-          "K-12": 6,
-          "Healthcare": 4,
           "Venue": 4,
           "Higher Ed": 3,
+          "K-12": 3,
           "Workplace": 3,
-          "Government": 3
+          "Government": 3,
+          "Healthcare": 3
         },
-        "states": 26,
-        "confirmed_hoax": 16,
+        "states": 28,
+        "confirmed_hoax": 17,
         "arrests": 8,
-        "under_investigation": 29,
+        "under_investigation": 26,
         "per_day": {
-          "2026-12-18": 5,
           "2026-12-19": 6,
           "2026-12-20": 4,
           "2026-12-21": 6,
@@ -31544,10 +31556,10 @@
           "2026-12-28": 4,
           "2026-12-29": 6,
           "2026-12-30": 5,
-          "2026-12-31": 4
+          "2026-12-31": 4,
+          "2027-01-01": 2
         },
         "per_day_schools": {
-          "2026-12-18": 3,
           "2026-12-19": 1,
           "2026-12-20": 2,
           "2026-12-21": 1,
@@ -31560,24 +31572,25 @@
           "2026-12-28": 0,
           "2026-12-29": 0,
           "2026-12-30": 1,
-          "2026-12-31": 0
+          "2026-12-31": 0,
+          "2027-01-01": 0
         }
       },
       "suspicious_mail": {
-        "total": 45,
+        "total": 44,
         "government": 2
       }
     }
   },
   "last_run": {
-    "ingested": 161,
-    "skipped_seen": 152,
-    "recognized": 5,
+    "ingested": 152,
+    "skipped_seen": 126,
+    "recognized": 8,
     "new": 2,
     "updated": 0,
-    "rejected": 3,
+    "rejected": 18,
     "errors": 0,
-    "attempted": 9,
+    "attempted": 26,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -31593,7 +31606,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 52
+        "items": 47
       },
       {
         "edition": "GB:en",
@@ -31607,7 +31620,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 52
+        "items": 47
       },
       {
         "edition": "CA:en",
@@ -31621,10 +31634,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 52
+        "items": 47
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2027-01-01T22:44:49.565490Z"
+    "ran_at": "2027-01-02T03:28:52.700615Z"
   }
 }
