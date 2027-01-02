@@ -1,7 +1,47 @@
 {
-  "generated": "2027-01-02T11:29:18.734104Z",
-  "count": 1559,
+  "generated": "2027-01-02T18:22:54.279195Z",
+  "count": 1564,
   "incidents": [
+    {
+      "id": 2362,
+      "country": "United States",
+      "date": "2027-01-02",
+      "school": "Walmart",
+      "city": "Canyon",
+      "state": "Texas",
+      "sector": "Retail",
+      "type": "Bomb Threat",
+      "response": null,
+      "outcome": "Confirmed hoax",
+      "cluster": "Canyon Walmart bomb threat 2027-01-02",
+      "notes": "Woman arrested for making false bomb threat at Canyon Walmart",
+      "lat": 34.979,
+      "lng": -101.9282,
+      "src": "KVII",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNYU1UTG1QY01CWDUzWkQzMlM3Z19PVXdGU2FQYWpKTlZuZ0E1bDZMVUdHal9qQXN1UzhSLU5JblljWTZzemNvZ1BHVkpESlpNZGdjeEE1TXhwaGZZbndjVXNPWUVpbngwM09OakwtSkJDbTR4M0kteHZUWXgyQkZTZW9ra1V5aHRVTHY3amQ3U2kzbFBabXdVUGNfcGxiUkZXUGJ0VUt4VjY5WTFpbzFfeWU1YkM1RV9oMk5PY3V4cWJZc1dQTVlkYmVOa2tkMklpeXdHMVlDNV9UUENDN0llVmEtMWhNV18wSlhEa2Q0eXY1b2pXajJVZ1FBbWRZNjZOWlM3Z01zMXlyaXgwQ3l6bkpnZnM?oc=5",
+      "sources": 1,
+      "county": "Randall County"
+    },
+    {
+      "id": 2361,
+      "country": "United States",
+      "date": "2027-01-02",
+      "school": "Dave & Buster's",
+      "city": "Orland Park",
+      "state": "Illinois",
+      "sector": "Retail",
+      "type": "Bomb Threat",
+      "response": "Evacuation",
+      "outcome": "Under investigation",
+      "cluster": "Dave & Buster's Orland Park bomb threat 2027-01-02",
+      "notes": "Bomb Threat Prompts Evacuation Of Dave & Buster's In Orland Park",
+      "lat": 41.6307,
+      "lng": -87.8536,
+      "src": "Patch",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWXp6OWpkcHk2WG11dGgwVHNrbDRabDVDTjc2bHJPbGhRemtCWnR0NE1PRWVjZmo3bFlQWlFEaWdNYnVGdE1heVVtdXZNSHdlOGJOaWV3UHRnNzN5a3k2V21NZEZwLUFHVi1NR3ZTelZLS0pUdFh4LW1JczEtSENYWHBfUkxZWEFMOGhMbE9jV3c5Rml2QnpxctIBsgFBVV95cUxQaUtCR0p2QzZ5OHZ0UjhQY25CQmdYWFAzZnk1ZnhHZmVPejlRUkkweEZXWDFjZU9aUnNYZ09lUUJjRWM3NEVIcXdGZ3ZkeWpva3lRRXhXN2tFZzJ4RkZ6NVNpY2ZsQVhjVEVhZ1BYQWlGSzNYT3F1ZmZWWUZyZEZBNzh2S3lmZXhkT3RyTHNrNkI4eE51OUdhX0ZZNVNvaHo3Z1FyLWIzUUo4VV8wazd0NERn?oc=5",
+      "sources": 1,
+      "county": "Cook County"
+    },
     {
       "id": 2356,
       "country": "United States",
@@ -19,7 +59,7 @@
       "lng": -80.1936,
       "src": "NewsBreak: Local News & Alerts",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOekg2WGptS2hIbEI4MjNJUndOM3FWTjRWYkVpbXQ2RUs0R1UwWE1JN09WRWZSbTlXWVAwMDBFeTVjOTJ6Q05NX0hlbjNDQkQ1SjNkQUlETmtjVjJkQVd4dXRFeTMwSjQ3bE1fWmJHOTJPbmMxQm5Qd2lRcG14bEZXZUIxUmt0N2xUTnZRa2gyeWhPRkE4VGllQmhwdzFHXzZIWUZqbVEyb2ZCQUdNT1F3ZV9QZw?oc=5",
-      "sources": 1,
+      "sources": 2,
       "county": "Miami-Dade County"
     },
     {
@@ -39,28 +79,48 @@
       "lng": -97.7474,
       "src": "NewsBreak: Local News & Alerts",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYS12dWZod0VURHNKZV9pTjBnd0t6VG1tVEJYeXRnMXB4cmV2REh5a0ZfaTZrR1pISFVFdXA0Y2gzRWk5UDBPRWhyNnJQS005d2d6ejRuTTRoZWdxdXE3Wk5yQW5kSE8xdEVMeVVOZ0w0dmVNTEJmQUtiY3RVa09uTlFlSzZBTGZWMEk4aE5LWkRzODNRcU1Qbkh2bGtnZ1VzdFppaXdCd0szWnZ5QkN4Ng?oc=5",
-      "sources": 1,
+      "sources": 2,
       "county": "Travis County"
     },
     {
-      "id": 2358,
+      "id": 2364,
       "country": "United States",
       "date": "2027-01-01",
-      "school": "Philadelphia International Airport",
-      "city": "Philadelphia",
-      "state": "Pennsylvania",
+      "school": "Hartsfield-Jackson Atlanta International Airport",
+      "city": "Atlanta",
+      "state": "Georgia",
       "sector": "Transit",
       "type": "Suspicious Package / Mail",
       "response": null,
       "outcome": "Under investigation",
-      "cluster": "Philadelphia_Airport_2027-01-01_unattended_bag",
-      "notes": "Unattended carry-on bag at Frontier ticket counter, Philadelphia PA",
-      "lat": 39.9527,
-      "lng": -75.1635,
+      "cluster": "Atlanta airport unattended luggage 2027-01-01",
+      "notes": "Unattended green luggage at airport crossover, Atlanta GA",
+      "lat": 33.7545,
+      "lng": -84.3898,
       "src": "NewsBreak: Local News & Alerts",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUEZUbWlNU0JGWmJ6YkVUS0FSU05SRFNhVTBfNlBkeXRLUW5pbkh3UHE4RXZhckRTUkZhams0Qkw1MjBrOE9FMlpBcDVIdWcxZXQxM3RGZjhxdUZvTGdhNWpEdGRMcDNHRjl1dkczQnNvdWlpUHZZcF91RFliZjlzaGFNTTNZZkNlRG1ZLWtCRmp2Y1k5NWFXNnpxeU10NWhPTFVfczE4OWFRQ3dPRHNSR2pDeE50VU82YUJtSXJLc1MxYVUzalE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVHZIbHVSQUlXLWcxVU9mdHNKMVJkeUlvbm0wWTB4YjV3U3hIcGxlcmNybV92VXc1VG83Z2RZb0E4OTQwOWViVEp6eDFTdW9jSGxSajhnUW80S3U4S1dqcGttWkc5QjBZOHhCV0NYa2FRaDNveTNFcjRuaXJwT1RuNDNNbXlXUG11RGVSYWZTR2lSMk5oMjhRSExjMFg2YzFzMGRsV2VreU1TZmc0RlNfQ2V0QkxPQU43LXc0?oc=5",
       "sources": 1,
-      "county": "Philadelphia County"
+      "county": "Fulton County"
+    },
+    {
+      "id": 2363,
+      "country": "United States",
+      "date": "2027-01-01",
+      "school": "Syracuse Hancock International Airport",
+      "city": "Syracuse",
+      "state": "New York",
+      "sector": "Transit",
+      "type": "Suspicious Package / Mail",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Syracuse airport unattended bag 2027-01-01",
+      "notes": "Unattended book bag reported at airport elevators, Syracuse NY",
+      "lat": 43.0481,
+      "lng": -76.1474,
+      "src": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPX1RmSDduTlVwRjMtRHlXdFRMY0lRclVjcVpQbS1VVGtIbEprV2hnSGJoRGczRXJJT1J5b25TbVpmUHNEY1JIaWxwUXI3VGQ3UUdqUGZSR1AwRTFJOEV2d2ttYlVUdnMzbWJndV9qQmt0UEF4bkhYOVlIb0FGQ1FZMWRvZU9McHcwNVBBaG5qWWxXTmg0RlkwS3BqZDFMXzVOSmoxVzM1SXotSFZfckhMTmRVUnR3eW8xU29FRmVB?oc=5",
+      "sources": 1,
+      "county": "Onondaga County"
     },
     {
       "id": 2357,
@@ -99,7 +159,7 @@
       "lng": -122.7719,
       "src": "KOIN.com",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNalJuc2xQbWVFSDZNNkdqVFpvMVpOZXlVcVRkakJBVklKUjFlQUNZaDk2TWc0TGNTMlRhYW5lREZtNkllOVJ0cWlqVFZGWU5YNUhKTDNQMUFMcnJISmt3VzNqaGJVLWl0YW1EblFLTXY0eXc0TWdFQ2YwSzBpRzVqU2tCN1dpV0NwcFc0THhoNk1VY2M1azJ6bGZwUzBhcnVVR3Y1YVFsalR4QVNPRm50blpRX3puTHJSMzhLanJ3ano0SzF3XzY4a29EcFRqbmfSAdQBQVVfeXFMTW5QaXVDZ3B0Uk9kM2VqOWh1VE1ZWXl5UGc0WU9oV0dKRmJNM1VXVC1rSFdjcmRxaE9xcVJ3OFBBNDdrUU9ENGoxY0RlbFJ0Qy1HQWtuTWI3cDVScUVuTGdGZmpzVWhFMmZOa291U0o3SWNySHJReUd5Y1lpNm1EaGhISzhQN1FWdFlMVG42Y1FidkdrMFk4VWJIT2lQQVhDOVE4NmVpb2lubHFwQlo0dmU0Zk5tcFlkb2Z0QzV3M2cyT1RhSkVfakZiU3o2S0tXc2p4M3A?oc=5",
-      "sources": 9,
+      "sources": 10,
       "county": "Washington County"
     },
     {
@@ -163,6 +223,26 @@
       "county": "Hillsborough County"
     },
     {
+      "id": 2358,
+      "country": "United States",
+      "date": "2026-12-31",
+      "school": "Philadelphia International Airport",
+      "city": "Philadelphia",
+      "state": "Pennsylvania",
+      "sector": "Transit",
+      "type": "Suspicious Package / Mail",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Philadelphia_Airport_2027-01-01_unattended_bag",
+      "notes": "Unattended carry-on bag at Frontier ticket counter, Philadelphia PA",
+      "lat": 39.9527,
+      "lng": -75.1635,
+      "src": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUEZUbWlNU0JGWmJ6YkVUS0FSU05SRFNhVTBfNlBkeXRLUW5pbkh3UHE4RXZhckRTUkZhams0Qkw1MjBrOE9FMlpBcDVIdWcxZXQxM3RGZjhxdUZvTGdhNWpEdGRMcDNHRjl1dkczQnNvdWlpUHZZcF91RFliZjlzaGFNTTNZZkNlRG1ZLWtCRmp2Y1k5NWFXNnpxeU10NWhPTFVfczE4OWFRQ3dPRHNSR2pDeE50VU82YUJtSXJLc1MxYVUzalE?oc=5",
+      "sources": 3,
+      "county": "Philadelphia County"
+    },
+    {
       "id": 2354,
       "country": "United States",
       "date": "2026-12-31",
@@ -179,7 +259,7 @@
       "lng": -80.1936,
       "src": "NewsBreak: Local News & Alerts",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcFljZUxDR2hHR1llNDRybHpobWhTZ3RuTl84R0lIZFVBekx4N3RpWnY3SlEzSzJLQ3FsUEdDdGdWb09Udk52OVdxM3FoRHdwYUk4SW10M1QyUUotMHJYeDVyLWF0amxkMGZUc1ZSd1hDNUp1YW1mWGpoOHg0cWl5VHJWMXN4RGl0bjZLSXZTR25uNVU4UHptXzZQRkZRUHpRRU93dDhaVnRqN25YVHR5NHFTNA?oc=5",
-      "sources": 8,
+      "sources": 11,
       "county": "Miami-Dade County"
     },
     {
@@ -308,6 +388,26 @@
           "window_days": 7
         }
       }
+    },
+    {
+      "id": 2365,
+      "country": "United States",
+      "date": "2026-12-30",
+      "school": "Sacramento International Airport",
+      "city": "Sacramento",
+      "state": "California",
+      "sector": "Transit",
+      "type": "Suspicious Package / Mail",
+      "response": null,
+      "outcome": "Under investigation",
+      "cluster": "Sacramento airport unattended bag 2026-12-30",
+      "notes": "Unattended bag reported at airport terminal, Sacramento CA",
+      "lat": 38.5811,
+      "lng": -121.4939,
+      "src": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMkxjd3FPQnVJNzc3cHJfcV9iN2p6STJkNWV4cUxPQTRDQTJ3X2Fia3FaZmNHYU5ZMnpqeEE3WjBFd2JJQ2pERFdDV0VaRlFVNWctRUlualRodWVjZnp0bFRVMjJXTFo1c0lNTFhLMDB0UVdNZk5MSHpTQXNEa1NhdFJhaktJdE8wcWg3a094bUlfYzdHamxmY1BQZzVkMXM4ZXNwLW1ITjB3eXlOV2xlRVE0a05hS2M?oc=5",
+      "sources": 1,
+      "county": "Sacramento County"
     },
     {
       "id": 2359,
@@ -646,7 +746,7 @@
       "lng": -80.1936,
       "src": "NewsBreak: Local News & Alerts",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNY1g2RHFxaDFnOXE2cVpIV1NBVUVaaWhSZ3dJY0NnelB0TkN3d3pobUgwU2oyWGVLX2Z0aEJORHhGRUc5SU1naVowWTJFaFo1NFdhalFiY21CeF9XZUhVZEJFZ0VfUWtQdGdwWjZnak5RdEJlblhYeFhhekN3bGFVdTNWVGZtbVBlV3k2dERHZDlOQ3JlcWMxcE5RbXVzU1VpMHFVaUF1WnNyamZtUnBOZnV1aHRYcGNiMXdZbHFNYVU?oc=5",
-      "sources": 5,
+      "sources": 7,
       "county": "Miami-Dade County"
     },
     {
@@ -31697,20 +31797,20 @@
         }
       },
       "suspicious_mail": {
-        "total": 48,
+        "total": 51,
         "government": 2
       }
     }
   },
   "last_run": {
-    "ingested": 158,
-    "skipped_seen": 124,
-    "recognized": 24,
-    "new": 6,
+    "ingested": 156,
+    "skipped_seen": 126,
+    "recognized": 15,
+    "new": 5,
     "updated": 0,
-    "rejected": 10,
+    "rejected": 15,
     "errors": 0,
-    "attempted": 34,
+    "attempted": 30,
     "backfill": false,
     "gapfill": false,
     "routes": [
@@ -31726,7 +31826,7 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 59
+        "items": 60
       },
       {
         "edition": "GB:en",
@@ -31754,10 +31854,10 @@
         "q": 1,
         "route": "direct",
         "attempt": 1,
-        "items": 59
+        "items": 60
       }
     ],
     "engine": "v9-signals",
-    "ran_at": "2027-01-02T11:29:18.715854Z"
+    "ran_at": "2027-01-02T18:22:54.256996Z"
   }
 }
